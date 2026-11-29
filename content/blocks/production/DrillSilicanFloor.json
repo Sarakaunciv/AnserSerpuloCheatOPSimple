@@ -29,5 +29,5 @@
 	"rotateSpeed": 10,
 	"warmupSpeed": 0.02,
 	"drillEffectChance": 0.001,
-	"consumes": {"power": 6},
+	"consumes": {"power": 3},
 }

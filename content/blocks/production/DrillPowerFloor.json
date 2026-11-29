@@ -3,11 +3,11 @@
 
 	"type": "Drill",
 	"name": "DrillPowerFloor",
-	"description": "Small and strong. Support by Anser power.",
+	"description": "Use with unloader. Support by Anser power.",
 
 	//campaign,
 
-	"requirements": ["silicon/1500"],
+	"requirements": ["silicon/8000"],
 	"category": "production",
 	"research": {
 		"parent": "DrillSilicanFloor",
@@ -18,22 +18,22 @@
 	
 	//specs,
 
-	"size": 2,
+	"size": 8,
 	"canOverdrive": false,
-	"health": 2650,
+	"health": 44400,
 	
 	"liquidBoostIntensity": 1,
 	
 	"hasPower": true,
 	"hasLiquids": false,
 	"hasItems": true,
-	"itemCapacity": 60,
+	"itemCapacity": 600,
 	
 	"tier": 10,
 	"drillTime": 4,
 	"hardnessDrillMultiplier": 0,
-	"rotateSpeed": 20,
-	"warmupSpeed": 0.02,
+	"rotateSpeed": 4,
+	"warmupSpeed": 0.01,
 	"drillEffectChance": 0.001,
-	"consumes": {"power": 30},
+	"consumes": {"power": 300},
 }
