@@ -220,10 +220,10 @@
 			"hitColor": ff0000,
 			"hitSize": 32,
 			
-			"intervalBullets": 2,
+			"intervalBullets": 4,
 			"bulletInterval": 1,
 			"intervalRandomSpread": 0,
-			"intervalSpread": 120,
+			"intervalSpread": 30,
 			"intervalAngle": 180,
 			"intervalBullet": {
 				"type": ShrapnelBulletType,
@@ -237,7 +237,7 @@
 				"hitLarge": true,
 				"serrations": 0,
 				
-				"damage": 30000,
+				"damage": 20000,
 				"buildingDamageMultiplier": 0.01,
 				
 				"status": melting,
