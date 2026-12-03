@@ -1,0 +1,37 @@
+{
+	//details,
+
+	"type": "GenericCrafter",
+	"name": "SerpuloResourceSystem",
+	"description": "Produce most resource. Will cause a little lag.",
+
+	//campaign,
+
+	"requirements": ["copper/1000","lead/1000","graphite/1000","metaglass/1000","silicon/1000","titanium/1000","plastanium/1000","pyratite/1000","blast-compound/1000","thorium/1000","surge-alloy/1000","phase-fabric/1000"],
+	"category": "crafting",
+	"research": "interplanetary-accelerator",
+	
+	//specs,
+
+	"size": 16,
+	"health": 85000,
+	
+	"hasPower": true,
+	"hasLiquids": true,
+	"hasItems": true,
+	
+	"itemCapacity": 40000,
+	"liquidCapacity": 12000,
+	"canOverdrive": false,
+	
+	"craftTime": 60,
+	"consumes": {
+		"power": 33333.334
+		"liquids": {
+			"liquids": [
+				"water/100",
+			]
+		}
+	},
+	"outputItems": ["copper/20000","lead/20000","graphite/20000","metaglass/20000","silicon/20000","titanium/20000","plastanium/20000","pyratite/20000","blast-compound/20000","thorium/20000","surge-alloy/20000","phase-fabric/20000"],
+}

@@ -24,6 +24,8 @@
 	
 	"fogRadius": 32,
 	"immunities": ["melting","sapped"],
+	"knockbackMultiplier": 0.05,
+	"strafePenalty": 1,
 	
 	//weapon,
 

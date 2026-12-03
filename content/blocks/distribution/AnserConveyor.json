@@ -1,0 +1,34 @@
+
+{
+	//details,
+
+	"type": "StackConveyor",
+	"name": "AnserConveyor",
+
+	//campaign,
+
+	"requirements": ["silicon/25","surge-alloy/25","phase-fabric/50"],
+	"category": "distribution",
+	"research": {
+		"parent": "SurgeSilicanConveyor",
+		"requirements": [
+			"silicon/250000",
+			"surge-alloy/250000",
+			"phase-fabric/500000",
+		]
+	}
+	
+	//specs,
+	
+	"buildTime": 1,
+
+	"size": 1,
+	"canOverdrive": false,
+	"health": 5000,
+	"speed": 1,
+	"itemCapacity": 20000,
+	"underBullets": true,
+	"outputRouter": false,
+	"consumesPower": false,
+	"conductivePower": false,
+}

@@ -202,7 +202,7 @@
 			"lifetime": 44,
 			"speed": 16,
 			
-			"damage": 30000,
+			"damage": 20000,
 			"splashDamageRadius": -1,
 			"splashDamage": 0,
 			"splashDamagePierce": true,

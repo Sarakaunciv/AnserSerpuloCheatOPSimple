@@ -1,0 +1,29 @@
+{
+	//details,
+
+	"type": "Accelerator",
+	"name": "SerpuloAcceleratorSilican",
+
+	//campaign,
+
+	"requirements": ["silicon/100000"],
+	"category": "effect",
+	"research": {
+		"parent": "SilicanOverdrive",
+		"requirements": [
+			"silicon/15000000",
+		]
+	},
+	
+	//specs,
+
+	"size": 9,
+	"health": 90000,
+	
+	"launchBlock": "SerpuloCoreSilican",
+	"ringColor": ffffffff,
+	"lightningColor": ffffffff,
+	
+	"powerBufferRequirement": 1000000,
+	"consumes": {"power": 10},
+}

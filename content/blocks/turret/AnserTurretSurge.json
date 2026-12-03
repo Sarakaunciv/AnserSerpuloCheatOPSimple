@@ -7,7 +7,7 @@
 
 	//campaign,
 
-	"requirements": ["silicon/4000","surge-alloy/2000"],
+	"requirements": ["silicon/3000","surge-alloy/2000"],
 	"category": "turret",
 	"research": "AnserTurretSilican",
 	

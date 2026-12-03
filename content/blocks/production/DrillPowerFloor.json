@@ -32,7 +32,7 @@
 	"tier": 10,
 	"drillTime": 4,
 	"hardnessDrillMultiplier": 0,
-	"rotateSpeed": 4,
+	"rotateSpeed": 8,
 	"warmupSpeed": 0.01,
 	"drillEffectChance": 0.001,
 	"consumes": {"power": 300},
