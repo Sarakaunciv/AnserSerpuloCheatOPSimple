@@ -30,8 +30,8 @@
 	
 	"flying": false,
 	"canDrown": false,
-	"health": 125000,
-	"armor": 1000,
+	"health": 600000,
+	"armor": 60,
 	"hitSize": 40,
 	"speed": 4,
 	"rotateSpeed": 2.5,
@@ -39,7 +39,7 @@
 	"drag": 0.1,
 	
 	"fogRadius": 48,
-	"immunities": ["melting"],
+	"immunities": ["spore-slowed","tarred","melting","freezing"],
 	"knockbackMultiplier": 0.25,
 	"strafePenalty": 1,
 	

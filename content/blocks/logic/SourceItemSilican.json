@@ -15,7 +15,7 @@
 	//specs,
 
 	"size": 1,
-	"health": 2000,
+	"health": 500,
 	"canOverdrive": false,
 	"itemsPerSecond": 6000,
 }

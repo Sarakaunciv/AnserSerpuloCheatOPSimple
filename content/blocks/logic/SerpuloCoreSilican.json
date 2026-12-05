@@ -18,7 +18,7 @@
 	//specs,
 
 	"size": 7,
-	"health": 25000,
+	"health": 49000,
 	"itemCapacity": 200000,
 	"unitCapModifier": 40,
 	"unitType": "Sila",

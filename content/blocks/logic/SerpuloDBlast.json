@@ -3,15 +3,16 @@
 
 	"type": "GenericCrafter",
 	"name": "SerpuloDBlast",
+	"description": "These type of factory does not need resource but consume a lot of power. Conduct power.",
 
 	//campaign,
 
-	"requirements": ["silicon/450","blast-compound/1"],
+	"requirements": ["silicon/200","blast-compound/1"],
 	"category": "crafting",
 	"research": {
 		"parent": "SerpuloDPyra",
 		"requirements": [
-			"silicon/38000",
+			"silicon/20000",
 			"blast-compound/1",
 		]
 	},
@@ -19,15 +20,16 @@
 	//specs,
 
 	"size": 3,
-	"health": 680,
+	"health": 4500,
 	
 	"hasPower": true,
 	"hasLiquids": false,
 	"hasItems": true,
 	
+	"conductivePower": true,
 	"itemCapacity": 100,
 	
 	"craftTime": 60,
-	"consumes": {"power": 6},
+	"consumes": {"power": 30},
 	"outputItems": ["blast-compound/10"],
 }

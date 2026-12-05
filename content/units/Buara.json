@@ -2,7 +2,7 @@
 	//details,
 
 	"name": "Buara",
-	"description": "Very High defense. Very High damage. Melee unit. Tier 10 unit.",
+	"description": "Very High defense. Very High damage. Melee unit. Tier 10 unit. 16.2 mil health.",
 
 	//stats,
 
@@ -14,8 +14,8 @@
 	"hovering": true,
 	"canDrown": false,
 	"lowAltitude": true,
-	"health": 2000000,
-	"armor": 15000,
+	"health": 16200000,
+	"armor": 1620,
 	"hitSize": 40,
 	"speed": 1.5,
 	"rotateSpeed": 3,
@@ -23,7 +23,7 @@
 	"drag": 0.2,
 	
 	"fogRadius": 32,
-	"immunities": ["melting","sapped"],
+	"immunities": ["spore-slowed","tarred","melting","freezing","sapped","electrified"],
 	"knockbackMultiplier": 0.05,
 	"strafePenalty": 1,
 	
@@ -84,7 +84,7 @@
 					"lifetime": 25,
 					"speed": 5,
 					
-					"damage": 16000,
+					"damage": 32000,
 					"collides": false,
 					"hittable": false,
 					"reflectable": false,
@@ -97,10 +97,10 @@
 					"hitColor": ff0000,
 					"hitSize": 1,
 					
-					"intervalBullets": 4,
+					"intervalBullets": 2,
 					"bulletInterval": 1,
 					"intervalRandomSpread": 0,
-					"intervalSpread": 15,
+					"intervalSpread": 60,
 					"intervalAngle": -180,
 					"intervalBullet": {
 						"type": ShrapnelBulletType,
@@ -114,7 +114,7 @@
 						"hitLarge": true,
 						"serrations": 0,
 						
-						"damage": 16000,
+						"damage": 32000,
 						"laserAbsorb": false,
 					}
 				}

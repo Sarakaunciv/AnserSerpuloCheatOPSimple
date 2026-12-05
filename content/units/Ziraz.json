@@ -2,7 +2,7 @@
 	//details,
 
 	"name": "Ziraz",
-	"description": "Mid defense. Mid damage. Fast. Inflict Sapped and Melting debuff. Tier 10 unit.",
+	"description": "Mid defense. Mid damage. Fast. Inflict Sapped and Melting debuff. Tier 10 unit. 5.4 mil health.",
 
 	//stats,
 
@@ -30,8 +30,8 @@
 	
 	"flying": false,
 	"canDrown": false,
-	"health": 865000,
-	"armor": 9500,
+	"health": 5400000,
+	"armor": 540,
 	"hitSize": 48,
 	"speed": 3,
 	"rotateSpeed": 2.5,
@@ -39,7 +39,7 @@
 	"drag": 0.1,
 	
 	"fogRadius": 60,
-	"immunities": ["melting","sapped"],
+	"immunities": ["spore-slowed","tarred","melting","freezing","sapped","electrified"],
 	"knockbackMultiplier": 0.05,
 	"strafePenalty": 1,
 	

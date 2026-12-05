@@ -16,7 +16,7 @@
 
 	"size": 1,
 	"canOverdrive": false,
-	"health": 200,
+	"health": 100,
 	"speed": 1,
 	"itemCapacity": 50,
 	"underBullets": true,

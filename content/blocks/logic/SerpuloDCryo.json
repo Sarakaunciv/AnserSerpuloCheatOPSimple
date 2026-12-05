@@ -3,10 +3,11 @@
 
 	"type": "GenericCrafter",
 	"name": "SerpuloDCryo",
+	"description": "These type of factory does not need resource but consume a lot of power. Conduct power.",
 
 	//campaign,
 
-	"requirements": ["silicon/160","titanium/40"],
+	"requirements": ["silicon/100","titanium/100"],
 	"category": "liquid",
 	"research": "DuplicateWaterSilican",
 	
@@ -14,7 +15,7 @@
 
 	"size": 2,
 	"canOverdrive": false,
-	"health": 880,
+	"health": 2000,
 	
 	"hasPower": false,
 	"hasLiquids": true,
@@ -24,6 +25,6 @@
 	"liquidCapacity": 600,
 	
 	"craftTime": 60,
-	"consumes": {"power": 5},
+	"consumes": {"power": 200},
 	"outputLiquid": "cryofluid/10",
 }

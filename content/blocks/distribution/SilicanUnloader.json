@@ -16,7 +16,7 @@
 
 	"size": 1,
 	"canOverdrive": false,
-	"health": 400,
+	"health": 500,
 	
 	"speed": 0.0001,
 }

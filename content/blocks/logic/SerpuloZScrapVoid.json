@@ -8,7 +8,7 @@
 
 	//campaign,
 
-	"requirements": ["scrap/20000000"],
+	"requirements": ["scrap/20"],
 	"category": "logic",
 	"research": {
 		"parent": "SourceItemSilican",

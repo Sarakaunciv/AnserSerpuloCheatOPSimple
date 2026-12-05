@@ -14,8 +14,8 @@
 	"hovering": true,
 	"canDrown": false,
 	"lowAltitude": true,
-	"health": 88000,
-	"armor": 220,
+	"health": 198000,
+	"armor": 19,
 	"hitSize": 20,
 	"speed": 2.5,
 	"rotateSpeed": 3,
@@ -23,6 +23,7 @@
 	"drag": 0.2,
 	
 	"fogRadius": 32,
+	"immunities": ["spore-slowed","tarred","melting","freezing"],
 	
 	//weapon,
 

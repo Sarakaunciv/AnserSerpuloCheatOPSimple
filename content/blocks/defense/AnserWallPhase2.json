@@ -16,7 +16,7 @@
 
 	"size": 2,
 	"health": 4000,
-	"buildTime": 160,
+	"buildTime": 40,
 	"absorbLasers": false,
 	
 	"shieldHealth": 20000,

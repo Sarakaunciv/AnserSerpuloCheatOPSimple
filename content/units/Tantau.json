@@ -11,7 +11,7 @@
 	"flying": true,
 	"lowAltitude": true,
 	"health": 1200,
-	"armor": 2,
+	"armor": 0,
 	"hitSize": 10,
 	"speed": 5,
 	"rotateSpeed": 10,

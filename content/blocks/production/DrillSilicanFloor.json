@@ -14,7 +14,7 @@
 
 	"size": 5,
 	"canOverdrive": false,
-	"health": 800,
+	"health": 12500,
 	
 	"liquidBoostIntensity": 1,
 	
@@ -28,6 +28,6 @@
 	"hardnessDrillMultiplier": 0,
 	"rotateSpeed": 10,
 	"warmupSpeed": 0.02,
-	"drillEffectChance": 0.001,
+	"drillEffectChance": 0,
 	"consumes": {"power": 3},
 }

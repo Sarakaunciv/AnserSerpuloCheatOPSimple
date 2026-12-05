@@ -38,7 +38,7 @@ Events.run(Trigger.update, () => {
 	if (Core.input.keyDown(Binding.boost))
 	{
 		let resetID = 0;
-		if (Core.input.keyDown(Binding.blockSelect07))
+		if (Core.input.keyDown(Binding.control))
 		{
 			resetID = 1;
 		}
@@ -67,7 +67,7 @@ Events.run(Trigger.update, () => {
 		{
 			setTeam(6, resetID);
 		}
-		if (Core.input.keyDown(Binding.blockSelect08))
+		if (Core.input.keyDown(Binding.blockSelect07))
 		{
 			setTeam(0, 2);
 		}

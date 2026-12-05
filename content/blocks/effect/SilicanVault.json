@@ -20,7 +20,7 @@
 	//specs,
 
 	"size": 2,
-	"health": 1200,
+	"health": 2000,
 	"itemCapacity": 50000,
 	"coreMerge": true,
 }

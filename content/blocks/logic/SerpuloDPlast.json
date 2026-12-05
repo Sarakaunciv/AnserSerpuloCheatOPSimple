@@ -3,15 +3,16 @@
 
 	"type": "GenericCrafter",
 	"name": "SerpuloDPlast",
+	"description": "These type of factory does not need resource but consume a lot of power. Conduct power.",
 
 	//campaign,
 
-	"requirements": ["silicon/860","plastanium/50"],
+	"requirements": ["silicon/200","plastanium/50"],
 	"category": "crafting",
 	"research": {
 		"parent": "SerpuloDGlass",
 		"requirements": [
-			"silicon/43000",
+			"silicon/20000",
 			"plastanium/50",
 		]
 	},
@@ -19,15 +20,16 @@
 	//specs,
 
 	"size": 3,
-	"health": 2680,
+	"health": 4500,
 	
 	"hasPower": true,
 	"hasLiquids": false,
 	"hasItems": true,
 	
+	"conductivePower": true,
 	"itemCapacity": 100,
 	
 	"craftTime": 60,
-	"consumes": {"power": 30},
+	"consumes": {"power": 100},
 	"outputItems": ["plastanium/10"],
 }

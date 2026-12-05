@@ -3,15 +3,16 @@
 
 	"type": "GenericCrafter",
 	"name": "DuplicatePhaseSilican",
+	"description": "These type of factory does not need resource but consume a lot of power. Conduct power.",
 
 	//campaign,
 
-	"requirements": ["silicon/950","phase-fabric/50"],
+	"requirements": ["silicon/300","phase-fabric/50"],
 	"category": "crafting",
 	"research": {
 		"parent": "DuplicateWaterSilican",
 		"requirements": [
-			"silicon/68000",
+			"silicon/30000",
 			"phase-fabric/50",
 		]
 	},
@@ -19,15 +20,31 @@
 	//specs,
 
 	"size": 3,
-	"health": 2350,
+	"health": 4500,
 	
 	"hasPower": true,
 	"hasLiquids": false,
 	"hasItems": true,
 	
+	"conductivePower": true,
 	"itemCapacity": 100,
 	
 	"craftTime": 60,
-	"consumes": {"power": 100},
+	"consumes": {"power": 300},
 	"outputItems": ["phase-fabric/10"],
+	
+	"drawer": {
+		"type":"DrawMulti",
+		"drawers":[
+			{
+				"type": "DrawRegion",
+				"suffix": "-bottom",
+			},
+			{
+				"type": "DrawMultiWeave",
+				"glowColor": ff6666cc,
+			},
+			"DrawDefault",
+		]
+	},
 }

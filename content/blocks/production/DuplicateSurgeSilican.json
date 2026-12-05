@@ -3,15 +3,16 @@
 
 	"type": "GenericCrafter",
 	"name": "DuplicateSurgeSilican",
+	"description": "These type of factory does not need resource but consume a lot of power. Conduct power.",
 
 	//campaign,
 
-	"requirements": ["silicon/1500","surge-alloy/50"],
+	"requirements": ["silicon/500","surge-alloy/50"],
 	"category": "crafting",
 	"research": {
 		"parent": "DuplicateWaterSilican",
 		"requirements": [
-			"silicon/150000",
+			"silicon/50000",
 			"surge-alloy/50",
 		]
 	},
@@ -19,15 +20,16 @@
 	//specs,
 
 	"size": 4,
-	"health": 4120,
+	"health": 8000,
 	
 	"hasPower": true,
 	"hasLiquids": false,
 	"hasItems": true,
 	
+	"conductivePower": true,
 	"itemCapacity": 100,
 	
 	"craftTime": 60,
-	"consumes": {"power": 50},
+	"consumes": {"power": 100},
 	"outputItems": ["surge-alloy/10"],
 }

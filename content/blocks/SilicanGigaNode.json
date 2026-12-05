@@ -13,7 +13,7 @@
 	//specs,
 
 	"size": 3,
-	"health": 5000,
+	"health": 4500,
 	
 	"laserRange": 40,
 	"maxNodes": 120,

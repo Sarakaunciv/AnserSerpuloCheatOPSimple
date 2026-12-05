@@ -2,7 +2,7 @@
 	//details,
 
 	"name": "Hivuni",
-	"description": "High defense. Low damage. Inflict Sapped and Melting debuff. Tier 10 unit.",
+	"description": "High defense. Low damage. Inflict Sapped and Melting debuff. Tier 10 unit. 8.1 mil health.",
 
 	//stats,
 
@@ -11,8 +11,8 @@
 	"template": "ErekirUnitType",
 	
 	"flying": true,
-	"health": 1390000,
-	"armor": 11000,
+	"health": 8100000,
+	"armor": 810,
 	"hitSize": 40,
 	"speed": 2.5,
 	"rotateSpeed": 4,
@@ -23,7 +23,7 @@
 	"engineSize": 16,
 	
 	"fogRadius": 60,
-	"immunities": ["melting","sapped"],
+	"immunities": ["spore-slowed","tarred","melting","freezing","sapped","electrified"],
 	"knockbackMultiplier": 0.05,
 	"strafePenalty": 1,
 	

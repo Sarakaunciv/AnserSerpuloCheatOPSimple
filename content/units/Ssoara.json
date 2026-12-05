@@ -2,7 +2,7 @@
 	//details,
 
 	"name": "Ssoara",
-	"description": "Nuclear soaring unit. Inflict Sapped and Melting debuff. Inflict debuff before dealing damage. Tier 10 unit.",
+	"description": "Nuclear soaring unit. Inflict Sapped and Melting debuff. Inflict debuff before dealing damage. Tier 10 unit. 5.4 mil health.",
 
 	//stats,
 
@@ -11,8 +11,8 @@
 	"template": "ErekirUnitType",
 	
 	"flying": true,
-	"health": 490000,
-	"armor": 6000,
+	"health": 5400000,
+	"armor": 540,
 	"hitSize": 48,
 	"speed": 3,
 	"rotateSpeed": 5,

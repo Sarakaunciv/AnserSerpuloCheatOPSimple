@@ -3,15 +3,16 @@
 
 	"type": "GenericCrafter",
 	"name": "SerpuloDGlass",
+	"description": "These type of factory does not need resource but consume a lot of power. Conduct power.",
 
 	//campaign,
 
-	"requirements": ["silicon/400","metaglass/50"],
+	"requirements": ["silicon/50","metaglass/50"],
 	"category": "crafting",
 	"research": {
 		"parent": "SerpuloMegaPress",
 		"requirements": [
-			"silicon/12000",
+			"silicon/5000",
 			"metaglass/50",
 		]
 	},
@@ -19,15 +20,16 @@
 	//specs,
 
 	"size": 3,
-	"health": 2680,
+	"health": 4500,
 	
 	"hasPower": true,
 	"hasLiquids": false,
 	"hasItems": true,
 	
+	"conductivePower": true,
 	"itemCapacity": 100,
 	
 	"craftTime": 60,
-	"consumes": {"power": 3},
+	"consumes": {"power": 10},
 	"outputItems": ["metaglass/10"],
 }

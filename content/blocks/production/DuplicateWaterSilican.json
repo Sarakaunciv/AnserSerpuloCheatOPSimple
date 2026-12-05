@@ -7,7 +7,7 @@
 
 	//campaign,
 
-	"requirements": ["silicon/40"],
+	"requirements": ["silicon/20"],
 	"category": "liquid",
 	"research": "SilicanDuplicator",
 	
@@ -15,7 +15,7 @@
 
 	"size": 1,
 	"canOverdrive": false,
-	"health": 220,
+	"health": 500,
 	
 	"hasPower": true,
 	"hasLiquids": true,
@@ -25,6 +25,6 @@
 	"liquidCapacity": 600,
 	
 	"craftTime": 60,
-	"consumes": {"power": 1},
+	"consumes": {"power": 50},
 	"outputLiquid": "water/10",
 }

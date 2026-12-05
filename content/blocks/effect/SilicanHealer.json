@@ -15,7 +15,7 @@
 
 	"size": 3,
 	"canOverdrive": false,
-	"health": 4800,
+	"health": 4500,
 	
 	"range": 110,
 	"healPercent": 1.5,

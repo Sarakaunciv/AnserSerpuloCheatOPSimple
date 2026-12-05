@@ -5,6 +5,7 @@
     "description": "Add a lot of content. Most block have info in thier description.
 	[[]#ffff00]Overpower stuff are lock behind SilicanDuplicator. Other content are NOT overpower[[]]
 	
+	[[]#ffff00]---New! resprite most block---[[]]
 	-[[]#ffff00]V.2.21[[]]Pack 100 reactor in 1 big building. [[]#00ff00]NOT OVERPOWER[[]]
 	-[[]#ffff00]V.2.20[[]] unit cannot be drown in vanilla liquid tile to [[]#00ff00]fix pathfinding[[]] [[]#80ff00]This also make building buildable on water[[]].
 	-Place core-zone and remove-wall
@@ -24,6 +25,6 @@
 	[[]#ffc0c0]I post update of all of my mod on Mindustry Discord modding-forum search Anser you will find[[]]
 	
 	There are both Serpulo and Erekir version of this mod. make sure to download both mods",
-    "version": "2.25",
+    "version": "2.26",
     "minGameVersion": 147
 }

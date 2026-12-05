@@ -2,7 +2,7 @@
 	//details,
 
 	"name": "Korosu",
-	"description": "Low defense. High damage. Inflict Sapped and Melting debuff. Tier 10 unit.",
+	"description": "Low defense. High damage. Inflict Sapped and Melting debuff. Tier 10 unit. 3.6 mil health.",
 
 	//stats,
 	
@@ -14,8 +14,8 @@
 	"hovering": true,
 	"canDrown": false,
 	"lowAltitude": true,
-	"health": 680000,
-	"armor": 8400,
+	"health": 3600000,
+	"armor": 360,
 	"hitSize": 48,
 	"speed": 1.5,
 	"rotateSpeed": 1,
@@ -23,7 +23,7 @@
 	"drag": 0.1,
 	
 	"fogRadius": 60,
-	"immunities": ["melting","sapped"],
+	"immunities": ["spore-slowed","tarred","melting","freezing","sapped","electrified"],
 	"knockbackMultiplier": 0.05,
 	"strafePenalty": 1,
 	
@@ -47,7 +47,7 @@
 			"ejectEffect": none,
 			"inaccuracy": 0,
 			"rotate": true,
-			"rotateSpeed": 3,
+			"rotateSpeed": 8,
 			"shootCone": 180,
 			
 			"bullet": {

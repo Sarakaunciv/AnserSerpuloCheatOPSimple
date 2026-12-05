@@ -21,7 +21,7 @@
 	//specs,
 
 	"size": 5,
-	"health": 290000,
+	"health": 500000,
 	"buildTime": 3000,
 	
 	"rotateSpeed": 6,
@@ -35,7 +35,7 @@
 	
 	"canOverdrive": false,
 	
-	"range": 640,
+	"range": 480,
 	"inaccuracy": 0,
 	"shootSound": "shootArtillery",
 	"soundPitchMin": 0.4,
@@ -45,6 +45,7 @@
 	
 	"ammoTypes": {
 		"silicon": {
+			"rangeChange": 320,
 			"ammoMultiplier": 1,
 			
 			"type": BasicBulletType,
@@ -59,11 +60,11 @@
 			
 			"width": 32,
 			"height": 32,
-			"lifetime": 44,
+			"lifetime": 52,
 			"speed": 16,
 			
 			"damage": 400000,
-			"splashDamageRadius": 120,
+			"splashDamageRadius": 80,
 			"splashDamage": 100000,
 			"splashDamagePierce": true,
 			"buildingDamageMultiplier": 0.01,
@@ -81,7 +82,7 @@
 			"hitSize": 32,
 		},
 		"thorium": {
-			"rangeChange": -320,
+			"rangeChange": -160,
 			"reloadMultiplier": 6,
 			"ammoMultiplier": 6,
 			
@@ -139,11 +140,11 @@
 			
 			"width": 32,
 			"height": 32,
-			"lifetime": 44,
+			"lifetime": 32,
 			"speed": 16,
 			
 			"damage": 400000,
-			"splashDamageRadius": 200,
+			"splashDamageRadius": 120,
 			"splashDamage": 100000,
 			"splashDamagePierce": true,
 			"buildingDamageMultiplier": 0.01,
@@ -160,10 +161,10 @@
 			"hitColor": ff0000,
 			"hitSize": 32,
 			
-			"fragBullets": 18,
+			"fragBullets": 9,
 			"fragOnHit": false,
 			"fragRandomSpread": 0,
-			"fragSpread": 20,
+			"fragSpread": 40,
 			"fragAngle": 0,
 			"fragVelocityMin": 1,
 			"fragOffsetMin": 0,
@@ -173,8 +174,8 @@
 				"hitEffect": none,
 				"despawnEffect": none,
 				
-				"length": 200,
-				"width": 8,
+				"length": 120,
+				"width": 4,
 				"fromColor": f3e979,
 				"toColor": f3e979,
 				"hitLarge": true,
@@ -182,6 +183,30 @@
 				
 				"damage": 20000,
 				"buildingDamageMultiplier": 0.01,
+				
+				"fragBullets": 1,
+				"fragOnHit": false,
+				"fragRandomSpread": 0,
+				"fragSpread": 0,
+				"fragAngle": 20,
+				"fragVelocityMin": 1,
+				"fragOffsetMin": 0,
+				"fragOffsetMax": 0,
+				"fragBullet": {
+					"type": ShrapnelBulletType,
+					"hitEffect": none,
+					"despawnEffect": none,
+					
+					"length": 160,
+					"width": 4,
+					"fromColor": f3e979,
+					"toColor": f3e979,
+					"hitLarge": true,
+					"serrations": 0,
+					
+					"damage": 20000,
+					"buildingDamageMultiplier": 0.01,
+				}
 			}
 		},
 		"phase-fabric": {
@@ -199,7 +224,7 @@
 			
 			"width": 32,
 			"height": 32,
-			"lifetime": 44,
+			"lifetime": 32,
 			"speed": 16,
 			
 			"damage": 20000,

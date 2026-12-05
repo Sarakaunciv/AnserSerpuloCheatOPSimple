@@ -21,7 +21,7 @@
 	//specs,
 
 	"size": 10,
-	"health": 122000,
+	"health": 250000,
 	
 	"consumes": {"power": 1500},
 

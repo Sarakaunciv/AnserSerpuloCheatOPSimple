@@ -14,7 +14,7 @@
 	//specs,
 
 	"size": 2,
-	"health": 500,
+	"health": 800,
 	
 	"rotateSpeed": 180,
 	"reload": 6,
@@ -50,29 +50,86 @@
 			"hitEffect": none,
 			"despawnEffect": none,
 			
-			"fragBullets": 18,
-			"fragOnHit": false,
-			"fragRandomSpread": 1,
-			"fragSpread": 1,
-			"fragAngle": 0,
-			"fragVelocityMin": 1,
-			"fragOffsetMin": 4,
-			"fragOffsetMax": 8,
-			"fragBullet": {
-				"type": LiquidBulletType,
-				"hitEffect": none,
-				"despawnEffect": none,
-				
-				"lifetime": 240,
-				"speed": 4,
-				
-				"damage": 2,
-				
-				"knockback": 2,
-				"impact": true,
-				
-				"liquid": water,
-			}
+			"spawnBullets": [
+				{
+					"angleOffset": 90,
+					
+					//Dummy
+					"type": BasicBulletType,
+					"lifetime": 20,
+					"speed": 3,
+					
+					"damage": 0,
+					"instantDisappear": false,
+					"collides": false,
+					"hittable": false,
+					"reflectable": false,
+					"absorbable": false,
+					
+					"hitEffect": none,
+					"despawnEffect": none,
+					
+					"intervalBullets": 1,
+					"bulletInterval": 1,
+					"intervalRandomSpread": 0,
+					"intervalSpread": 0,
+					"intervalAngle": -90,
+					"intervalBullet": {
+						"type": LiquidBulletType,
+						"hitEffect": none,
+						"despawnEffect": none,
+						
+						"lifetime": 240,
+						"speed": 4,
+						
+						"damage": 2,
+						
+						"knockback": 2,
+						"impact": true,
+						
+						"liquid": water,
+					},
+				},
+				{
+					"angleOffset": -90,
+					
+					//Dummy
+					"type": BasicBulletType,
+					"lifetime": 20,
+					"speed": 4,
+					
+					"damage": 0,
+					"instantDisappear": false,
+					"collides": false,
+					"hittable": false,
+					"reflectable": false,
+					"absorbable": false,
+					
+					"hitEffect": none,
+					"despawnEffect": none,
+					
+					"intervalBullets": 1,
+					"bulletInterval": 1,
+					"intervalRandomSpread": 0,
+					"intervalSpread": 0,
+					"intervalAngle": 90,
+					"intervalBullet": {
+						"type": LiquidBulletType,
+						"hitEffect": none,
+						"despawnEffect": none,
+						
+						"lifetime": 240,
+						"speed": 4,
+						
+						"damage": 2,
+						
+						"knockback": 2,
+						"impact": true,
+						
+						"liquid": water,
+					},
+				},
+			],
 		},
 		"oil": {
 			//Dummy
@@ -90,29 +147,86 @@
 			"hitEffect": none,
 			"despawnEffect": none,
 			
-			"fragBullets": 18,
-			"fragOnHit": false,
-			"fragRandomSpread": 1,
-			"fragSpread": 1,
-			"fragAngle": 0,
-			"fragVelocityMin": 1,
-			"fragOffsetMin": 4,
-			"fragOffsetMax": 8,
-			"fragBullet": {
-				"type": LiquidBulletType,
-				"hitEffect": none,
-				"despawnEffect": none,
-				
-				"lifetime": 240,
-				"speed": 4,
-				
-				"damage": 3,
-				
-				"knockback": 1,
-				"impact": true,
-				
-				"liquid": oil,
-			}
+			"spawnBullets": [
+				{
+					"angleOffset": 90,
+					
+					//Dummy
+					"type": BasicBulletType,
+					"lifetime": 20,
+					"speed": 3,
+					
+					"damage": 0,
+					"instantDisappear": false,
+					"collides": false,
+					"hittable": false,
+					"reflectable": false,
+					"absorbable": false,
+					
+					"hitEffect": none,
+					"despawnEffect": none,
+					
+					"intervalBullets": 1,
+					"bulletInterval": 1,
+					"intervalRandomSpread": 0,
+					"intervalSpread": 0,
+					"intervalAngle": -90,
+					"intervalBullet": {
+						"type": LiquidBulletType,
+						"hitEffect": none,
+						"despawnEffect": none,
+						
+						"lifetime": 240,
+						"speed": 4,
+						
+						"damage": 3,
+						
+						"knockback": 1,
+						"impact": true,
+						
+						"liquid": oil,
+					},
+				},
+				{
+					"angleOffset": -90,
+					
+					//Dummy
+					"type": BasicBulletType,
+					"lifetime": 20,
+					"speed": 4,
+					
+					"damage": 0,
+					"instantDisappear": false,
+					"collides": false,
+					"hittable": false,
+					"reflectable": false,
+					"absorbable": false,
+					
+					"hitEffect": none,
+					"despawnEffect": none,
+					
+					"intervalBullets": 1,
+					"bulletInterval": 1,
+					"intervalRandomSpread": 0,
+					"intervalSpread": 0,
+					"intervalAngle": 90,
+					"intervalBullet": {
+						"type": LiquidBulletType,
+						"hitEffect": none,
+						"despawnEffect": none,
+						
+						"lifetime": 240,
+						"speed": 4,
+						
+						"damage": 3,
+						
+						"knockback": 1,
+						"impact": true,
+						
+						"liquid": oil,
+					},
+				},
+			],
 		},
 		"slag": {
 			//Dummy
@@ -130,29 +244,86 @@
 			"hitEffect": none,
 			"despawnEffect": none,
 			
-			"fragBullets": 18,
-			"fragOnHit": false,
-			"fragRandomSpread": 1,
-			"fragSpread": 1,
-			"fragAngle": 0,
-			"fragVelocityMin": 1,
-			"fragOffsetMin": 4,
-			"fragOffsetMax": 8,
-			"fragBullet": {
-				"type": LiquidBulletType,
-				"hitEffect": none,
-				"despawnEffect": none,
-				
-				"lifetime": 240,
-				"speed": 4,
-				
-				"damage": 9,
-				
-				"knockback": 1,
-				"impact": true,
-				
-				"liquid": slag,
-			}
+			"spawnBullets": [
+				{
+					"angleOffset": 90,
+					
+					//Dummy
+					"type": BasicBulletType,
+					"lifetime": 20,
+					"speed": 3,
+					
+					"damage": 0,
+					"instantDisappear": false,
+					"collides": false,
+					"hittable": false,
+					"reflectable": false,
+					"absorbable": false,
+					
+					"hitEffect": none,
+					"despawnEffect": none,
+					
+					"intervalBullets": 1,
+					"bulletInterval": 1,
+					"intervalRandomSpread": 0,
+					"intervalSpread": 0,
+					"intervalAngle": -90,
+					"intervalBullet": {
+						"type": LiquidBulletType,
+						"hitEffect": none,
+						"despawnEffect": none,
+						
+						"lifetime": 240,
+						"speed": 4,
+						
+						"damage": 9,
+						
+						"knockback": 1,
+						"impact": true,
+						
+						"liquid": slag,
+					},
+				},
+				{
+					"angleOffset": -90,
+					
+					//Dummy
+					"type": BasicBulletType,
+					"lifetime": 20,
+					"speed": 4,
+					
+					"damage": 0,
+					"instantDisappear": false,
+					"collides": false,
+					"hittable": false,
+					"reflectable": false,
+					"absorbable": false,
+					
+					"hitEffect": none,
+					"despawnEffect": none,
+					
+					"intervalBullets": 1,
+					"bulletInterval": 1,
+					"intervalRandomSpread": 0,
+					"intervalSpread": 0,
+					"intervalAngle": 90,
+					"intervalBullet": {
+						"type": LiquidBulletType,
+						"hitEffect": none,
+						"despawnEffect": none,
+						
+						"lifetime": 240,
+						"speed": 4,
+						
+						"damage": 9,
+						
+						"knockback": 1,
+						"impact": true,
+						
+						"liquid": slag,
+					},
+				},
+			],
 		},
 		"cryofluid": {
 			//Dummy
@@ -170,29 +341,86 @@
 			"hitEffect": none,
 			"despawnEffect": none,
 			
-			"fragBullets": 18,
-			"fragOnHit": false,
-			"fragRandomSpread": 1,
-			"fragSpread": 1,
-			"fragAngle": 0,
-			"fragVelocityMin": 1,
-			"fragOffsetMin": 4,
-			"fragOffsetMax": 8,
-			"fragBullet": {
-				"type": LiquidBulletType,
-				"hitEffect": none,
-				"despawnEffect": none,
-				
-				"lifetime": 240,
-				"speed": 4,
-				
-				"damage": 4,
-				
-				"knockback": 1,
-				"impact": true,
-				
-				"liquid": cryofluid,
-			}
-		}
+			"spawnBullets": [
+				{
+					"angleOffset": 90,
+					
+					//Dummy
+					"type": BasicBulletType,
+					"lifetime": 20,
+					"speed": 3,
+					
+					"damage": 0,
+					"instantDisappear": false,
+					"collides": false,
+					"hittable": false,
+					"reflectable": false,
+					"absorbable": false,
+					
+					"hitEffect": none,
+					"despawnEffect": none,
+					
+					"intervalBullets": 1,
+					"bulletInterval": 1,
+					"intervalRandomSpread": 0,
+					"intervalSpread": 0,
+					"intervalAngle": -90,
+					"intervalBullet": {
+						"type": LiquidBulletType,
+						"hitEffect": none,
+						"despawnEffect": none,
+						
+						"lifetime": 120,
+						"speed": 8,
+						
+						"damage": 4,
+						
+						"knockback": 1,
+						"impact": true,
+						
+						"liquid": cryofluid,
+					},
+				},
+				{
+					"angleOffset": -90,
+					
+					//Dummy
+					"type": BasicBulletType,
+					"lifetime": 20,
+					"speed": 4,
+					
+					"damage": 0,
+					"instantDisappear": false,
+					"collides": false,
+					"hittable": false,
+					"reflectable": false,
+					"absorbable": false,
+					
+					"hitEffect": none,
+					"despawnEffect": none,
+					
+					"intervalBullets": 1,
+					"bulletInterval": 1,
+					"intervalRandomSpread": 0,
+					"intervalSpread": 0,
+					"intervalAngle": 90,
+					"intervalBullet": {
+						"type": LiquidBulletType,
+						"hitEffect": none,
+						"despawnEffect": none,
+						
+						"lifetime": 120,
+						"speed": 8,
+						
+						"damage": 4,
+						
+						"knockback": 1,
+						"impact": true,
+						
+						"liquid": cryofluid,
+					},
+				},
+			],
+		},
 	}
 }

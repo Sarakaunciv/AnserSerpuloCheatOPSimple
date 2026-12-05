@@ -1,0 +1,21 @@
+
+{
+	//details,
+
+	"type": "ConsumeGenerator",
+	"name": "SerpuloNightPanel8",
+	"description": "Not over power just normal.",
+
+	//campaign,
+
+	"requirements": ["lead/800","silicon/800"],
+	"category": "power",
+	"research": "SerpuloNightPanel4",
+	
+	//specs,
+
+	"size": 8,
+	"health": 6400,
+	"powerProduction": 9,
+	"consumes": {},
+}

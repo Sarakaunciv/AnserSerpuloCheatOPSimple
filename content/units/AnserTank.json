@@ -13,7 +13,7 @@
 	"canDrown": false,
 	"lowAltitude": true,
 	"health": 24000,
-	"armor": 45,
+	"armor": 2,
 	"hitSize": 20,
 	"speed": 3,
 	"rotateSpeed": 3,

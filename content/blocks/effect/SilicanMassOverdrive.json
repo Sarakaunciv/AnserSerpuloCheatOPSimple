@@ -15,7 +15,7 @@
 
 	"size": 5,
 	"canOverdrive": false,
-	"health": 9000,
+	"health": 12500,
 	
 	"range": 640,
 	"speedBoost": 10,

@@ -9,12 +9,12 @@
 
 	"requirements": ["copper/1000","lead/1000","graphite/1000","metaglass/1000","silicon/1000","titanium/1000","plastanium/1000","pyratite/1000","blast-compound/1000","thorium/1000","surge-alloy/1000","phase-fabric/1000"],
 	"category": "crafting",
-	"research": "interplanetary-accelerator",
+	"research": "SerpuloAcceleratorSilican",
 	
 	//specs,
 
 	"size": 16,
-	"health": 85000,
+	"health": 128000,
 	
 	"hasPower": true,
 	"hasLiquids": true,
@@ -29,7 +29,7 @@
 		"power": 33333.334
 		"liquids": {
 			"liquids": [
-				"water/100",
+				"cryofluid/100",
 			]
 		}
 	},

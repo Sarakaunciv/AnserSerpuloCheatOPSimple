@@ -18,7 +18,7 @@
 	//specs,
 
 	"size": 9,
-	"health": 90000,
+	"health": 40500,
 	
 	"launchBlock": "SerpuloCoreSilican",
 	"ringColor": ffffffff,

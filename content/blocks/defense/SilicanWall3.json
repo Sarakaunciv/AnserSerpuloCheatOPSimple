@@ -16,6 +16,6 @@
 
 	"size": 3,
 	"health": 9000,
-	"buildTime": 180,
+	"buildTime": 45,
 	"absorbLasers": true,
 }

@@ -20,6 +20,7 @@
 	"engineOffset": 16,
 	"engineSize": 4,
 
+	"physics": false,
 	"isEnemy": false,
 	"targetable": false,
 	"hittable": false,

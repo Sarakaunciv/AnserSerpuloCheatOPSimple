@@ -3,7 +3,7 @@
 
 	"type": "GenericCrafter",
 	"name": "SilicanDuplicator",
-	"description": "These factory does not need resource they only need power. Research beyond this point will make your life easier.",
+	"description": "These type of factory does not need resource but consume a lot of power. Conduct power. Research beyond this point will make your life easier.",
 
 	//campaign,
 
@@ -19,15 +19,16 @@
 	//specs,
 
 	"size": 4,
-	"health": 1200,
+	"health": 8000,
 	
 	"hasPower": true,
 	"hasLiquids": false,
 	"hasItems": true,
 	
+	"conductivePower": true,
 	"itemCapacity": 100,
 	
 	"craftTime": 60,
-	"consumes": {"power": 3},
+	"consumes": {"power": 15},
 	"outputItems": ["silicon/10"],
 }

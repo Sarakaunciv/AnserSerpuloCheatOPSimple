@@ -11,8 +11,8 @@
 	"template": "ErekirUnitType",
 	
 	"flying": true,
-	"health": 66000,
-	"armor": 500,
+	"health": 600000,
+	"armor": 60,
 	"hitSize": 48,
 	"speed": 40,
 	"rotateSpeed": 5,
