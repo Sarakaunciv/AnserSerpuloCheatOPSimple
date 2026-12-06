@@ -33,11 +33,11 @@
 	
 	"liquidBoostIntensity": 3.2,
 	"consumes": {
-		"liquid":{
-			"liquid":"water",
-			"amount":3.0,
-			"booster":true,
-			"optional":true
+		"liquid": {
+			"liquid": "water",
+			"amount": 3.0,
+			"booster": true,
+			"optional": true
 		}
 	},
 }

@@ -1,0 +1,21 @@
+
+{
+	//details,
+
+	"type": "ConsumeGenerator",
+	"name": "SerpuloNightPanelLargePhase",
+	"description": "Not over power just normal.",
+
+	//campaign,
+
+	"requirements": ["lead/500","silicon/500","phase-fabric/250"],
+	"category": "power",
+	"research": "SerpuloNightPanelLarge",
+	
+	//specs,
+
+	"size": 4,
+	"health": 1600,
+	"powerProduction": 20,
+	"consumes": {},
+}

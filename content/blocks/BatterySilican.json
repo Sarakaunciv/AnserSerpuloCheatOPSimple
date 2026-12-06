@@ -10,6 +10,7 @@
 	"requirements": ["silicon/200"],
 	"category": "power",
 	"research": "SilicanConveyor",
+	"researchCostMultiplier": 0.1,
 	
 	//specs,
 

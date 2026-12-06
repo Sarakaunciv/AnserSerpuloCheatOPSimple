@@ -3,19 +3,23 @@
 
 	"type": "GenericCrafter",
 	"name": "DuplicateWaterSilican",
-	"description": "Pump water straight from the underworld.",
+	"description": "These type of factory does not need resource but use a lot of resource to build. Conduct power. Pump water straight from the underworld.",
 
 	//campaign,
 
-	"requirements": ["silicon/20"],
+	"requirements": ["silicon/500"],
 	"category": "liquid",
-	"research": "SilicanDuplicator",
+	"research": {
+		"parent": "SilicanDuplicator",
+		"requirements": ["silicon/500"],
+	},
 	
 	//specs,
 
 	"size": 1,
 	"canOverdrive": false,
 	"health": 500,
+	"buildTime": 1,
 	
 	"hasPower": true,
 	"hasLiquids": true,
@@ -25,6 +29,6 @@
 	"liquidCapacity": 600,
 	
 	"craftTime": 60,
-	"consumes": {"power": 50},
+	"consumes": {"power": 2},
 	"outputLiquid": "water/10",
 }

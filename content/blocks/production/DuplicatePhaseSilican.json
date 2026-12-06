@@ -34,8 +34,8 @@
 	"outputItems": ["phase-fabric/10"],
 	
 	"drawer": {
-		"type":"DrawMulti",
-		"drawers":[
+		"type": "DrawMulti",
+		"drawers": [
 			{
 				"type": "DrawRegion",
 				"suffix": "-bottom",

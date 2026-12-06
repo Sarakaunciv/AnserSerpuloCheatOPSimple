@@ -9,6 +9,7 @@
 	"requirements": ["silicon/2000"],
 	"category": "power",
 	"research": "BatterySilican",
+	"researchCostMultiplier": 0.1,
 	
 	//specs,
 
