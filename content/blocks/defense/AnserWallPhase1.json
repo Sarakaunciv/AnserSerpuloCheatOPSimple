@@ -16,7 +16,7 @@
 	//specs,
 
 	"size": 1,
-	"health": 500,
+	"health": 1000,
 	"buildTime": 10,
 	"absorbLasers": false,
 	
