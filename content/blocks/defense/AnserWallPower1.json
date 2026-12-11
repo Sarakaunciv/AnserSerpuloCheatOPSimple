@@ -4,7 +4,7 @@
 
 	"type": "ShieldWall",
 	"name": "AnserWallPower1",
-	"description": "Power of Anser make the strongest wall. Absorb laser and have shield",
+	"description": "Power of Anser make the strongest wall. Absorb laser and have shield. Wall that is larger than 2 has abug where they wont absorb laser properly.",
 
 	//campaign,
 
@@ -25,7 +25,7 @@
 	"regenSpeed": 600,
 	
 	"hasPower": true,
-	"consumes": {"power": 60},
+	"consumes": {"power": 10},
 	"conductivePower": true,
 	"canOverdrive": false,
 }

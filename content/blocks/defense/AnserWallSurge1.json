@@ -4,7 +4,7 @@
 
 	"type": "Wall",
 	"name": "AnserWallSurge1",
-	"description": "Wall made off dense alloy. Absorb laser",
+	"description": "Wall made off dense alloy. Absorb laser. Wall that is larger than 2 has abug where they wont absorb laser properly.",
 
 	//campaign,
 

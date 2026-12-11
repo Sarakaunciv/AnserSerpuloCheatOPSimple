@@ -21,7 +21,7 @@
 	//specs,
 
 	"size": 5,
-	"health": 500000,
+	"health": 1000000,
 	"buildTime": 3000,
 	
 	"rotateSpeed": 6,
@@ -48,6 +48,7 @@
 			"rangeChange": 320,
 			"ammoMultiplier": 1,
 			
+			"keepVelocity": false,
 			"type": BasicBulletType,
 			"backColor": 53565c,
 			"frontColor": 53565c,
@@ -63,11 +64,12 @@
 			"lifetime": 52,
 			"speed": 16,
 			
-			"damage": 400000,
+			"damage": 600000,
 			"splashDamageRadius": 80,
 			"splashDamage": 100000,
 			"splashDamagePierce": true,
-			"buildingDamageMultiplier": 0.01,
+			"buildingDamageMultiplier": 0,
+			"collidesTiles": false,
 			"pierce": false,
 			"pierceBuilding": false,
 			"hittable": false,
@@ -87,11 +89,12 @@
 			"ammoMultiplier": 6,
 			
 			//Dummy
+			"keepVelocity": false,
 			"type": BasicBulletType,
 			"lifetime": 1,
 			"speed": 360,
 			
-			"damage": 20000,
+			"damage": 40000,
 			"instantDisappear": true,
 			"collides": false,
 			"hittable": false,
@@ -110,6 +113,7 @@
 			"fragOffsetMin": 0,
 			"fragOffsetMax": 0,
 			"fragBullet": {
+				"keepVelocity": false,
 				"type": ShrapnelBulletType,
 				"hitEffect": none,
 				"despawnEffect": none,
@@ -121,13 +125,15 @@
 				"hitLarge": true,
 				"serrations": 0,
 				
-				"damage": 20000,
-				"buildingDamageMultiplier": 0.01,
+				"damage": 40000,
+				"buildingDamageMultiplier": 0,
+				"collidesTiles": false,
 			}
 		},
 		"surge-alloy": {
 			"ammoMultiplier": 1,
 			
+			"keepVelocity": false,
 			"type": BasicBulletType,
 			"backColor": f3e979,
 			"frontColor": f3e979,
@@ -143,11 +149,12 @@
 			"lifetime": 32,
 			"speed": 16,
 			
-			"damage": 400000,
+			"damage": 900000,
 			"splashDamageRadius": 120,
-			"splashDamage": 100000,
+			"splashDamage": 150000,
 			"splashDamagePierce": true,
-			"buildingDamageMultiplier": 0.01,
+			"buildingDamageMultiplier": 0,
+			"collidesTiles": false,
 			"pierce": false,
 			"pierceBuilding": false,
 			"hittable": false,
@@ -170,19 +177,21 @@
 			"fragOffsetMin": 0,
 			"fragOffsetMax": 0,
 			"fragBullet": {
+				"keepVelocity": false,
 				"type": ShrapnelBulletType,
 				"hitEffect": none,
 				"despawnEffect": none,
 				
-				"length": 120,
-				"width": 4,
+				"length": 160,
+				"width": 6,
 				"fromColor": f3e979,
 				"toColor": f3e979,
 				"hitLarge": true,
 				"serrations": 0,
 				
-				"damage": 20000,
-				"buildingDamageMultiplier": 0.01,
+				"damage": 40000,
+				"buildingDamageMultiplier": 0,
+				"collidesTiles": false,
 				
 				"fragBullets": 1,
 				"fragOnHit": false,
@@ -193,25 +202,28 @@
 				"fragOffsetMin": 0,
 				"fragOffsetMax": 0,
 				"fragBullet": {
+					"keepVelocity": false,
 					"type": ShrapnelBulletType,
 					"hitEffect": none,
 					"despawnEffect": none,
 					
-					"length": 160,
-					"width": 4,
+					"length": 200,
+					"width": 8,
 					"fromColor": f3e979,
 					"toColor": f3e979,
 					"hitLarge": true,
 					"serrations": 0,
 					
-					"damage": 20000,
-					"buildingDamageMultiplier": 0.01,
+					"damage": 40000,
+					"buildingDamageMultiplier": 0,
+					"collidesTiles": false,
 				}
 			}
 		},
 		"phase-fabric": {
 			"ammoMultiplier": 1,
 			
+			"keepVelocity": false,
 			"type": BasicBulletType,
 			"backColor": f4ba6e,
 			"frontColor": f4ba6e,
@@ -227,13 +239,13 @@
 			"lifetime": 32,
 			"speed": 16,
 			
-			"damage": 20000,
+			"damage": 50000,
 			"splashDamageRadius": -1,
 			"splashDamage": 0,
 			"splashDamagePierce": true,
-			"buildingDamageMultiplier": 0.01,
+			"buildingDamageMultiplier": 0,
+			"collides": false,
 			"pierce": true,
-			"pierceBuilding": true,
 			"hittable": false,
 			"reflectable": false,
 			"absorbable": false,
@@ -251,6 +263,7 @@
 			"intervalSpread": 30,
 			"intervalAngle": 180,
 			"intervalBullet": {
+				"keepVelocity": false,
 				"type": ShrapnelBulletType,
 				"hitEffect": none,
 				"despawnEffect": none,
@@ -262,8 +275,9 @@
 				"hitLarge": true,
 				"serrations": 0,
 				
-				"damage": 20000,
-				"buildingDamageMultiplier": 0.01,
+				"damage": 50000,
+				"buildingDamageMultiplier": 0,
+				"collidesTiles": false,
 				
 				"status": melting,
 				"statusDuration": 600,

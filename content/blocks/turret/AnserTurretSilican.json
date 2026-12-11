@@ -17,7 +17,7 @@
 	//specs,
 
 	"size": 2,
-	"health": 2000,
+	"health": 4000,
 	"buildTime": 30,
 	
 	"rotateSpeed": 8,
@@ -44,6 +44,7 @@
 		"sand": {
 			"ammoMultiplier": 1,
 			
+			"keepVelocity": false,
 			"type": BasicBulletType,
 			"backColor": f7cba4,
 			"frontColor": f7cba4,
@@ -83,6 +84,7 @@
 		"scrap": {
 			"ammoMultiplier": 1,
 			
+			"keepVelocity": false,
 			"type": BasicBulletType,
 			"backColor": 777777,
 			"frontColor": 777777,
@@ -122,6 +124,7 @@
 		"copper": {
 			"ammoMultiplier": 1,
 			
+			"keepVelocity": false,
 			"type": BasicBulletType,
 			"backColor": d99d73,
 			"frontColor": d99d73,
@@ -163,6 +166,7 @@
 		"lead": {
 			"ammoMultiplier": 1,
 			
+			"keepVelocity": false,
 			"type": BasicBulletType,
 			"backColor": 8c7fa9,
 			"frontColor": 8c7fa9,
@@ -202,6 +206,7 @@
 		"metaglass": {
 			"ammoMultiplier": 1,
 			
+			"keepVelocity": false,
 			"type": BasicBulletType,
 			"backColor": ebeef5,
 			"frontColor": ebeef5,
@@ -241,6 +246,7 @@
 		"coal": {
 			"ammoMultiplier": 1,
 			
+			"keepVelocity": false,
 			"type": BasicBulletType,
 			"backColor": 272727,
 			"frontColor": 272727,
@@ -280,6 +286,7 @@
 		"graphite": {
 			"ammoMultiplier": 1,
 			
+			"keepVelocity": false,
 			"type": BasicBulletType,
 			"backColor": b2c6d2,
 			"frontColor": b2c6d2,
@@ -319,6 +326,7 @@
 		"silicon": {
 			"ammoMultiplier": 1,
 			
+			"keepVelocity": false,
 			"type": BasicBulletType,
 			"backColor": 53565c,
 			"frontColor": 53565c,
@@ -358,6 +366,7 @@
 		"spore-pod": {
 			"ammoMultiplier": 1,
 			
+			"keepVelocity": false,
 			"type": BasicBulletType,
 			"backColor": 7457ce,
 			"frontColor": 7457ce,
@@ -397,6 +406,7 @@
 		"pyratite": {
 			"ammoMultiplier": 1,
 			
+			"keepVelocity": false,
 			"type": BasicBulletType,
 			"backColor": ffaa5f,
 			"frontColor": ffaa5f,
@@ -436,6 +446,7 @@
 		"blast-compound": {
 			"ammoMultiplier": 1,
 			
+			"keepVelocity": false,
 			"type": BasicBulletType,
 			"backColor": ff795e,
 			"frontColor": ff795e,
@@ -475,6 +486,7 @@
 		"titanium": {
 			"ammoMultiplier": 1,
 			
+			"keepVelocity": false,
 			"type": BasicBulletType,
 			"backColor": 8da1e3,
 			"frontColor": 8da1e3,
@@ -514,6 +526,7 @@
 		"plastanium": {
 			"ammoMultiplier": 1,
 			
+			"keepVelocity": false,
 			"type": BasicBulletType,
 			"backColor": cbd97f,
 			"frontColor": cbd97f,
@@ -553,6 +566,7 @@
 		"surge-alloy": {
 			"ammoMultiplier": 1,
 			
+			"keepVelocity": false,
 			"type": BasicBulletType,
 			"backColor": f3e979,
 			"frontColor": f3e979,
@@ -598,6 +612,7 @@
 			"fragOffsetMin": 0,
 			"fragOffsetMax": 0,
 			"fragBullet": {
+				"keepVelocity": false,
 				"type": ShrapnelBulletType,
 				"hitEffect": none,
 				"despawnEffect": none,
@@ -616,6 +631,7 @@
 		"thorium": {
 			"ammoMultiplier": 1,
 			
+			"keepVelocity": false,
 			"type": BasicBulletType,
 			"backColor": f9a3c7,
 			"frontColor": f9a3c7,
@@ -655,6 +671,7 @@
 		"phase-fabric": {
 			"ammoMultiplier": 1,
 			
+			"keepVelocity": false,
 			"type": BasicBulletType,
 			"backColor": f4ba6e,
 			"frontColor": f4ba6e,
@@ -694,6 +711,7 @@
 		"beryllium": {
 			"ammoMultiplier": 1,
 			
+			"keepVelocity": false,
 			"type": BasicBulletType,
 			"backColor": 3a8f64,
 			"frontColor": 3a8f64,
@@ -733,6 +751,7 @@
 		"tungsten": {
 			"ammoMultiplier": 1,
 			
+			"keepVelocity": false,
 			"type": BasicBulletType,
 			"backColor": 768a9a,
 			"frontColor": 768a9a,
@@ -772,6 +791,7 @@
 		"oxide": {
 			"ammoMultiplier": 1,
 			
+			"keepVelocity": false,
 			"type": BasicBulletType,
 			"backColor": e4ffd6,
 			"frontColor": e4ffd6,
@@ -811,6 +831,7 @@
 		"carbide": {
 			"ammoMultiplier": 1,
 			
+			"keepVelocity": false,
 			"type": BasicBulletType,
 			"backColor": 89769a,
 			"frontColor": 89769a,

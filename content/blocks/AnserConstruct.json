@@ -24,65 +24,65 @@
 	"consumes": {"power": 300},
 
 	"plans": [
-	{
-		"unit": "Zatopud",
-		"requirements": ["silicon/40000","surge-alloy/16000","phase-fabric/24000"],
-		"time": 10800,
-	},
-	{
-		"unit": "Kerexa",
-		"requirements": ["silicon/30000","surge-alloy/10000","phase-fabric/40000"],
-		"time": 10800,
-	},
-	{
-		"unit": "Heliana",
-		"requirements": ["silicon/60000","surge-alloy/30000","phase-fabric/10000"],
-		"time": 10800,
-	},
-	{
-		"unit": "Bizawa",
-		"requirements": ["silicon/80000","surge-alloy/40000","phase-fabric/40000"],
-		"time": 21600,
-	},
-	{
-		"unit": "Ssangt",
-		"requirements": ["silicon/20000","surge-alloy/5000","phase-fabric/60000"],
-		"time": 21600,
-	},
-	{
-		"unit": "Rizzen",
-		"requirements": ["silicon/12000","surge-alloy/4000","phase-fabric/4000"],
-		"time": 3600,
-	},
-	{
-		"unit": "Basuva",
-		"requirements": ["silicon/16000","surge-alloy/6000"],
-		"time": 7200,
-	},
-	{
-		"unit": "AnserTank",
-		"requirements": ["silicon/9000","surge-alloy/2000"],
-		"time": 1800,
-	},
-	{
-		"unit": "VeryFlare",
-		"requirements": ["silicon/1500"],
-		"time": 360,
-	},
-	{
-		"unit": "Basbau",
-		"requirements": ["silicon/3000"],
-		"time": 720,
-	},
-	{
-		"unit": "Ssutela",
-		"requirements": ["silicon/1000","thorium/100"],
-		"time": 360,
-	},
-	{
-		"unit": "Tantau",
-		"requirements": ["silicon/200"],
-		"time": 30,
-	}
+		{
+			"unit": "Zatopud",
+			"requirements": ["silicon/40000","surge-alloy/16000","phase-fabric/24000"],
+			"time": 9000,
+		},
+		{
+			"unit": "Kerexa",
+			"requirements": ["silicon/30000","surge-alloy/10000","phase-fabric/40000"],
+			"time": 9000,
+		},
+		{
+			"unit": "Heliana",
+			"requirements": ["silicon/60000","surge-alloy/30000","phase-fabric/10000"],
+			"time": 9000,
+		},
+		{
+			"unit": "Bizawa",
+			"requirements": ["silicon/80000","surge-alloy/40000","phase-fabric/40000"],
+			"time": 12000,
+		},
+		{
+			"unit": "Ssangt",
+			"requirements": ["silicon/20000","surge-alloy/5000","phase-fabric/60000"],
+			"time": 12000,
+		},
+		{
+			"unit": "Rizzen",
+			"requirements": ["silicon/12000","surge-alloy/4000","phase-fabric/4000"],
+			"time": 2400,
+		},
+		{
+			"unit": "Basuva",
+			"requirements": ["silicon/16000","surge-alloy/6000"],
+			"time": 3600,
+		},
+		{
+			"unit": "Tenku",
+			"requirements": ["silicon/9000","surge-alloy/2000"],
+			"time": 1200,
+		},
+		{
+			"unit": "Tarau",
+			"requirements": ["silicon/1500"],
+			"time": 300,
+		},
+		{
+			"unit": "Basbau",
+			"requirements": ["silicon/3000"],
+			"time": 600,
+		},
+		{
+			"unit": "Ssutela",
+			"requirements": ["silicon/1000","thorium/100"],
+			"time": 300,
+		},
+		{
+			"unit": "Tantau",
+			"requirements": ["silicon/200"],
+			"time": 30,
+		}
 	],
 }

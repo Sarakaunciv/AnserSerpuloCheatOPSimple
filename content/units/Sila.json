@@ -89,6 +89,7 @@
 			"shootCone": 180,
 			"bullet": {
 				//Dummy
+				"keepVelocity": false,
 				"type": BasicBulletType,
 				"lifetime": 1,
 				"speed": 180,
@@ -112,6 +113,7 @@
 				"fragOffsetMin": 0,
 				"fragOffsetMax": 0,
 				"fragBullet": {
+					"keepVelocity": false,
 					"type": ShrapnelBulletType,
 					"hitEffect": none,
 					"despawnEffect": none,

@@ -45,6 +45,7 @@
 			"rotateSpeed": 20,
 			"shootCone": 180,
 			"bullet": {
+				"keepVelocity": false,
 				"type": BasicBulletType,
 				"backColor": 404040,
 				"frontColor": a0a0a0,

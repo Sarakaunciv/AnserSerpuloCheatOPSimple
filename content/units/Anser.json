@@ -1,0 +1,724 @@
+{
+	//details,
+
+	"name": "Anser",
+	"description": "The Ancestor. 150 mil health.",
+
+	//stats,
+
+	"type": "legs",
+	"legCount": 0,
+	"template": "ErekirUnitType",
+	
+	"flying": false,
+	"hovering": true,
+	"canDrown": false,
+	"lowAltitude": true,
+	"health": 150000000,
+	"armor": 15000,
+	"hitSize": 64,
+	"speed": 2,
+	"rotateSpeed": 3,
+	"accel": 0.1,
+	"drag": 0.2,
+	
+	"fogRadius": 120,
+	"immunities": ["spore-slowed","tarred","melting","freezing","sapped","electrified"],
+	"knockbackMultiplier": 0,
+	"strafePenalty": 1,
+	
+	//weapon,
+
+	"weapons": [
+		{
+			"name": Anser-weapon0,
+			"x": 24,
+			"y": -16,
+			"reload": 20,
+			"shootSound": shootArtillery,
+			"shootSoundVolume": 1.0,
+			"mirror": true,
+			"recoil": 6,
+			"shootX": 0,
+			"shootY": 16,
+			"soundPitchMin": 0.6,
+			"soundPitchMax": 0.9,
+			"ejectEffect": none,
+			"inaccuracy": 0,
+			"rotate": false,
+			"shootCone": 180,
+			"baseRotation": -90,
+			
+			"bullet": {
+				//Dummy
+				"keepVelocity": false,
+				"type": BasicBulletType,
+				"lifetime": 1,
+				"speed": 400,
+				
+				"damage": 330000,
+				"instantDisappear": true,
+				"collides": false,
+				"hittable": false,
+				"reflectable": false,
+				"absorbable": false,
+				
+				"hitEffect": none,
+				"despawnEffect": none,
+				
+				"fragBullets": 1,"fragOnHit": false,"fragRandomSpread": 0,"fragSpread": 0,"fragAngle": 0,"fragVelocityMin": 1,"fragOffsetMin": 0,"fragOffsetMax": 0,
+
+				"fragBullet": {
+					"keepVelocity": false,
+					"type": BasicBulletType,
+					"backColor": ffffff,
+					"frontColor": ffffff,
+					"mixColorFrom": ffffff,
+					"mixColorTo": ffffff,
+					"width": 32,
+					"height": 32,
+					"lifetime": 45,
+					"speed": 10,
+					"hitSound": explosion,
+					"hitSoundPitch": 1,
+					
+					"damage": 1,
+					"splashDamageRadius": 80,
+					"splashDamage": 330000,
+					"splashDamagePierce": true,
+					"buildingDamageMultiplier": 0.02,
+					"pierce": false,
+					"pierceBuilding": false,
+					"hittable": false,
+					"reflectable": false,
+					"absorbable": false,
+					"lightRadius": 0,
+					"lightColor": 000000,
+					"hitEffect": none,
+					"despawnEffect": none,
+					"hitColor": 000000,
+					"hitSize": 32,
+					
+					"trailColor": ffffffff,
+					"trailLength": 10,
+					"trailWidth": 6,
+					
+					"homingPower": 0.4,
+					"homingRange": 440,
+				}
+			}
+		},
+		{
+			"name": Anser-weapon0,
+			"x": 20,
+			"y": -28,
+			"reload": 30,
+			"shootSound": shootArtillery,
+			"shootSoundVolume": 1.0,
+			"mirror": true,
+			"recoil": 6,
+			"shootX": 0,
+			"shootY": 16,
+			"soundPitchMin": 0.6,
+			"soundPitchMax": 0.9,
+			"ejectEffect": none,
+			"inaccuracy": 0,
+			"rotate": false,
+			"shootCone": 180,
+			"baseRotation": -105,
+			
+			"bullet": {
+				//Dummy
+				"keepVelocity": false,
+				"type": BasicBulletType,
+				"lifetime": 1,
+				"speed": 400,
+				
+				"damage": 330000,
+				"instantDisappear": true,
+				"collides": false,
+				"hittable": false,
+				"reflectable": false,
+				"absorbable": false,
+				
+				"hitEffect": none,
+				"despawnEffect": none,
+				
+				"fragBullets": 1,"fragOnHit": false,"fragRandomSpread": 0,"fragSpread": 0,"fragAngle": 0,"fragVelocityMin": 1,"fragOffsetMin": 0,"fragOffsetMax": 0,
+
+				"fragBullet": {
+					"keepVelocity": false,
+					"type": BasicBulletType,
+					"backColor": ffffff,
+					"frontColor": ffffff,
+					"mixColorFrom": ffffff,
+					"mixColorTo": ffffff,
+					"width": 32,
+					"height": 32,
+					"lifetime": 45,
+					"speed": 10,
+					"hitSound": explosion,
+					"hitSoundPitch": 1,
+					
+					"damage": 1,
+					"splashDamageRadius": 80,
+					"splashDamage": 330000,
+					"splashDamagePierce": true,
+					"buildingDamageMultiplier": 0.02,
+					"pierce": false,
+					"pierceBuilding": false,
+					"hittable": false,
+					"reflectable": false,
+					"absorbable": false,
+					"lightRadius": 0,
+					"lightColor": 000000,
+					"hitEffect": none,
+					"despawnEffect": none,
+					"hitColor": 000000,
+					"hitSize": 32,
+					
+					"trailColor": ffffffff,
+					"trailLength": 10,
+					"trailWidth": 6,
+					
+					"homingPower": 0.4,
+					"homingRange": 440,
+				}
+			}
+		},
+		{
+			"name": Anser-weapon0,
+			"x": 16,
+			"y": -40,
+			"reload": 40,
+			"shootSound": shootArtillery,
+			"shootSoundVolume": 1.0,
+			"mirror": true,
+			"recoil": 6,
+			"shootX": 0,
+			"shootY": 16,
+			"soundPitchMin": 0.6,
+			"soundPitchMax": 0.9,
+			"ejectEffect": none,
+			"inaccuracy": 0,
+			"rotate": false,
+			"shootCone": 180,
+			"baseRotation": -120,
+			
+			"bullet": {
+				//Dummy
+				"keepVelocity": false,
+				"type": BasicBulletType,
+				"lifetime": 1,
+				"speed": 400,
+				
+				"damage": 330000,
+				"instantDisappear": true,
+				"collides": false,
+				"hittable": false,
+				"reflectable": false,
+				"absorbable": false,
+				
+				"hitEffect": none,
+				"despawnEffect": none,
+				
+				"fragBullets": 1,"fragOnHit": false,"fragRandomSpread": 0,"fragSpread": 0,"fragAngle": 0,"fragVelocityMin": 1,"fragOffsetMin": 0,"fragOffsetMax": 0,
+
+				"fragBullet": {
+					"keepVelocity": false,
+					"type": BasicBulletType,
+					"backColor": ffffff,
+					"frontColor": ffffff,
+					"mixColorFrom": ffffff,
+					"mixColorTo": ffffff,
+					"width": 32,
+					"height": 32,
+					"lifetime": 45,
+					"speed": 10,
+					"hitSound": explosion,
+					"hitSoundPitch": 1,
+					
+					"damage": 1,
+					"splashDamageRadius": 80,
+					"splashDamage": 330000,
+					"splashDamagePierce": true,
+					"buildingDamageMultiplier": 0.02,
+					"pierce": false,
+					"pierceBuilding": false,
+					"hittable": false,
+					"reflectable": false,
+					"absorbable": false,
+					"lightRadius": 0,
+					"lightColor": 000000,
+					"hitEffect": none,
+					"despawnEffect": none,
+					"hitColor": 000000,
+					"hitSize": 32,
+					
+					"trailColor": ffffffff,
+					"trailLength": 10,
+					"trailWidth": 6,
+					
+					"homingPower": 0.4,
+					"homingRange": 440,
+				}
+			}
+		},
+		{
+			"name": Anser-weapon1,
+			"x": 0,
+			"y": -8,
+			"reload": 600,
+			"shootSound": explosionReactor,
+			"shootSoundVolume": 1.0,
+			"mirror": false,
+			"recoil": -8,
+			"shootX": 0,
+			"shootY": 0,
+			"soundPitchMin": 0.4,
+			"soundPitchMax": 0.5,
+			"ejectEffect": none,
+			"inaccuracy": 0,
+			"rotate": false,
+			"shootCone": 180,
+			"bullet": {
+				"keepVelocity": false,
+				"type": BasicBulletType,
+				"backColor": 000000,"frontColor": 000000,"mixColorFrom": 000000,"mixColorTo": 000000,"width": 1,"height": 1,
+				"lifetime": 1,
+				"speed": 400,
+				"hitSound": none,
+				
+				"damage": 1,
+				"splashDamageRadius": 400,
+				"splashDamage": 1,
+				"splashDamagePierce": true,
+				"buildingDamageMultiplier": 0,
+				
+				"instantDisappear": true,
+				"hittable": false,
+				"reflectable": false,
+				"absorbable": false,
+				
+				"lightRadius": 0,"lightColor": 000000,
+				"hitEffect": none,
+				"despawnEffect": none,
+				"hitColor": 000000,"hitSize": 1,
+				
+				"status": melting,
+				"statusDuration": 3600,
+				
+				"fragBullets": 1,"fragOnHit": false,"fragRandomSpread": 0,"fragSpread": 0,"fragAngle": 0,"fragVelocityMin": 1,"fragOffsetMin": 0,"fragOffsetMax": 0,
+				"fragBullet": {
+					"keepVelocity": false,
+					"type": BasicBulletType,
+					"backColor": 000000,
+					"frontColor": 000000,
+					"width": 1,
+					"height": 1,
+					"lifetime": 1,
+					"speed": 1,
+					"hitSound": none,
+					
+					"damage": 1,
+					"splashDamageRadius": 400,
+					"splashDamage": 1,
+					"splashDamagePierce": true,
+					"buildingDamageMultiplier": 0,
+					"hittable": false,
+					"reflectable": false,
+					"absorbable": false,
+					"instantDisappear": true,
+					
+					"lightRadius": 0,
+					"hitEffect": none,
+					"despawnEffect": none,
+					"hitSize": 16,
+					
+					"status": sapped,
+					"statusDuration": 3600,
+				}
+			}
+		},
+		{
+			"name": Blank,
+			"x": 0,
+			"y": 0,
+			"reload": 400,
+			"shootSound": none,
+			"shootSoundVolume": 1,
+			"mirror": false,
+			"recoil": 0,
+			"shootX": 0,
+			"shootY": 40,
+			"soundPitchMin": 0.1,
+			"soundPitchMax": 0.2,
+			"ejectEffect": none,
+			"inaccuracy": 0,
+			"rotate": false,
+			"shootCone": 6,
+			"shootStatus": unmoving,
+			"shootStatusDuration": 46,
+			"bullet": {
+				//Dummy
+				"keepVelocity": false,
+				"type": BasicBulletType,
+				"lifetime": 1,
+				"speed": 400,
+				
+				"damage": 72000000,
+				"buildingDamageMultiplier": 0.02,
+				"instantDisappear": true,
+				"collides": false,
+				"hittable": false,
+				"reflectable": false,
+				"absorbable": false,
+				
+				"hitEffect": none,
+				"despawnEffect": none,
+				
+				"spawnBullets": [
+					{
+						"keepVelocity": false,
+						"type": BasicBulletType,
+						"lifetime": 46,
+						"speed": 0,
+						
+						"damage": 880000,
+						"buildingDamageMultiplier": 0.02,
+						"instantDisappear": false,
+						"collides": false,
+						"hittable": false,
+						"reflectable": false,
+						"absorbable": false,
+						
+						"hitEffect": none,
+						"despawnEffect": none,
+						"hitSound": shootToxopidShotgun,
+						"hitSoundPitch": 0.4,
+						"hitSoundPitchRange": 0.1,
+						
+						"intervalBullets": 6,
+						"bulletInterval": 4,
+						"intervalRandomSpread": 40,
+						"intervalSpread": 60,
+						"intervalAngle": 0,
+						"intervalBullet": {
+							"keepVelocity": false,
+							"type": ShrapnelBulletType,
+							"hitEffect": none,
+							"despawnEffect": none,
+							
+							"length": 40,
+							"width": 16,
+							"fromColor": ffffff,
+							"toColor": ffffff,
+							"hitLarge": true,
+							"serrations": 0,
+							
+							"damage": 880000,
+							"buildingDamageMultiplier": 0.02,
+							"laserAbsorb": false,
+						},
+						
+						"fragBullets": 60,
+						"fragOnHit": false,
+						"fragRandomSpread": 0,
+						"fragSpread": 1,
+						"fragAngle": 0,
+						"fragVelocityMin": 1,
+						"fragOffsetMin": 0,
+						"fragOffsetMax": 0,
+						"fragBullet": {
+							"keepVelocity": false,
+							"type": ShrapnelBulletType,
+							"hitEffect": none,
+							"despawnEffect": none,
+							
+							"length": 420,
+							"width": 4,
+							"fromColor": ffffff,
+							"toColor": ffffff,
+							"hitLarge": true,
+							"serrations": 0,
+							
+							"damage": 1200000,
+							"buildingDamageMultiplier": 0.02,
+							"laserAbsorb": false,
+						}
+					},
+					{
+						"angleOffset": 180,
+						
+						"keepVelocity": false,
+						"type": BasicBulletType,
+						"lifetime": 15,
+						"speed": 0.1,
+						"rotateSpeed": 12,
+						
+						"damage": 880000,
+						"buildingDamageMultiplier": 0.02,
+						"instantDisappear": false,
+						"collides": false,
+						"hittable": false,
+						"reflectable": false,
+						"absorbable": false,
+						
+						"hitEffect": none,
+						"despawnEffect": none,
+						
+						"intervalBullets": 1,
+						"bulletInterval": 1,
+						"intervalRandomSpread": 0,
+						"intervalSpread": 0,
+						"intervalAngle": 0,
+						"intervalBullet": {
+							"keepVelocity": false,
+							"type": ShrapnelBulletType,
+							"hitEffect": none,
+							"despawnEffect": none,
+							
+							"length": 80,
+							"width": 8,
+							"fromColor": ffffff,
+							"toColor": ffffff,
+							"hitLarge": true,
+							"serrations": 0,
+							
+							"damage": 880000,
+							"buildingDamageMultiplier": 0.02,
+							"laserAbsorb": false,
+						},
+						
+						"fragBullets": 1,"fragOnHit": false,"fragRandomSpread": 0,"fragSpread": 0,"fragAngle": 0,"fragVelocityMin": 1,"fragOffsetMin": 0,"fragOffsetMax": 0,
+						"fragBullet": {
+							"keepVelocity": false,
+							"type": BasicBulletType,
+							"lifetime": 15,
+							"speed": 0.1,
+							"rotateSpeed": 12,
+							
+							"damage": 880000,
+							"buildingDamageMultiplier": 0.02,
+							"instantDisappear": false,
+							"collides": false,
+							"hittable": false,
+							"reflectable": false,
+							"absorbable": false,
+							
+							"hitEffect": none,
+							"despawnEffect": none,
+							
+							"intervalBullets": 1,
+							"bulletInterval": 1,
+							"intervalRandomSpread": 0,
+							"intervalSpread": 0,
+							"intervalAngle": 0,
+							"intervalBullet": {
+								"keepVelocity": false,
+								"type": ShrapnelBulletType,
+								"hitEffect": none,
+								"despawnEffect": none,
+								
+								"length": 120,
+								"width": 8,
+								"fromColor": ffffff,
+								"toColor": ffffff,
+								"hitLarge": true,
+								"serrations": 0,
+								
+								"damage": 880000,
+								"buildingDamageMultiplier": 0.02,
+								"laserAbsorb": false,
+							},
+							
+							"fragBullets": 1,"fragOnHit": false,"fragRandomSpread": 0,"fragSpread": 0,"fragAngle": 0,"fragVelocityMin": 1,"fragOffsetMin": 0,"fragOffsetMax": 0,
+							"fragBullet": {
+								"keepVelocity": false,
+								"type": BasicBulletType,
+								"lifetime": 15,
+								"speed": 0.1,
+								"rotateSpeed": 12,
+								
+								"damage": 880000,
+								"buildingDamageMultiplier": 0.02,
+								"instantDisappear": false,
+								"collides": false,
+								"hittable": false,
+								"reflectable": false,
+								"absorbable": false,
+								
+								"hitEffect": none,
+								"despawnEffect": none,
+								
+								"intervalBullets": 1,
+								"bulletInterval": 1,
+								"intervalRandomSpread": 0,
+								"intervalSpread": 0,
+								"intervalAngle": 0,
+								"intervalBullet": {
+									"keepVelocity": false,
+									"type": ShrapnelBulletType,
+									"hitEffect": none,
+									"despawnEffect": none,
+									
+									"length": 160,
+									"width": 8,
+									"fromColor": ffffff,
+									"toColor": ffffff,
+									"hitLarge": true,
+									"serrations": 0,
+									
+									"damage": 880000,
+									"buildingDamageMultiplier": 0.02,
+									"laserAbsorb": false,
+								},
+							}
+						}
+					},
+					{
+						"angleOffset": 180,
+						
+						"keepVelocity": false,
+						"type": BasicBulletType,
+						"lifetime": 15,
+						"speed": 0.1,
+						"rotateSpeed": -12,
+						
+						"damage": 880000,
+						"buildingDamageMultiplier": 0.02,
+						"instantDisappear": false,
+						"collides": false,
+						"hittable": false,
+						"reflectable": false,
+						"absorbable": false,
+						
+						"hitEffect": none,
+						"despawnEffect": none,
+						
+						"intervalBullets": 1,
+						"bulletInterval": 1,
+						"intervalRandomSpread": 0,
+						"intervalSpread": 0,
+						"intervalAngle": 0,
+						"intervalBullet": {
+							"keepVelocity": false,
+							"type": ShrapnelBulletType,
+							"hitEffect": none,
+							"despawnEffect": none,
+							
+							"length": 80,
+							"width": 8,
+							"fromColor": ffffff,
+							"toColor": ffffff,
+							"hitLarge": true,
+							"serrations": 0,
+							
+							"damage": 880000,
+							"buildingDamageMultiplier": 0.02,
+							"laserAbsorb": false,
+						},
+						
+						"fragBullets": 1,"fragOnHit": false,"fragRandomSpread": 0,"fragSpread": 0,"fragAngle": 0,"fragVelocityMin": 1,"fragOffsetMin": 0,"fragOffsetMax": 0,
+						"fragBullet": {
+							"keepVelocity": false,
+							"type": BasicBulletType,
+							"lifetime": 15,
+							"speed": 0.1,
+							"rotateSpeed": -12,
+							
+							"damage": 880000,
+							"buildingDamageMultiplier": 0.02,
+							"instantDisappear": false,
+							"collides": false,
+							"hittable": false,
+							"reflectable": false,
+							"absorbable": false,
+							
+							"hitEffect": none,
+							"despawnEffect": none,
+							
+							"intervalBullets": 1,
+							"bulletInterval": 1,
+							"intervalRandomSpread": 0,
+							"intervalSpread": 0,
+							"intervalAngle": 0,
+							"intervalBullet": {
+								"keepVelocity": false,
+								"type": ShrapnelBulletType,
+								"hitEffect": none,
+								"despawnEffect": none,
+								
+								"length": 120,
+								"width": 8,
+								"fromColor": ffffff,
+								"toColor": ffffff,
+								"hitLarge": true,
+								"serrations": 0,
+								
+								"damage": 880000,
+								"buildingDamageMultiplier": 0.02,
+								"laserAbsorb": false,
+							},
+							
+							"fragBullets": 1,"fragOnHit": false,"fragRandomSpread": 0,"fragSpread": 0,"fragAngle": 0,"fragVelocityMin": 1,"fragOffsetMin": 0,"fragOffsetMax": 0,
+							"fragBullet": {
+								"keepVelocity": false,
+								"type": BasicBulletType,
+								"lifetime": 15,
+								"speed": 0.1,
+								"rotateSpeed": -12,
+								
+								"damage": 880000,
+								"buildingDamageMultiplier": 0.02,
+								"instantDisappear": false,
+								"collides": false,
+								"hittable": false,
+								"reflectable": false,
+								"absorbable": false,
+								
+								"hitEffect": none,
+								"despawnEffect": none,
+								
+								"intervalBullets": 1,
+								"bulletInterval": 1,
+								"intervalRandomSpread": 0,
+								"intervalSpread": 0,
+								"intervalAngle": 0,
+								"intervalBullet": {
+									"keepVelocity": false,
+									"type": ShrapnelBulletType,
+									"hitEffect": none,
+									"despawnEffect": none,
+									
+									"length": 160,
+									"width": 8,
+									"fromColor": ffffff,
+									"toColor": ffffff,
+									"hitLarge": true,
+									"serrations": 0,
+									
+									"damage": 880000,
+									"buildingDamageMultiplier": 0.02,
+									"laserAbsorb": false,
+								},
+							}
+						}
+					}
+				]
+			}
+		}
+	]
+
+	//campaign,
+
+	"research": {
+		"parent": "AnserPowerConstruct",
+		"requirements": [
+			"silicon/8000000",
+			"surge-alloy/8000000",
+			"phase-fabric/8000000",
+		],
+		"objectives": ["Ziraz", "Hivuni", "Korosu", "Buara", "Ssoara"]
+	}
+}

@@ -33,10 +33,10 @@
 	"health": 5400000,
 	"armor": 540,
 	"hitSize": 48,
-	"speed": 3,
+	"speed": 6,
 	"rotateSpeed": 2.5,
-	"accel": 0.05,
-	"drag": 0.1,
+	"accel": 0.1,
+	"drag": 0.2,
 	
 	"fogRadius": 60,
 	"immunities": ["spore-slowed","tarred","melting","freezing","sapped","electrified"],
@@ -67,6 +67,7 @@
 			
 			"bullet": {
 				//Dummy
+				"keepVelocity": false,
 				"type": BasicBulletType,
 				"lifetime": 1,
 				"speed": 280,
@@ -90,6 +91,7 @@
 				"fragOffsetMin": 0,
 				"fragOffsetMax": 0,
 				"fragBullet": {
+					"keepVelocity": false,
 					"type": ShrapnelBulletType,
 					"hitEffect": none,
 					"despawnEffect": none,
@@ -109,6 +111,7 @@
 					
 					"spawnBullets": [
 						{
+							"keepVelocity": false,
 							"type": ShrapnelBulletType,
 							"hitEffect": none,
 							"despawnEffect": none,
@@ -144,13 +147,14 @@
 			"soundPitchMin": 0.2,
 			"soundPitchMax": 0.2,
 			"ejectEffect": none,
-			"inaccuracy": 10,
+			"inaccuracy": 0,
 			"rotate": false,
 			"shootCone": 180,
 			"baseRotation": -150,
 			
 			"bullet": {
 				//Dummy
+				"keepVelocity": false,
 				"type": BasicBulletType,
 				"lifetime": 1,
 				"speed": 280,
@@ -168,6 +172,7 @@
 				"fragBullets": 1,"fragOnHit": false,"fragRandomSpread": 0,"fragSpread": 0,"fragAngle": 0,"fragVelocityMin": 1,"fragOffsetMin": 0,"fragOffsetMax": 0,
 
 				"fragBullet": {
+					"keepVelocity": false,
 					"type": BasicBulletType,
 					"backColor": ff0000,
 					"frontColor": ff0080,
@@ -209,6 +214,7 @@
 					
 					"fragBullets": 1,"fragOnHit": false,"fragRandomSpread": 0,"fragSpread": 0,"fragAngle": 0,"fragVelocityMin": 1,"fragOffsetMin": 0,"fragOffsetMax": 0,
 					"fragBullet": {
+						"keepVelocity": false,
 						"type": BasicBulletType,
 						"backColor": ff0000,
 						"frontColor": ff0080,
@@ -421,7 +427,7 @@
 	//campaign,
 
 	"research": {
-		"parent": "AnserPowerConstruct",
+		"parent": "Zatopud",
 		"requirements": [
 			"silicon/3200000",
 			"surge-alloy/1600000",

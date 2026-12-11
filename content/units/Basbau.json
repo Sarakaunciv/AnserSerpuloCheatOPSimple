@@ -48,6 +48,7 @@
 			"shootCone": 180,
 			"bullet": {
 				//Dummy
+				"keepVelocity": false,
 				"type": BasicBulletType,
 				"lifetime": 1,
 				"speed": 64,
@@ -71,6 +72,7 @@
 				"fragOffsetMin": 0,
 				"fragOffsetMax": 0,
 				"fragBullet": {
+					"keepVelocity": false,
 					"type": BasicBulletType,
 					"backColor": 000000,
 					"frontColor": 000000,
@@ -102,6 +104,7 @@
 					"intervalSpread": 15,
 					"intervalAngle": -120,
 					"intervalBullet": {
+						"keepVelocity": false,
 						"type": ShrapnelBulletType,
 						"hitEffect": none,
 						"despawnEffect": none,
@@ -124,7 +127,7 @@
 	//campaign,
 
 	"research": {
-		"parent": "VeryFlare",
+		"parent": "Tarau",
 		"requirements": [
 			"silicon/60000",
 		]

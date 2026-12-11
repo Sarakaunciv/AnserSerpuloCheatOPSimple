@@ -50,6 +50,7 @@
 			"shootCone": 180,
 			"bullet": {
 				//Dummy
+				"keepVelocity": false,
 				"type": BasicBulletType,
 				"lifetime": 1,
 				"speed": 110,
@@ -73,6 +74,7 @@
 				"fragOffsetMin": 0,
 				"fragOffsetMax": 0,
 				"fragBullet": {
+					"keepVelocity": false,
 					"type": BasicBulletType,
 					"backColor": 000000,
 					"frontColor": 000000,
@@ -103,6 +105,7 @@
 					"intervalSpread": 60,
 					"intervalAngle": -180,
 					"intervalBullet": {
+						"keepVelocity": false,
 						"type": ShrapnelBulletType,
 						"hitEffect": none,
 						"despawnEffect": none,
@@ -117,7 +120,7 @@
 						"damage": 6500,
 						"laserAbsorb": false,
 						"buildingDamageMultiplier": 0.75,
-					}
+					},
 				}
 			}
 		}

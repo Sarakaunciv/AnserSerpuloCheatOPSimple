@@ -24,7 +24,7 @@
 	"regenSpeed": 675,
 	
 	"hasPower": true,
-	"consumes": {"power": 45},
+	"consumes": {"power": 9},
 	"conductivePower": true,
 	"canOverdrive": false,
 }

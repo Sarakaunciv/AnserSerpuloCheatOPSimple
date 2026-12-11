@@ -1,7 +1,7 @@
 {
 	//details,
 
-	"name": "VeryFlare",
+	"name": "Tarau",
 	"description": "Mid defense and damage. Tier 4 unit.",
 
 	//stats,
@@ -28,7 +28,7 @@
 
 	"weapons": [
 		{
-			"name": VeryFlare-weapon,
+			"name": Tarau-weapon,
 			"x": 0,
 			"y": 0,
 			"reload": 15,
@@ -46,6 +46,7 @@
 			"rotateSpeed": 4,
 			"shootCone": 180,
 			"bullet": {
+				"keepVelocity": false,
 				"type": BasicBulletType,
 				"backColor": aa0000,
 				"frontColor": ffaa44,

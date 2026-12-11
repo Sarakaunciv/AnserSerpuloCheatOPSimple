@@ -1,0 +1,31 @@
+
+{
+	//details,
+
+	"type": "ItemSource",
+	"name": "SerpuloDimensionalLandingPad",
+	"description": "Not over power just normal. A landing-pad that does not need launch-pad. It pull resource from other dimension. Speed is like normal landing-pad. Water use also the same. This is for those who dont want to set up launch-pad every time they change sector.",
+
+	//campaign,
+
+	"requirements": ["copper/200","graphite/100","titanium/100",],
+	"category": "effect",
+	"research": "landing-pad",
+	
+	//specs,
+
+	"size": 4,
+	"health": 1600,
+	
+	"liquidCapacity": 300,
+	"canOverdrive": false,
+	"itemsPerSecond": 20,
+	
+	"consumes": {
+		"liquids": {
+			"liquids": [
+				"water/5",
+			]
+		}
+	},
+}

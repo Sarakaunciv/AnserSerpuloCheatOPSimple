@@ -14,7 +14,7 @@
 	"health": 600000,
 	"armor": 60,
 	"hitSize": 48,
-	"speed": 40,
+	"speed": 4,
 	"rotateSpeed": 5,
 	"accel": 0.1,
 	"drag": 0.2,
@@ -47,6 +47,7 @@
 			"rotateSpeed": 4,
 			"shootCone": 180,
 			"bullet": {
+				"keepVelocity": false,
 				"type": BasicBulletType,
 				"backColor": 000000,"frontColor": 000000,"mixColorFrom": 000000,"mixColorTo": 000000,"width": 1,"height": 1,
 				"lifetime": 1,
@@ -54,7 +55,7 @@
 				"hitSound": none,
 				
 				"damage": 300000,
-				"splashDamageRadius": 240,
+				"splashDamageRadius": 480,
 				"splashDamage": 1,
 				"splashDamagePierce": true,
 				
@@ -74,6 +75,7 @@
 				
 				"fragBullets": 1,"fragOnHit": false,"fragRandomSpread": 0,"fragSpread": 0,"fragAngle": 0,"fragVelocityMin": 1,"fragOffsetMin": 0,"fragOffsetMax": 0,
 				"fragBullet": {
+					"keepVelocity": false,
 					"type": BasicBulletType,
 					"backColor": 000000,
 					"frontColor": 000000,
@@ -84,10 +86,10 @@
 					"hitSound": none,
 					
 					"damage": 0,
-					"splashDamageRadius": 240,
-					"splashDamage": 300000,
+					"splashDamageRadius": 480,
+					"splashDamage": 150000,
 					"splashDamagePierce": true,
-					"buildingDamageMultiplier": 0.01,
+					"buildingDamageMultiplier": 0,
 					"hittable": false,
 					"reflectable": false,
 					"absorbable": false,
@@ -97,6 +99,34 @@
 					"hitEffect": none,
 					"despawnEffect": none,
 					"hitSize": 16,
+				
+					"fragBullets": 1,"fragOnHit": false,"fragRandomSpread": 0,"fragSpread": 0,"fragAngle": 0,"fragVelocityMin": 1,"fragOffsetMin": 0,"fragOffsetMax": 0,
+					"fragBullet": {
+						"keepVelocity": false,
+						"type": BasicBulletType,
+						"backColor": 000000,
+						"frontColor": 000000,
+						"width": 1,
+						"height": 1,
+						"lifetime": 3,
+						"speed": 1,
+						"hitSound": none,
+						
+						"damage": 0,
+						"splashDamageRadius": 240,
+						"splashDamage": 150000,
+						"splashDamagePierce": true,
+						"buildingDamageMultiplier": 0.01,
+						"hittable": false,
+						"reflectable": false,
+						"absorbable": false,
+						"instantDisappear": true,
+						
+						"lightRadius": 0,
+						"hitEffect": none,
+						"despawnEffect": none,
+						"hitSize": 16,
+					}
 				}
 			}
 		}

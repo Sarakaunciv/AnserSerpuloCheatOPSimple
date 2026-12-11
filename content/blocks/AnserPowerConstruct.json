@@ -26,90 +26,95 @@
 	"consumes": {"power": 1500},
 
 	"plans": [
-	{
-		"unit": "Ziraz",
-		"requirements": [],
-		"time": 10800,
-	},
-	{
-		"unit": "Korosu",
-		"requirements": [],
-		"time": 10800,
-	},
-	{
-		"unit": "Hivuni",
-		"requirements": [],
-		"time": 10800,
-	},
-	{
-		"unit": "Buara",
-		"requirements": [],
-		"time": 21600,
-	},
-	{
-		"unit": "Ssoara",
-		"requirements": [],
-		"time": 21600,
-	},
-	{
-		"unit": "Zatopud",
-		"requirements": [],
-		"time": 3600,
-	},
-	{
-		"unit": "Kerexa",
-		"requirements": [],
-		"time": 3600,
-	},
-	{
-		"unit": "Heliana",
-		"requirements": [],
-		"time": 3600,
-	},
-	{
-		"unit": "Bizawa",
-		"requirements": [],
-		"time": 7200,
-	},
-	{
-		"unit": "Ssangt",
-		"requirements": [],
-		"time": 7200,
-	},
-	{
-		"unit": "Rizzen",
-		"requirements": [],
-		"time": 1200,
-	},
-	{
-		"unit": "Basuva",
-		"requirements": [],
-		"time": 2400,
-	},
-	{
-		"unit": "AnserTank",
-		"requirements": [],
-		"time": 600,
-	},
-	{
-		"unit": "VeryFlare",
-		"requirements": [],
-		"time": 120,
-	},
-	{
-		"unit": "Basbau",
-		"requirements": [],
-		"time": 240,
-	},
-	{
-		"unit": "Ssutela",
-		"requirements": [],
-		"time": 120,
-	},
-	{
-		"unit": "Tantau",
-		"requirements": [],
-		"time": 10,
-	}
+		{
+			"unit": "Anser",
+			"requirements": [],
+			"time": 36000,
+		},
+		{
+			"unit": "Ziraz",
+			"requirements": [],
+			"time": 9000,
+		},
+		{
+			"unit": "Korosu",
+			"requirements": [],
+			"time": 9000,
+		},
+		{
+			"unit": "Hivuni",
+			"requirements": [],
+			"time": 9000,
+		},
+		{
+			"unit": "Buara",
+			"requirements": [],
+			"time": 12000,
+		},
+		{
+			"unit": "Ssoara",
+			"requirements": [],
+			"time": 12000,
+		},
+		{
+			"unit": "Zatopud",
+			"requirements": [],
+			"time": 3000,
+		},
+		{
+			"unit": "Kerexa",
+			"requirements": [],
+			"time": 3000,
+		},
+		{
+			"unit": "Heliana",
+			"requirements": [],
+			"time": 3000,
+		},
+		{
+			"unit": "Bizawa",
+			"requirements": [],
+			"time": 4000,
+		},
+		{
+			"unit": "Ssangt",
+			"requirements": [],
+			"time": 4000,
+		},
+		{
+			"unit": "Rizzen",
+			"requirements": [],
+			"time": 800,
+		},
+		{
+			"unit": "Basuva",
+			"requirements": [],
+			"time": 1200,
+		},
+		{
+			"unit": "Tenku",
+			"requirements": [],
+			"time": 400,
+		},
+		{
+			"unit": "Tarau",
+			"requirements": [],
+			"time": 100,
+		},
+		{
+			"unit": "Basbau",
+			"requirements": [],
+			"time": 200,
+		},
+		{
+			"unit": "Ssutela",
+			"requirements": [],
+			"time": 100,
+		},
+		{
+			"unit": "Tantau",
+			"requirements": [],
+			"time": 10,
+		}
 	],
 }

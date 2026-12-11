@@ -14,7 +14,7 @@
 	//specs,
 
 	"size": 3,
-	"health": 18000,
+	"health": 45000,
 	"buildTime": 300,
 	
 	"rotateSpeed": 4,
@@ -41,6 +41,7 @@
 		"graphite": {
 			"ammoMultiplier": 1,
 			
+			"keepVelocity": false,
 			"type": BasicBulletType,
 			"backColor": b2c6d2,
 			"frontColor": b2c6d2,
@@ -78,6 +79,7 @@
 		"silicon": {
 			"ammoMultiplier": 1,
 			
+			"keepVelocity": false,
 			"type": BasicBulletType,
 			"backColor": 53565c,
 			"frontColor": 53565c,
@@ -115,6 +117,7 @@
 		"thorium": {
 			"ammoMultiplier": 1,
 			
+			"keepVelocity": false,
 			"type": BasicBulletType,
 			"backColor": f9a3c7,
 			"frontColor": f9a3c7,
@@ -152,6 +155,7 @@
 		"surge-alloy": {
 			"ammoMultiplier": 1,
 			
+			"keepVelocity": false,
 			"type": BasicBulletType,
 			"backColor": f3e979,
 			"frontColor": f3e979,
@@ -195,6 +199,7 @@
 			"fragOffsetMin": 0,
 			"fragOffsetMax": 0,
 			"fragBullet": {
+				"keepVelocity": false,
 				"type": ShrapnelBulletType,
 				"hitEffect": none,
 				"despawnEffect": none,
@@ -213,6 +218,7 @@
 		"phase-fabric": {
 			"ammoMultiplier": 1,
 			
+			"keepVelocity": false,
 			"type": BasicBulletType,
 			"backColor": f4ba6e,
 			"frontColor": f4ba6e,

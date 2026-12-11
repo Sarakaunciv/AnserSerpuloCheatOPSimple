@@ -1,7 +1,7 @@
 {
 	//details,
 
-	"name": "AnserTank",
+	"name": "Tenku",
 	"description": "Mid defense and damage. Tier 5 unit.",
 
 	//stats,
@@ -26,7 +26,7 @@
 
 	"weapons": [
 		{
-			"name": AnserTank-weapon1,
+			"name": Tenku-weapon0,
 			"x": 0,
 			"y": 0,
 			"reload": 150,
@@ -44,6 +44,7 @@
 			"rotateSpeed": 0,
 			"shootCone": 180,
 			"bullet": {
+				"keepVelocity": false,
 				"type": ShrapnelBulletType,
 				"hitEffect": none,
 				"despawnEffect": none,
@@ -59,8 +60,8 @@
 			}
 		},
 		{
-			"name": AnserTank-weapon2,
-			"x": 8,
+			"name": Tenku-weapon1,
+			"x": 10,
 			"y": -5,
 			"reload": 10,
 			"shootSound": drillImpact,
@@ -77,6 +78,7 @@
 			"rotateSpeed": 20,
 			"shootCone": 180,
 			"bullet": {
+				"keepVelocity": false,
 				"type": BasicBulletType,
 				"backColor": aaaaaa,
 				"frontColor": ffaaaa,
@@ -107,7 +109,7 @@
 	//campaign,
 
 	"research": {
-		"parent": "VeryFlare",
+		"parent": "Tarau",
 		"requirements": [
 			"silicon/180000",
 			"surge-alloy/40000",

@@ -33,10 +33,10 @@
 	"health": 600000,
 	"armor": 60,
 	"hitSize": 40,
-	"speed": 4,
+	"speed": 8,
 	"rotateSpeed": 2.5,
-	"accel": 0.05,
-	"drag": 0.1,
+	"accel": 0.1,
+	"drag": 0.2,
 	
 	"fogRadius": 48,
 	"immunities": ["spore-slowed","tarred","melting","freezing"],
@@ -96,6 +96,7 @@
 			"rotate": false,
 			"shootCone": 180,
 			"bullet": {
+				"keepVelocity": false,
 				"type": BasicBulletType,
 				"backColor": ff8000,
 				"frontColor": ffaa44,
@@ -134,6 +135,7 @@
 				"fragOffsetMin": 0,
 				"fragOffsetMax": 0,
 				"fragBullet": {
+					"keepVelocity": false,
 					"type": BasicBulletType,
 					"backColor": ff8000,
 					"frontColor": ffaa44,

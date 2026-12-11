@@ -14,7 +14,7 @@
 	//specs,
 
 	"size": 4,
-	"health": 32000,
+	"health": 80000,
 	"buildTime": 450,
 	
 	"rotateSpeed": 12,
