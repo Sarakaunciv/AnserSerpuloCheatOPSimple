@@ -6,6 +6,7 @@
 
 	//campaign,
 
+	"shownPlanets":["serpulo","erekir"],
 	"requirements": ["silicon/500"],
 	"category": "liquid",
 	"research": "DrillSilicanFloor",

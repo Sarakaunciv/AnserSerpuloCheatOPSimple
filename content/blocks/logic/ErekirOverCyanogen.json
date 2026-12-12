@@ -1,0 +1,45 @@
+{
+	//details,
+
+	"type": "HeatCrafter",
+	"name": "ErekirOverCyanogen",
+	"description": "These type of factory does not need resource and can overheat. Conduct power.",
+
+	//campaign,
+
+	"shownPlanets":["erekir"],
+	"requirements": ["silicon/500","beryllium/500","carbide/100"],
+	"category": "liquid",
+	"research": {
+		"parent": "ErekirDOzone",
+		"requirements": ["silicon/5000","beryllium/5000","carbide/1000"],
+		"objectives": ["cyanogen"],
+	},
+	
+	//specs,
+
+	"size": 5,
+	"canOverdrive": false,
+	"health": 12500,
+	
+	"hasPower": true,
+	"hasLiquids": true,
+	"hasItems": false,
+	
+	"conductivePower": true,
+	"liquidCapacity": 600,
+	
+	"heatRequirement": 100,
+	"maxEfficiency": 10,
+	
+	"consumes": {"power": 20},
+	"outputLiquid": "cyanogen/1",
+	
+	"drawer": {
+		"type": "DrawMulti",
+		"drawers": [
+			"DrawDefault",
+			"DrawHeatInput",
+		]
+	},
+}

@@ -7,6 +7,7 @@
 
 	//campaign,
 
+	"shownPlanets":["serpulo","erekir"],
 	"requirements": ["silicon/4500","phase-fabric/500"],
 	"category": "effect",
 	"research": "SilicanOverdrive",
@@ -27,5 +28,5 @@
 	"hasLiquids": false,
 	"hasItems": false,
 	
-	"consumes": {"power": 100},
+	"consumes": {"power": 200},
 }

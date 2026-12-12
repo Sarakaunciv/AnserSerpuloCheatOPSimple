@@ -7,6 +7,7 @@
 
 	//campaign,
 
+	"shownPlanets":["serpulo","erekir"],
 	"requirements": ["silicon/25","surge-alloy/25","phase-fabric/50"],
 	"category": "distribution",
 	"research": {

@@ -1,0 +1,45 @@
+{
+	//details,
+
+	"type": "HeatCrafter",
+	"name": "ErekirOverCarbide",
+	"description": "These type of factory does not need resource and can overheat. Conduct power.",
+
+	//campaign,
+
+	"shownPlanets":["erekir"],
+	"requirements": ["silicon/4000","carbide/50"],
+	"category": "crafting",
+	"research": {
+		"parent": "ErekirDOxide",
+		"requirements": ["silicon/500000","carbide/50"],
+	},
+	
+	//specs,
+
+	"size": 5,
+	"canOverdrive": false,
+	"health": 12500,
+	
+	"hasPower": true,
+	"hasLiquids": false,
+	"hasItems": true,
+	
+	"conductivePower": true,
+	"itemCapacity": 100,
+	
+	"heatRequirement": 225,
+	"maxEfficiency": 10,
+	
+	"craftTime": 60,
+	"consumes": {"power": 20},
+	"outputItems": ["carbide/10"],
+	
+	"drawer": {
+		"type": "DrawMulti",
+		"drawers": [
+			"DrawDefault",
+			"DrawHeatInput",
+		]
+	},
+}

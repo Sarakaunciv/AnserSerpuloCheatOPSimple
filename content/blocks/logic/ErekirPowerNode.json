@@ -1,0 +1,25 @@
+{
+	//details,
+
+	"type": "PowerNode",
+	"name": "ErekirPowerNode",
+	"description": "Not over power just normal.",
+
+	//campaign,
+
+	"shownPlanets":["erekir"],
+	"requirements": ["silicon/10","beryllium/10"],
+	"category": "power",
+	"research": "beam-node",
+	
+	//specs,
+
+	"size": 2,
+	"health": 400,
+	
+	"laserRange": 20,
+	"maxNodes": 30,
+	"laserScale": 0.5,
+	"laserColor1": e0ffd8,
+	"laserColor2": d8e890,
+}

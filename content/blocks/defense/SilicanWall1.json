@@ -8,6 +8,7 @@
 
 	//campaign,
 
+	"shownPlanets":["serpulo","erekir"],
 	"requirements": ["silicon/20"],
 	"category": "defense",
 	"research": "SilicanDuplicator",

@@ -9,6 +9,8 @@
 	"type": "flying",
 	
 	"template": "ErekirUnitType",
+	"shownPlanets":["serpulo","erekir"],
+	"envDisabled": 0,
 	
 	"flying": true,
 	"health": 5400000,

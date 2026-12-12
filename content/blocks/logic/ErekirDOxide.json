@@ -1,0 +1,40 @@
+{
+	//details,
+
+	"type": "GenericCrafter",
+	"name": "ErekirDOxide",
+	"description": "These type of factory does not need resource but consume a lot of power. Conduct power. But this one require ozone.",
+
+	//campaign,
+
+	"shownPlanets":["erekir"],
+	"requirements": ["silicon/800","oxide/50"],
+	"category": "crafting",
+	"research": {
+		"parent": "DuplicateWaterSilican",
+		"requirements": [
+			"silicon/80000",
+			"oxide/50",
+		]
+	},
+	
+	//specs,
+
+	"size": 4,
+	"health": 8000,
+	
+	"hasPower": true,
+	"hasLiquids": true,
+	"hasItems": true,
+	
+	"conductivePower": true,
+	"liquidCapacity": 600,
+	"itemCapacity": 100,
+	
+	"craftTime": 60,
+	"consumes": {
+		"power": 40,
+		"liquid": {"liquid": "ozone","amount": 1}
+	},
+	"outputItems": ["oxide/10"],
+}

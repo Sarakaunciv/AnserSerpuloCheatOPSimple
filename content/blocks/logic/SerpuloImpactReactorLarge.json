@@ -8,6 +8,7 @@
 
 	//campaign,
 
+	"shownPlanets":["serpulo"],
 	"requirements": ["lead/10000","silicon/6000","graphite/8000","thorium/2000","surge-alloy/5000","metaglass/5000"],
 	"category": "power",
 	"research": "impact-reactor",

@@ -7,6 +7,7 @@
 
 	//campaign,
 
+	"shownPlanets":["serpulo"],
 	"requirements": ["silicon/200","plastanium/50"],
 	"category": "crafting",
 	"research": {

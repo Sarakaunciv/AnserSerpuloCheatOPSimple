@@ -1,0 +1,22 @@
+
+{
+	//details,
+
+	"type": "ConsumeGenerator",
+	"name": "ErekirSolarPanel",
+	"description": "Not over power just normal.",
+
+	//campaign,
+
+	"shownPlanets":["erekir"],
+	"requirements": ["silicon/80","beryllium/25"],
+	"category": "power",
+	"research": "ErekirPowerNode",
+	
+	//specs,
+
+	"size": 2,
+	"health": 400,
+	"powerProduction": 0.5,
+	"consumes": {},
+}

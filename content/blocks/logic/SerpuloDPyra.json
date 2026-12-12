@@ -7,10 +7,11 @@
 
 	//campaign,
 
+	"shownPlanets":["serpulo"],
 	"requirements": ["silicon/100","pyratite/1"],
 	"category": "crafting",
 	"research": {
-		"parent": "DuplicateWaterSilican",
+		"parent": "SerpuloMegaPress",
 		"requirements": [
 			"silicon/10000",
 			"pyratite/1",

@@ -6,10 +6,11 @@
 
 	//campaign,
 
+	"shownPlanets":["serpulo"],
 	"requirements": [],
 	"category": "effect",
 	"research": {
-		"parent": "SilicanDuplicator",
+		"parent": "SilicanVault",
 		"requirements": [
 			"silicon/100",
 		]

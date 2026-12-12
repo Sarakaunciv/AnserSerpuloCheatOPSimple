@@ -1,0 +1,35 @@
+{
+	//details,
+
+	"type": "GenericCrafter",
+	"name": "ErekirDOzone",
+	"description": "These type of factory does not need resource but use a lot of resource to build. Conduct power.",
+
+	//campaign,
+
+	"shownPlanets":["erekir"],
+	"requirements": ["graphite/400","silicon/500","beryllium/1300","tungsten/800"],
+	"category": "liquid",
+	"research": {
+		"parent": "ErekirDHydrogen",
+		"requirements": ["graphite/4000","silicon/5000","beryllium/13000","tungsten/8000"],
+	},
+	
+	//specs,
+
+	"size": 1,
+	"canOverdrive": false,
+	"buildTime": 2,
+	"health": 500,
+	
+	"hasPower": true,
+	"hasLiquids": true,
+	"hasItems": false,
+	
+	"conductivePower": true,
+	"liquidCapacity": 60,
+	
+	"craftTime": 60,
+	"consumes": {"power": 5},
+	"outputLiquid": "ozone/10",
+}

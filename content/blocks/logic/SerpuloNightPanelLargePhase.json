@@ -8,6 +8,7 @@
 
 	//campaign,
 
+	"shownPlanets":["serpulo"],
 	"requirements": ["lead/500","silicon/500","phase-fabric/250"],
 	"category": "power",
 	"research": "SerpuloNightPanelLarge",

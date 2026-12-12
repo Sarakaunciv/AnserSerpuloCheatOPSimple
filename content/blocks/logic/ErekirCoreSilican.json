@@ -1,0 +1,27 @@
+{
+	//details,
+
+	"type": "CoreBlock",
+	"name": "ErekirCoreSilican",
+
+	//campaign,
+
+	"shownPlanets":["erekir"],
+	"requirements": [],
+	"category": "effect",
+	"research": {
+		"parent": "SilicanVault",
+		"requirements": [
+			"silicon/100",
+		]
+	},
+	
+	//specs,
+
+	"size": 8,
+	"health": 64000,
+	"itemCapacity": 400000,
+	"unitCapModifier": 45,
+	"unitType": "Sieri",
+	
+}

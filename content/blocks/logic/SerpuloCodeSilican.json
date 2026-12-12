@@ -3,14 +3,15 @@
 
 	"type": "GenericCrafter",
 	"name": "SerpuloCodeSilican",
-	"description": "Hack the game for 1 silicon per sec. Does not count as cheating.",
+	"description": "Hack the game for 1 silicon per sec. Does not count as cheating. But overpower.",
 
 	//campaign,
 
+	"shownPlanets":["serpulo"],
 	"requirements": ["copper/5","lead/5"],
 	"category": "logic",
 	"research": {
-		"parent": "SourceLiquidSilican",
+		"parent": "SerpuloDrillLargeMech",
 		"requirements": [
 			"copper/5",
 			"lead/5",

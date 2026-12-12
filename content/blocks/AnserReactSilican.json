@@ -8,6 +8,7 @@
 
 	//campaign,
 
+	"shownPlanets":["serpulo","erekir"],
 	"requirements": ["silicon/50"],
 	"category": "power",
 	"research": {

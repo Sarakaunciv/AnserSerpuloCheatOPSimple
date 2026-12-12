@@ -1,0 +1,45 @@
+{
+	//details,
+
+	"type": "HeatProducer",
+	"name": "ErekirLargeSlagHeater",
+	"description": "Not over power just normal.",
+
+	//campaign,
+
+	"shownPlanets":["erekir"],
+	"requirements": ["beryllium/100","tungsten/250","oxide/100"],
+	"category": "crafting",
+	"research": "slag-heater",
+	
+	//specs,
+
+	"size": 4,
+	"canOverdrive": false,
+	"health": 2500,
+	
+	"hasPower": false,
+	"hasLiquids": true,
+	"hasItems": false,
+	
+	"liquidCapacity": 600,
+	
+	"consumes": {"liquid": {"liquid": "slag","amount": 10}},
+	"heatOutput": 120,
+
+	"drawer": {
+		"type": "DrawMulti",
+		"drawers": [
+			{
+				"type": "DrawRegion",
+				"suffix": "-bottom",
+			},
+			{
+				"type": "DrawLiquidTile",
+				"drawLiquid": "slag",
+			},
+			"DrawDefault",
+			"DrawHeatOutput",
+		]
+	},
+}

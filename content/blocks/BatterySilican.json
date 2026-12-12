@@ -7,9 +7,10 @@
 
 	//campaign,
 
+	"shownPlanets":["serpulo","erekir"],
 	"requirements": ["silicon/200"],
 	"category": "power",
-	"research": "SilicanConveyor",
+	"research": "SilicanDuplicator",
 	"researchCostMultiplier": 0.1,
 	
 	//specs,

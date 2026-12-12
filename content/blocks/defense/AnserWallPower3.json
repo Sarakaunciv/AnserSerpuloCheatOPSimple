@@ -7,6 +7,7 @@
 
 	//campaign,
 
+	"shownPlanets":["serpulo","erekir"],
 	"requirements": ["silicon/900","surge-alloy/900","phase-fabric/900"],
 	"category": "defense",
 	"research": "AnserWallPower2",

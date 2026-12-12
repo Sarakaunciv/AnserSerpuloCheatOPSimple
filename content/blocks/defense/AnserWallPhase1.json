@@ -8,6 +8,7 @@
 
 	//campaign,
 
+	"shownPlanets":["serpulo","erekir"],
 	"requirements": ["silicon/40","phase-fabric/40"],
 	"category": "defense",
 	"research": "SilicanWall1",

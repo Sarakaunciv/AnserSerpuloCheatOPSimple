@@ -6,6 +6,7 @@
 
 	//campaign,
 
+	"shownPlanets":["serpulo"],
 	"requirements": ["copper/96"],
 	"category": "production",
 	"research": {

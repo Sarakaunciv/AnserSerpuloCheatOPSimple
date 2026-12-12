@@ -7,6 +7,7 @@
 
 	//campaign,
 
+	"shownPlanets":["serpulo"],
 	"requirements": ["copper/1000","lead/1000","graphite/1000","metaglass/1000","silicon/1000","titanium/1000","plastanium/1000","pyratite/1000","blast-compound/1000","thorium/1000","surge-alloy/1000","phase-fabric/1000"],
 	"category": "crafting",
 	"research": "SerpuloAcceleratorSilican",

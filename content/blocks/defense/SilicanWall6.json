@@ -7,6 +7,7 @@
 
 	//campaign,
 
+	"shownPlanets":["serpulo","erekir"],
 	"requirements": ["silicon/720"],
 	"category": "defense",
 	"research": "SilicanWall5",

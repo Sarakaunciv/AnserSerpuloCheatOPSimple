@@ -7,6 +7,7 @@
 
 	//campaign,
 
+	"shownPlanets":["serpulo"],
 	"requirements": ["copper/500","lead/500","metaglass/100"],
 	"category": "turret",
 	"research": "wave",

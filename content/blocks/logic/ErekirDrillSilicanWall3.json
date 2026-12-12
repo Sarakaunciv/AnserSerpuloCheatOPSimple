@@ -1,0 +1,31 @@
+{
+	//details,
+
+	"type": "BeamDrill",
+	"name": "ErekirDrillSilicanWall3",
+
+	//campaign,
+
+	"shownPlanets":["erekir"],
+	"requirements": ["silicon/45"],
+	"category": "production",
+	"research": "ErekirDrillSilicanWall2",
+	
+	//specs,
+
+	"size": 3,
+	"canOverdrive": false,
+	"health": 4500,
+	
+	"optionalBoostIntensity": 1,
+	
+	"hasPower": true,
+	"hasLiquids": false,
+	"hasItems": true,
+	"itemCapacity": 60,
+	
+	"tier": 10,
+	"drillTime": 12,
+	"range": 20,
+	"consumes": {"power": 1.5},
+}

@@ -7,9 +7,10 @@
 
 	//campaign,
 
+	"shownPlanets":["serpulo","erekir"],
 	"requirements": ["silicon/1000"],
 	"category": "effect",
-	"research": "SilicanDuplicator",
+	"research": "BatterySilican",
 	
 	//specs,
 

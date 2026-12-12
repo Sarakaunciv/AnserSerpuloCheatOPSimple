@@ -9,6 +9,8 @@
 	"type": "legs",
 	"legCount": 0,
 	"template": "ErekirUnitType",
+	"shownPlanets":["serpulo","erekir"],
+	"envDisabled": 0,
 	
 	"flying": false,
 	"hovering": true,

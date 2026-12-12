@@ -8,10 +8,11 @@
 
 	//campaign,
 
+	"shownPlanets":["serpulo","erekir"],
 	"requirements": ["silicon/250"],
 	"category": "effect",
 	"research": {
-		"parent": "SilicanConveyor",
+		"parent": "SilicanUnloader",
 		"requirements": [
 			"silicon/2500",
 		]

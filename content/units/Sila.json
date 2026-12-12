@@ -7,6 +7,8 @@
 
 	"type": "payload",
 	"template": "ErekirUnitType",
+	"shownPlanets":["serpulo","erekir"],
+	"envDisabled": 0,
 	"flying": true,
 	"lowAltitude": true,
 	"health": 8000,

@@ -8,6 +8,7 @@
 
 	//campaign,
 
+	"shownPlanets":["serpulo","erekir"],
 	"requirements": [],
 	"category": "liquid",
 	"research": "SourceItemSilican",

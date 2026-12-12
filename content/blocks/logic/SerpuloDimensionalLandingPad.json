@@ -8,6 +8,7 @@
 
 	//campaign,
 
+	"shownPlanets":["serpulo"],
 	"requirements": ["copper/200","graphite/100","titanium/100",],
 	"category": "effect",
 	"research": "landing-pad",

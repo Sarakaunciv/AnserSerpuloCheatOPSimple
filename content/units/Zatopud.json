@@ -27,6 +27,8 @@
 	"hovering": true,
 	
 	"template": "ErekirUnitType",
+	"shownPlanets":["serpulo","erekir"],
+	"envDisabled": 0,
 	
 	"flying": false,
 	"canDrown": false,

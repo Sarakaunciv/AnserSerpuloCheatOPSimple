@@ -7,7 +7,8 @@
 
 	//campaign,
 
-	"requirements": ["lead/200","titanium/200","silicon/300","plastanium/100","surge-alloy/150","phase-fabric/100"],
+	"shownPlanets":["serpulo"],
+	"requirements": ["lead/200","titanium/200","silicon/300","plastanium/100","surge-alloy/150","phase-fabric/500"],
 	"category": "effect",
 	"research": "overdrive-dome",
 	
@@ -17,7 +18,7 @@
 	"canOverdrive": false,
 	"health": 4500,
 	
-	"range": 400,
+	"range": 600,
 	"speedBoost": 2.5,
 	"speedBoostPhase": 0,
 	"useTime": 300,
@@ -27,5 +28,5 @@
 	"hasLiquids": false,
 	"hasItems": false,
 	
-	"consumes": {"power": 15},
+	"consumes": {"power": 30},
 }

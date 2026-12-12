@@ -6,9 +6,15 @@
 
 	//campaign,
 
+	"shownPlanets":["serpulo","erekir"],
 	"requirements": ["silicon/150"],
 	"category": "production",
-	"research": "SilicanConveyor",
+	"research": {
+		"parent": "SilicanConveyor",
+		"requirements": [
+			"silicon/150",
+		]
+	},
 	
 	//specs,
 

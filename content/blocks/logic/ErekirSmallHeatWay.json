@@ -1,0 +1,30 @@
+
+{
+	//details,
+
+	"type": "HeatConductor",
+	"name": "ErekirSmallHeatWay",
+	"description": "Not over power just normal.",
+
+	//campaign,
+
+	"shownPlanets":["erekir"],
+	"requirements": ["silicon/10","tungsten/10"],
+	"category": "crafting",
+	"research": "heat-redirector",
+	
+	//specs,
+
+	"size": 1,
+	"health": 100,
+	
+	"drawer": {
+		"type": "DrawMulti",
+		"drawers": [
+			"DrawDefault",
+			"DrawHeatOutput",
+			"DrawHeatInput",
+		]
+	},
+	"regionRotated1": 1,
+}

@@ -7,6 +7,7 @@
 
 	//campaign,
 
+	"shownPlanets":["serpulo","erekir"],
 	"requirements": ["silicon/40000","surge-alloy/20000","phase-fabric/20000"],
 	"category": "turret",
 	"research": {

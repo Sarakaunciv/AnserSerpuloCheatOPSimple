@@ -6,10 +6,11 @@
 
 	//campaign,
 
+	"shownPlanets":["serpulo"],
 	"requirements": ["silicon/100000"],
 	"category": "effect",
 	"research": {
-		"parent": "SilicanOverdrive",
+		"parent": "SerpuloCoreSilican",
 		"requirements": [
 			"silicon/15000000",
 		]

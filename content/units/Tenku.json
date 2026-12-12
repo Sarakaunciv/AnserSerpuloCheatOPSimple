@@ -8,6 +8,8 @@
 
 	"type": "tank",
 	"template": "ErekirUnitType",
+	"shownPlanets":["serpulo","erekir"],
+	"envDisabled": 0,
 	"flying": false,
 	"hovering": true,
 	"canDrown": false,
