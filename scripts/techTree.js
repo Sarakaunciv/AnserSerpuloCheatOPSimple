@@ -15,7 +15,7 @@ function cloneTechNode(node, parent)
 }
 
 Events.on(ClientLoadEvent, () => {
-	const SilicanDuplicator = Vars.content.block("anser-serpulo-SilicanDuplicator");
+	const SilicanDuplicator = Vars.content.block("anser-SilicanDuplicator");
 	
 	const nodeCoreBastion = TechTree.all.find(node => node.content == Blocks.coreBastion);
 	
