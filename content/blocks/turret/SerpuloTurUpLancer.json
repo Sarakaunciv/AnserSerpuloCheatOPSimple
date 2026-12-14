@@ -1,0 +1,67 @@
+	{
+	//details,
+
+	"type": "PowerTurret",
+	"name": "SerpuloTurUpLancer",
+	"description": "Not over power just normal.",
+
+	//campaign,
+
+	"shownPlanets":["serpulo"],
+	"requirements": ["copper/600","lead/700","silicon/600","titanium/300"],
+	"category": "turret",
+	"research": "lancer",
+	"researchCostMultiplier": 0.1,
+	
+	//specs,
+
+	"size": 3,//4444
+	"health": 4500,//4444
+	
+	"rotateSpeed": 10,
+	"reload": 80,
+	"recoil": 3,
+	
+	"liquidCapacity": 600,
+	"coolantMultiplier": 0.5,//4444
+	"coolant": {
+		"type": ConsumeLiquid,
+		"liquid": cryofluid,
+		"amount": 2//4444,
+	},
+	"hasLiquids": true,
+	"hasItems": true,
+	
+	"canOverdrive": true,
+	"consumes": {"power": 60},//4444
+	
+	"range": 180,//4444
+	"inaccuracy": 0,//4444
+	"shootSound": "shootLancer",//4444
+	"soundPitchMin": 0.9,
+	"soundPitchMax": 1.1,
+	"shootCone": 5,//4444
+	"shootY": 0,
+	"targetGround": true,
+	"targetAir": false,
+	
+	"shootType": {
+		"collidesGround": true,
+		"collidesAir": false,
+		
+		"keepVelocity": false,
+		"type": ShrapnelBulletType,
+		"hitEffect": none,
+		"despawnEffect": none,
+		
+		"length": 200,
+		"width": 6,
+		"fromColor": 8da1e3,
+		"toColor": 8da1e3,
+		"hitLarge": true,
+		"serrations": 0,
+		
+		"damage": 1400,
+		"buildingDamageMultiplier": 0.1,
+	}
+}

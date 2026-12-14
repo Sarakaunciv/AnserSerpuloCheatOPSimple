@@ -1,11 +1,8 @@
 {
 	//details,
-
 	"name": "Anser",
 	"description": "The Ancestor. 150 mil health.",
-
 	//stats,
-
 	"type": "legs",
 	"legCount": 0,
 	"template": "ErekirUnitType",
@@ -30,7 +27,6 @@
 	"strafePenalty": 1,
 	
 	//weapon,
-
 	"weapons": [
 		{
 			"name": Anser-weapon0,
@@ -69,7 +65,6 @@
 				"despawnEffect": none,
 				
 				"fragBullets": 1,"fragOnHit": false,"fragRandomSpread": 0,"fragSpread": 0,"fragAngle": 0,"fragVelocityMin": 1,"fragOffsetMin": 0,"fragOffsetMax": 0,
-
 				"fragBullet": {
 					"keepVelocity": false,
 					"type": BasicBulletType,
@@ -147,7 +142,6 @@
 				"despawnEffect": none,
 				
 				"fragBullets": 1,"fragOnHit": false,"fragRandomSpread": 0,"fragSpread": 0,"fragAngle": 0,"fragVelocityMin": 1,"fragOffsetMin": 0,"fragOffsetMax": 0,
-
 				"fragBullet": {
 					"keepVelocity": false,
 					"type": BasicBulletType,
@@ -225,7 +219,6 @@
 				"despawnEffect": none,
 				
 				"fragBullets": 1,"fragOnHit": false,"fragRandomSpread": 0,"fragSpread": 0,"fragAngle": 0,"fragVelocityMin": 1,"fragOffsetMin": 0,"fragOffsetMax": 0,
-
 				"fragBullet": {
 					"keepVelocity": false,
 					"type": BasicBulletType,
@@ -711,9 +704,7 @@
 			}
 		}
 	]
-
 	//campaign,
-
 	"research": {
 		"parent": "AnserPowerConstruct",
 		"requirements": [

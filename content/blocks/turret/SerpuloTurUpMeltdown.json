@@ -1,0 +1,57 @@
+	{
+	//details,
+
+	"type": "ContinuousTurret",
+	"name": "SerpuloTurUpMeltdown",
+	"description": "Not over power just normal.",
+
+	//campaign,
+
+	"shownPlanets":["serpulo"],
+	"requirements": ["copper/12000","lead/3500","graphite/3000","surge-alloy/3250","silicon/3250"],//4444
+	"category": "turret",
+	"research": "meltdown",//4444
+	"researchCostMultiplier": 0.1,
+	
+	//specs,
+
+	"size": 5,//4444
+	"health": 12500,//4444
+	
+	"rotateSpeed": 10,
+	
+	"hasLiquids": true,
+	"hasItems": true,
+	
+	"liquidCapacity": 600,
+	"canOverdrive": false,
+	"consumes": {
+		"power": 170,
+		"liquid": {"liquid": "cryofluid","amount": 5}
+	},
+	
+	"range": 195,//4444
+	"inaccuracy": 0,//4444
+	"shootSound": "none",//4444
+	"soundPitchMin": 0.9,
+	"soundPitchMax": 1.1,
+	"shootCone": 5,//4444
+	"shootY": 0,
+	"targetGround": true,
+	"targetAir": true,
+	
+	"shootType": {
+		"damage": 900,
+		"length": 220,
+		"width": 8,
+		"lifetime": 40,
+		"shake": 1,
+		"type": "ContinuousLaserBulletType",
+		"colors": [ ff000020, ff800020, ffff0020, ffffff40 ],
+		
+		"status": melting,
+		"statusDuration": 600,
+		
+		"buildingDamageMultiplier": 0.1,
+	}
+}

@@ -1,9 +1,7 @@
 {
 	//details,
-
 	"name": "Korosu",
 	"description": "Low defense. High damage. Inflict Sapped and Melting debuff. Tier 10 unit. 3.6 mil health.",
-
 	//stats,
 	
 	"type": "tank",
@@ -30,7 +28,6 @@
 	"strafePenalty": 1,
 	
 	//weapon,
-
 
 	"weapons": [
 		{
@@ -232,9 +229,7 @@
 			}
 		}
 	]
-
 	//campaign,
-
 	"research": {
 		"parent": "Kerexa",
 		"requirements": [

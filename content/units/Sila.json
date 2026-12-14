@@ -1,10 +1,7 @@
 {
 	//details,
-
 	"name": "Sila",
-
 	//stats,
-
 	"type": "payload",
 	"template": "ErekirUnitType",
 	"shownPlanets":["serpulo","erekir"],
@@ -21,14 +18,11 @@
 	
 	"engineOffset": 16,
 	"engineSize": 4,
-
 	"physics": false,
 	"isEnemy": false,
 	"targetable": false,
 	"hittable": false,
-
 	//stats [build]
-
 	"mineWalls": true,
 	"mineFloor": true,
 	"mineSpeed": 100,
@@ -40,9 +34,7 @@
 	"payloadCapacity": 576,
 	
 	"coreUnitDock": true,
-
 	//weapon,
-
 	"weapons": [
 		{
 			"name": Blank,

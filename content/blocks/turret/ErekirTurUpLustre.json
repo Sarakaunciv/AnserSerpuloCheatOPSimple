@@ -1,0 +1,50 @@
+	{
+	//details,
+
+	"type": "ContinuousTurret",
+	"name": "ErekirTurUpLustre",
+	"description": "Not over power just normal.",
+
+	//campaign,
+
+	"shownPlanets":["erekir"],
+	"requirements": ["silicon/2500","graphite/2000","oxide/500","carbide/900"],//4444
+	"category": "turret",
+	"research": "lustre",//4444
+	"researchCostMultiplier": 0.1,
+	
+	//specs,
+
+	"size": 5,//4444
+	"health": 12500,//4444
+	
+	"rotateSpeed": 10,
+	"recoil": 0,
+	
+	"liquidCapacity": 600,
+	"hasLiquids": true,
+	"hasItems": true,
+	
+	"canOverdrive": false,
+	"consumes": {
+		"power": 33.33333333,
+		"liquid": {"liquid": "nitrogen","amount": 1}
+	},
+	
+	"range": 250,//4444
+	"inaccuracy": 0,//4444
+	"shootSound": "none",//4444
+	"soundPitchMin": 0.9,
+	"soundPitchMax": 1.1,
+	"shootCone": 5,//4444
+	"shootY": 8,
+	"targetGround": true,
+	"targetAir": true,
+	
+	"shootType": {
+		"type": PointLaserBulletType,
+		"hitColor": fda981,
+		"damage": 1800,
+		"buildingDamageMultiplier": 0.1,
+	}
+}

@@ -1,11 +1,8 @@
 {
 	//details,
-
 	"name": "Ssutela",
 	"description": "Suicide bomber unit. Tier 4 unit.",
-
 	//stats,
-
 	"type": "flying",
 	
 	"template": "ErekirUnitType",
@@ -23,11 +20,8 @@
 	
 	"engineOffset": 16,
 	"engineSize": 8,
-
 	"fogRadius": 40,
-
 	//weapon,
-
 	"weapons": [
 		{
 			"name": Blank,
@@ -96,9 +90,7 @@
 			}
 		}
 	]
-
 	//campaign,
-
 	"research": {
 		"parent": "Tarau",
 		"requirements": [

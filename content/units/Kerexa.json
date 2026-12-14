@@ -1,9 +1,7 @@
 {
 	//details,
-
 	"name": "Kerexa",
 	"description": "Low defense. High damage. Inflict Melting debuff. Tier 8 unit.",
-
 	//stats,
 	
 	"type": "tank",
@@ -30,7 +28,6 @@
 	"strafePenalty": 1,
 	
 	//weapon,
-
 
 	"weapons": [
 		{
@@ -908,9 +905,7 @@
 			}
 		}
 	]
-
 	//campaign,
-
 	"research": {
 		"parent": "Rizzen",
 		"requirements": [

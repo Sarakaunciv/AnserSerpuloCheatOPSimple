@@ -1,0 +1,259 @@
+	{
+	//details,
+
+	"type": "ItemTurret",
+	"name": "ErekirTurUpDiffuse",//4444
+	"description": "Not over power just normal.",
+
+	//campaign,
+
+	"shownPlanets":["erekir"],
+	"requirements": ["beryllium/1500","silicon/2000","graphite/2000","tungsten/500"],//4444
+	"category": "turret",
+	"research": "diffuse",//4444
+	"researchCostMultiplier": 0.1,
+	
+	//specs,
+
+	"size": 4,//4444
+	"health": 8000,//4444
+	
+	"rotateSpeed": 10,
+	"reload": 30,//4444
+	"ammoPerShot": 30,//1111
+	"maxAmmo": 100,
+	"recoil": 4,
+	
+	"liquidCapacity": 600,
+	"coolantMultiplier": 1.5,//4444
+	"coolant": {
+		"type": ConsumeLiquid,
+		"liquid": water,
+		"amount": 2.5,//4444
+	},
+	"hasLiquids": true,
+	"hasItems": true,
+	
+	"canOverdrive": true,
+	"consumes": {},
+	
+	"range": 125,//4444
+	"inaccuracy": 0,//4444
+	"shootSound": "shootDiffuse",//4444
+	"soundPitchMin": 0.9,
+	"soundPitchMax": 1.1,
+	"shootCone": 5,
+	"shootY": 0,
+	"targetGround": true,//4444
+	"targetAir": true,//4444
+	
+	"ammoTypes": {
+		"graphite": {
+			"ammoMultiplier": 1,
+			
+			//Dummy
+			"keepVelocity": false,
+			"type": BasicBulletType,
+			"lifetime": 1,
+			"speed": 360,
+			
+			"damage": 1,
+			"instantDisappear": true,
+			"collides": false,
+			"hittable": false,
+			"reflectable": false,
+			"absorbable": false,
+			
+			"hitEffect": none,
+			"despawnEffect": none,
+			
+			"fragBullets": 15,
+			"fragOnHit": false,
+			"fragRandomSpread": 0,
+			"fragSpread": 4,
+			"fragAngle": 0,
+			"fragVelocityMin": 1,
+			"fragOffsetMin": 0,
+			"fragOffsetMax": 0,
+			"fragBullet": {
+				"collidesGround": true,
+				"collidesAir": true,
+				
+				"keepVelocity": false,
+				"type": BasicBulletType,
+				"backColor": b2c6d2,
+				"frontColor": b2c6d2,
+				"mixColorFrom": b2c6d2,
+				"mixColorTo": b2c6d2,
+				
+				"trailColor": ffffff80,
+				"trailLength": 2,
+				"trailWidth": 2,
+				
+				"width": 16,
+				"height": 16,
+				"lifetime": 11,
+				"speed": 16,
+				"hitSound": none,
+				
+				"damage": 410,
+				"splashDamageRadius": -1,
+				"splashDamage": 0,
+				"pierce": false,
+				"pierceBuilding": false,
+				"pierceCap": -1,
+				"hittable": true,
+				"reflectable": true,
+				"absorbable": true,
+				
+				"rangeChange": 0,
+				"knockback": 12,
+				"impact": true,
+				"status": none,
+				"statusDuration": 600,
+				
+				"splashDamagePierce": true,
+				"buildingDamageMultiplier": 0.1,
+				"hitSize": 32,
+			}
+		},
+		"silicon": {
+			"ammoMultiplier": 1,
+			
+			//Dummy
+			"keepVelocity": false,
+			"type": BasicBulletType,
+			"lifetime": 1,
+			"speed": 360,
+			
+			"damage": 1,
+			"instantDisappear": true,
+			"collides": false,
+			"hittable": false,
+			"reflectable": false,
+			"absorbable": false,
+			
+			"hitEffect": none,
+			"despawnEffect": none,
+			
+			"fragBullets": 15,
+			"fragOnHit": false,
+			"fragRandomSpread": 0,
+			"fragSpread": 1,
+			"fragAngle": 0,
+			"fragVelocityMin": 1,
+			"fragOffsetMin": 0,
+			"fragOffsetMax": 0,
+			"fragBullet": {
+				"collidesGround": true,
+				"collidesAir": true,
+				
+				"keepVelocity": false,
+				"type": BasicBulletType,
+				"backColor": 53565c,
+				"frontColor": 53565c,
+				"mixColorFrom": 53565c,
+				"mixColorTo": 53565c,
+				
+				"trailColor": ffffff80,
+				"trailLength": 3,
+				"trailWidth": 2,
+				
+				"width": 16,
+				"height": 16,
+				"lifetime": 11,
+				"speed": 16,
+				"hitSound": none,
+				
+				"damage": 350,
+				"splashDamageRadius": -1,
+				"splashDamage": 0,
+				"pierce": false,
+				"pierceBuilding": false,
+				"pierceCap": -1,
+				"hittable": true,
+				"reflectable": true,
+				"absorbable": true,
+				
+				"rangeChange": 0,
+				"knockback": 8,
+				"impact": true,
+				"status": none,
+				"statusDuration": 600,
+				
+				"splashDamagePierce": true,
+				"buildingDamageMultiplier": 0.1,
+				"hitSize": 32,
+			}
+		},
+		"oxide": {
+			"ammoMultiplier": 2,
+			
+			//Dummy
+			"keepVelocity": false,
+			"type": BasicBulletType,
+			"lifetime": 1,
+			"speed": 360,
+			
+			"damage": 1,
+			"instantDisappear": true,
+			"collides": false,
+			"hittable": false,
+			"reflectable": false,
+			"absorbable": false,
+			
+			"hitEffect": none,
+			"despawnEffect": none,
+			
+			"fragBullets": 15,
+			"fragOnHit": false,
+			"fragRandomSpread": 0,
+			"fragSpread": 4,
+			"fragAngle": 0,
+			"fragVelocityMin": 1,
+			"fragOffsetMin": 0,
+			"fragOffsetMax": 0,
+			"fragBullet": {
+				"collidesGround": true,
+				"collidesAir": true,
+				
+				"keepVelocity": false,
+				"type": BasicBulletType,
+				"backColor": e4ffd6,
+				"frontColor": e4ffd6,
+				"mixColorFrom": e4ffd6,
+				"mixColorTo": e4ffd6,
+				
+				"trailColor": ffffff80,
+				"trailLength": 2,
+				"trailWidth": 2,
+				
+				"width": 16,
+				"height": 16,
+				"lifetime": 11,
+				"speed": 16,
+				"hitSound": none,
+				
+				"damage": 1100,
+				"splashDamageRadius": -1,
+				"splashDamage": 0,
+				"pierce": false,
+				"pierceBuilding": false,
+				"pierceCap": -1,
+				"hittable": true,
+				"reflectable": true,
+				"absorbable": true,
+				
+				"rangeChange": 0,
+				"knockback": 8,
+				"impact": true,
+				"status": none,
+				"statusDuration": 600,
+				
+				"splashDamagePierce": true,
+				"buildingDamageMultiplier": 0.1,
+				"hitSize": 32,
+			},
+		}
+	}
+}

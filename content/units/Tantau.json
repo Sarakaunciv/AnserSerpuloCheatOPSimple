@@ -1,11 +1,8 @@
 {
 	//details,
-
 	"name": "Tantau",
 	"description": "Mid defense and damage. Tier 3 unit.",
-
 	//stats,
-
 	"type": "flying",
 	"template": "ErekirUnitType",
 	"shownPlanets":["serpulo","erekir"],
@@ -22,11 +19,9 @@
 	
 	"engineOffset": 8,
 	"engineSize": 5,
-
 	"fogRadius": 19,
 	
 	//weapon,
-
 	"weapons": [
 		{
 			"name": Tantau-weapon,
@@ -69,9 +64,7 @@
 			}
 		}
 	]
-
 	//campaign,
-
 	"research": {
 		"parent": "AnserConstruct",
 		"requirements": [

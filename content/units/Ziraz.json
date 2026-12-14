@@ -1,11 +1,8 @@
 {
 	//details,
-
 	"name": "Ziraz",
 	"description": "Mid defense. Mid damage. Fast. Inflict Sapped and Melting debuff. Tier 10 unit. 5.4 mil health.",
-
 	//stats,
-
 	"type": "legs",
 	
 	"legCount": 8,
@@ -46,7 +43,6 @@
 	"strafePenalty": 1,
 	
 	//weapon,
-
 	"weapons": [
 		{
 			"name": Blank,
@@ -172,7 +168,6 @@
 				"despawnEffect": none,
 				
 				"fragBullets": 1,"fragOnHit": false,"fragRandomSpread": 0,"fragSpread": 0,"fragAngle": 0,"fragVelocityMin": 1,"fragOffsetMin": 0,"fragOffsetMax": 0,
-
 				"fragBullet": {
 					"keepVelocity": false,
 					"type": BasicBulletType,
@@ -425,9 +420,7 @@
 			}
 		}
 	]
-
 	//campaign,
-
 	"research": {
 		"parent": "Zatopud",
 		"requirements": [

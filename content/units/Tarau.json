@@ -1,11 +1,8 @@
 {
 	//details,
-
 	"name": "Tarau",
 	"description": "Mid defense and damage. Tier 4 unit.",
-
 	//stats,
-
 	"type": "flying",
 	
 	"template": "ErekirUnitType",
@@ -23,11 +20,9 @@
 	
 	"engineOffset": 18,
 	"engineSize": 5,
-
 	"fogRadius": 19,
 	
 	//weapon,
-
 	"weapons": [
 		{
 			"name": Tarau-weapon,
@@ -72,9 +67,7 @@
 			}
 		}
 	]
-
 	//campaign,
-
 	"research": {
 		"parent": "Tantau",
 		"requirements": [

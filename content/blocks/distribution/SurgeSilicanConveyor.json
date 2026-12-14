@@ -4,7 +4,7 @@
 
 	"type": "StackConveyor",
 	"name": "SurgeSilicanConveyor",
-	"description": "If input from SilicanConveyor directly it will hold only 50 item. If insert flow-gate before input from SilicanConveyor it will be able to hold 500.",
+	"description": "If input from SilicanConveyor directly it will hold only 50 item. If insert flow-gate before input from SilicanConveyor it will be able to hold 500. Cannot use unloader to unload.",
 
 	//campaign,
 
@@ -22,6 +22,5 @@
 	"itemCapacity": 500,
 	"underBullets": true,
 	"outputRouter": false,
-	"consumesPower": false,
-	"conductivePower": false,
+	"unloadable": false,
 }

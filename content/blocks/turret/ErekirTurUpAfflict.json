@@ -1,0 +1,98 @@
+	{
+	//details,
+
+	"type": "PowerTurret",
+	"name": "ErekirTurUpAfflict",
+	"description": "Not over power just normal.",
+
+	//campaign,
+
+	"shownPlanets":["erekir"],
+	"requirements": ["surge-alloy/1000","silicon/2000","graphite/2500","oxide/400"],//4444
+	"category": "turret",
+	"research": "afflict",//4444
+	"researchCostMultiplier": 0.1,
+	
+	//specs,
+
+	"size": 5,//4444
+	"health": 12500,//4444
+	
+	"rotateSpeed": 10,
+	"reload": 50,//4444
+	"recoil": 5,
+	
+	"heatRequirement": 200,
+	"maxHeatEfficiency": 1,
+	
+	"canOverdrive": true,
+	"consumes": {"power": 50},//4444
+	
+	"range": 368,//4444
+	"inaccuracy": 0,//4444
+	"shootSound": "shootAfflict",//4444
+	"soundPitchMin": 0.9,
+	"soundPitchMax": 1.1,
+	"shootCone": 5,//4444
+	"shootY": 0,
+	"targetGround": true,
+	"targetAir": true,
+	
+	"shootType": {
+		"keepVelocity": false,
+		"type": BasicBulletType,
+		"backColor": f3e979,
+		"frontColor": f3e979,
+		"mixColorFrom": f3e979,
+		"mixColorTo": f3e979,
+		
+		"trailColor": ffffff80,
+		"trailLength": 8,
+		"trailWidth": 4,
+		
+		"width": 32,
+		"height": 32,
+		"lifetime": 49,
+		"speed": 8,
+		
+		"damage": 4800,
+		"splashDamageRadius": -1,
+		"splashDamage": 0,
+		"splashDamagePierce": true,
+		"buildingDamageMultiplier": 0,
+		"pierce": true,
+		"hittable": false,
+		"reflectable": false,
+		"absorbable": false,
+		
+		"lightRadius": 0,
+		"lightColor": 000000,
+		"hitEffect": none,
+		"despawnEffect": none,
+		"hitColor": ff0000,
+		"hitSize": 32,
+		
+		"intervalBullets": 2,
+		"bulletInterval": 1,
+		"intervalRandomSpread": 0,
+		"intervalSpread": 180,
+		"intervalAngle": 0,
+		"intervalBullet": {
+			"keepVelocity": false,
+			"type": ShrapnelBulletType,
+			"hitEffect": none,
+			"despawnEffect": none,
+			
+			"length": 120,
+			"width": 4,
+			"fromColor": f3e979,
+			"toColor": f3e979,
+			"hitLarge": true,
+			"serrations": 0,
+			
+			"damage": 600,
+			"buildingDamageMultiplier": 0,
+			"collidesTiles": false,
+		}
+	}
+}

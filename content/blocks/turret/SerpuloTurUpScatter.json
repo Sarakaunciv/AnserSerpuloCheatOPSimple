@@ -1,0 +1,178 @@
+	{
+	//details,
+
+	"type": "ItemTurret",
+	"name": "SerpuloTurUpScatter",
+	"description": "Not over power just normal.",
+
+	//campaign,
+
+	"shownPlanets":["serpulo"],
+	"requirements": ["copper/850","lead/450"],
+	"category": "turret",
+	"research": "scatter",
+	"researchCostMultiplier": 0.1,
+	
+	//specs,
+
+	"size": 3,
+	"health": 4500,
+	
+	"rotateSpeed": 10,
+	"reload": 18,
+	"ammoPerShot": 10,
+	"maxAmmo": 100,
+	"recoil": 3,
+	
+	"liquidCapacity": 600,
+	"coolantMultiplier": 0.5,
+	"coolant": {
+		"type": ConsumeLiquid,
+		"liquid": cryofluid,
+		"amount": 2,
+	},
+	"hasLiquids": true,
+	"hasItems": true,
+	
+	"canOverdrive": true,
+	"consumes": {},
+	
+	"range": 220,
+	"inaccuracy": 17,
+	"shootSound": "shootScatter",
+	"soundPitchMin": 0.9,
+	"soundPitchMax": 1.1,
+	"shootCone": 5,
+	"shootY": 0,
+	"targetGround": false,
+	"targetAir": true,
+	
+	"ammoTypes": {
+		"scrap": {
+			"ammoMultiplier": 5,
+			"collidesGround": false,
+			"collidesAir": true,
+			
+			"keepVelocity": false,
+			"type": BasicBulletType,
+			"backColor": 777777,
+			"frontColor": 777777,
+			"mixColorFrom": 777777,
+			"mixColorTo": 777777,
+			
+			"trailColor": ffffff80,
+			"trailLength": 2,
+			"trailWidth": 2,
+			
+			"width": 16,
+			"height": 16,
+			"lifetime": 17,
+			"speed": 16,
+			"hitSound": none,
+			
+			"damage": 60,
+			"splashDamageRadius": 40,
+			"splashDamage": 660,
+			"pierce": false,
+			"pierceBuilding": false,
+			"pierceCap": -1,
+			"hittable": true,
+			"reflectable": true,
+			"absorbable": true,
+			
+			"rangeChange": 0,
+			"knockback": 4,
+			"impact": true,
+			"status": none,
+			"statusDuration": 600,
+			
+			"splashDamagePierce": true,
+			"buildingDamageMultiplier": 0.1,
+			"hitSize": 32,
+		},
+		"lead": {
+			"ammoMultiplier": 4,
+			"collidesGround": false,
+			"collidesAir": true,
+			
+			"keepVelocity": false,
+			"type": BasicBulletType,
+			"backColor": 8c7fa9,
+			"frontColor": 8c7fa9,
+			"mixColorFrom": 8c7fa9,
+			"mixColorTo": 8c7fa9,
+			
+			"trailColor": ffffff80,
+			"trailLength": 2,
+			"trailWidth": 2,
+			
+			"width": 16,
+			"height": 16,
+			"lifetime": 17,
+			"speed": 16,
+			"hitSound": none,
+			
+			"damage": 60,
+			"splashDamageRadius": 48,
+			"splashDamage": 800,
+			"pierce": false,
+			"pierceBuilding": false,
+			"pierceCap": -1,
+			"hittable": true,
+			"reflectable": true,
+			"absorbable": true,
+			
+			"rangeChange": 0,
+			"knockback": 0,
+			"impact": true,
+			"status": none,
+			"statusDuration": 600,
+			
+			"splashDamagePierce": true,
+			"buildingDamageMultiplier": 0.1,
+			"hitSize": 32,
+		},
+		"metaglass": {
+			"ammoMultiplier": 5,
+			"collidesGround": false,
+			"collidesAir": true,
+			
+			"keepVelocity": false,
+			"type": BasicBulletType,
+			"backColor": ebeef5,
+			"frontColor": ebeef5,
+			"mixColorFrom": ebeef5,
+			"mixColorTo": ebeef5,
+			
+			"trailColor": ffffff80,
+			"trailLength": 2,
+			"trailWidth": 2,
+			
+			"width": 16,
+			"height": 16,
+			"lifetime": 17,
+			"speed": 16,
+			"hitSound": none,
+			
+			"damage": 60,
+			"splashDamageRadius": 480,
+			"splashDamage": 1100,
+			"pierce": false,
+			"pierceBuilding": false,
+			"pierceCap": -1,
+			"hittable": true,
+			"reflectable": true,
+			"absorbable": true,
+			
+			"rangeChange": 0,
+			"knockback": 0,
+			"impact": true,
+			"status": none,
+			"statusDuration": 600,
+			
+			"splashDamagePierce": true,
+			"buildingDamageMultiplier": 0.1,
+			"hitSize": 32,
+		}
+	}
+}

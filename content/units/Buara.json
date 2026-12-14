@@ -1,11 +1,8 @@
 {
 	//details,
-
 	"name": "Buara",
 	"description": "Very High defense. Very High damage. Melee unit. Tier 10 unit. 16.2 mil health.",
-
 	//stats,
-
 	"type": "legs",
 	"legCount": 0,
 	"template": "ErekirUnitType",
@@ -30,7 +27,6 @@
 	"strafePenalty": 1,
 	
 	//weapon,
-
 	"weapons": [
 		{
 			"name": Blank,
@@ -126,9 +122,7 @@
 			}
 		}
 	]
-
 	//campaign,
-
 	"research": {
 		"parent": "Bizawa",
 		"requirements": [

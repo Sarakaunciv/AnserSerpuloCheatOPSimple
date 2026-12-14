@@ -1,11 +1,8 @@
 {
 	//details,
-
 	"name": "Heliana",
 	"description": "High defense. Low damage. Inflict Melting debuff. Tier 8 unit.",
-
 	//stats,
-
 	"type": "flying",
 	
 	"template": "ErekirUnitType",
@@ -31,7 +28,6 @@
 	"strafePenalty": 1,
 	
 	//weapon,
-
 	"weapons": [
 		{
 			"name": Blank,
@@ -454,9 +450,7 @@
 			}
 		}
 	]
-
 	//campaign,
-
 	"research": {
 		"parent": "Rizzen",
 		"requirements": [

@@ -4,6 +4,7 @@
 
 	"type": "StackConveyor",
 	"name": "AnserConveyor",
+	"description": "Cannot use unloader to unload.",
 
 	//campaign,
 
@@ -30,6 +31,5 @@
 	"itemCapacity": 20000,
 	"underBullets": true,
 	"outputRouter": false,
-	"consumesPower": false,
-	"conductivePower": false,
+	"unloadable": false,
 }

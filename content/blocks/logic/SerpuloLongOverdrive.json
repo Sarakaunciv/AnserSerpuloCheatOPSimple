@@ -14,9 +14,9 @@
 	
 	//specs,
 
-	"size": 3,
+	"size": 4,
 	"canOverdrive": false,
-	"health": 4500,
+	"health": 8000,
 	
 	"range": 600,
 	"speedBoost": 2.5,

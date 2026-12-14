@@ -1,0 +1,72 @@
+	{
+	//details,
+
+	"type": "ItemTurret",
+	"name": "SerpuloTurUpForeshadow",//4444
+	"description": "Not over power just normal.",
+
+	//campaign,
+
+	"shownPlanets":["serpulo"],
+	"requirements": ["copper/10000","metaglass/6000","surge-alloy/3000","plastanium/2000","silicon/6000"],//4444
+	"category": "turret",
+	"research": "foreshadow",//4444
+	"researchCostMultiplier": 0.1,
+	
+	//specs,
+
+	"size": 5,//4444
+	"health": 12500,//4444
+	
+	"rotateSpeed": 10,
+	"reload": 200,//4444
+	"ammoPerShot": 50,//1111
+	"maxAmmo": 100,
+	"recoil": 6,
+	
+	"liquidCapacity": 600,
+	"coolantMultiplier": 0.04,//4444
+	"coolant": {
+		"type": ConsumeLiquid,
+		"liquid": cryofluid,
+		"amount": 10//4444,
+	},
+	"hasLiquids": true,
+	"hasItems": true,
+	
+	"canOverdrive": true,
+	"consumes": {"power": 100},//4444
+	
+	"range": 500,//4444
+	"inaccuracy": 0,//4444
+	"shootSound": "shootForeshadow",//4444
+	"soundPitchMin": 0.9,
+	"soundPitchMax": 1.1,
+	"shootCone": 1,
+	"shootY": 0,
+	"targetGround": true,//4444
+	"targetAir": true,//4444
+	
+	"ammoTypes": {
+		"surge-alloy": {
+			"ammoMultiplier": 1,
+			"collidesGround": true,
+			"collidesAir": true,
+			
+			"keepVelocity": false,
+			"type": ShrapnelBulletType,
+			"hitEffect": none,
+			"despawnEffect": none,
+			
+			"length": 540,
+			"width": 8,
+			"fromColor": f3e979,
+			"toColor": f3e979,
+			"hitLarge": true,
+			"serrations": 0,
+			
+			"damage": 16000,
+			"buildingDamageMultiplier": 0.1,
+		}
+	}
+}

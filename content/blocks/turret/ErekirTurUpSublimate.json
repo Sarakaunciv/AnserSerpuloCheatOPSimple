@@ -1,0 +1,70 @@
+	{
+	//details,
+
+	"type": "ContinuousLiquidTurret",
+	"name": "ErekirTurUpSublimate",
+	"description": "Not over power just normal.",
+
+	//campaign,
+
+	"shownPlanets":["erekir"],
+	"requirements": ["tungsten/1500","silicon/2000","oxide/400","beryllium/4000"],//4444
+	"category": "turret",
+	"research": "sublimate",//4444
+	"researchCostMultiplier": 0.1,
+	
+	//specs,
+
+	"size": 4,//4444
+	"health": 8000,//4444
+	
+	"rotateSpeed": 10,
+	"recoil": 0,
+	
+	"liquidConsumed": 3,
+	"liquidCapacity": 600,
+	"hasLiquids": true,
+	"hasItems": true,
+	
+	"canOverdrive": false,
+	"consumes": {},
+	
+	"range": 160,//4444
+	"inaccuracy": 0,//4444
+	"shootSound": "none",//4444
+	"soundPitchMin": 0.9,
+	"soundPitchMax": 1.1,
+	"shootCone": 5,//4444
+	"shootY": 8,
+	"targetGround": true,
+	"targetAir": true,
+	"loopSound": "shootSublimate",//4444
+	
+	"ammoTypes": {
+		"ozone": {
+			"ammoMultiplier": 1.2,
+			
+			"damage": 500,
+			"length": 180,
+			"width": 8,
+			"type": "ContinuousFlameBulletType",
+			"colors": [ eb7abe90, e189f5b0, 907ef7d0, 91a4ffff, ffffffff ],
+			
+			"knockback": 8,
+			"buildingDamageMultiplier": 0.1,
+		},
+		"cyanogen": {
+			"rangeChange": 120,
+			
+			"damage": 1150,
+			"length": 300,
+			"width": 8,
+			"type": "ContinuousFlameBulletType",
+			"colors": [ 465ab890, 66a6d2b0, 89e8b6d0, cafcbeff, ffffffff ],
+			"flareColor": 89e8b6,
+			
+			"knockback": 16,
+			"buildingDamageMultiplier": 0.1,
+		}
+	}
+}

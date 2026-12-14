@@ -1,11 +1,8 @@
 {
 	//details,
-
 	"name": "Ssangt",
 	"description": "Suicide large bomber unit. Inflict Melting debuff. Inflict debuff before dealing damage. Tier 8 unit.",
-
 	//stats,
-
 	"type": "flying",
 	
 	"template": "ErekirUnitType",
@@ -23,11 +20,8 @@
 	
 	"engineOffset": 32,
 	"engineSize": 12,
-
 	"fogRadius": 60,
-
 	//weapon,
-
 	"weapons": [
 		{
 			"name": Blank,
@@ -133,9 +127,7 @@
 			}
 		}
 	]
-
 	//campaign,
-
 	"research": {
 		"parent": "Rizzen",
 		"requirements": [

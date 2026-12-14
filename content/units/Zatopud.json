@@ -1,11 +1,8 @@
 {
 	//details,
-
 	"name": "Zatopud",
 	"description": "Mid defense. Mid damage. Fast. Inflict Melting debuff. Tier 8 unit.",
-
 	//stats,
-
 	"type": "legs",
 	
 	"legCount": 8,
@@ -46,7 +43,6 @@
 	"strafePenalty": 1,
 	
 	//weapon,
-
 	"weapons": [
 		{
 			"name": Blank,
@@ -170,9 +166,7 @@
 			}
 		}
 	]
-
 	//campaign,
-
 	"research": {
 		"parent": "Rizzen",
 		"requirements": [

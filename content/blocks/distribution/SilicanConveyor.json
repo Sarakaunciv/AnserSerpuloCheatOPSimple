@@ -4,7 +4,7 @@
 
 	"type": "StackConveyor",
 	"name": "SilicanConveyor",
-	"description": "Pair well with flow-gate",
+	"description": "Pair well with flow-gate. Cannot use unloader to unload.",
 
 	//campaign,
 
@@ -22,6 +22,5 @@
 	"itemCapacity": 50,
 	"underBullets": true,
 	"outputRouter": false,
-	"consumesPower": false,
-	"conductivePower": false,
+	"unloadable": false,
 }

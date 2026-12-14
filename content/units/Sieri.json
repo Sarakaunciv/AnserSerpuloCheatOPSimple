@@ -1,10 +1,7 @@
 {
 	//details,
-
 	"name": "Sieri",
-
 	//stats,
-
 	"type": "payload",
 	"template": "ErekirUnitType",
 	"shownPlanets":["serpulo","erekir"],
@@ -21,7 +18,6 @@
 	
 	"engineOffset": 18,
 	"engineSize": 8,
-
 	"envDisabled": 0,
 	"fogRadius": 0,
 	
@@ -31,7 +27,6 @@
 	"hittable": false,
 	
 	//stats [build]
-
 	"mineWalls": true,
 	"mineFloor": true,
 	"mineSpeed": 100,
@@ -44,9 +39,7 @@
 	"payloadCapacity": 1024,
 	
 	"coreUnitDock": true,
-
 	//weapon,
-
 	"weapons": [
 		{
 			"name": Blank,

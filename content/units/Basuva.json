@@ -1,11 +1,8 @@
 {
 	//details,
-
 	"name": "Basuva",
 	"description": "Very high defense and damage. Melee unit. Tier 6 unit.",
-
 	//stats,
-
 	"type": "legs",
 	"legCount": 0,
 	"template": "ErekirUnitType",
@@ -28,7 +25,6 @@
 	"immunities": ["spore-slowed","tarred","melting","freezing"],
 	
 	//weapon,
-
 	"weapons": [
 		{
 			"name": Basuva-weapon,
@@ -259,9 +255,7 @@
 			}
 		}
 	]
-
 	//campaign,
-
 	"research": {
 		"parent": "Tenku",
 		"requirements": [

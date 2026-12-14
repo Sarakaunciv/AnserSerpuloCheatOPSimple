@@ -1,11 +1,8 @@
 {
 	//details,
-
 	"name": "Tenku",
 	"description": "Mid defense and damage. Tier 5 unit.",
-
 	//stats,
-
 	"type": "tank",
 	"template": "ErekirUnitType",
 	"shownPlanets":["serpulo","erekir"],
@@ -25,7 +22,6 @@
 	"fogRadius": 32,
 	
 	//weapon,
-
 	"weapons": [
 		{
 			"name": Tenku-weapon0,
@@ -107,9 +103,7 @@
 			}
 		}
 	]
-
 	//campaign,
-
 	"research": {
 		"parent": "Tarau",
 		"requirements": [

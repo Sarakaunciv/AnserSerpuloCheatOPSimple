@@ -1,11 +1,8 @@
 {
 	//details,
-
 	"name": "Basbau",
 	"description": "Very high defense and damage. Melee unit. Tier 4 unit.",
-
 	//stats,
-
 	"type": "legs",
 	"legCount": 0,
 	"template": "ErekirUnitType",
@@ -28,7 +25,6 @@
 	"immunities": ["spore-slowed","tarred","freezing"],
 	
 	//weapon,
-
 	"weapons": [
 		{
 			"name": Basbau-weapon,
@@ -125,9 +121,7 @@
 			}
 		}
 	]
-
 	//campaign,
-
 	"research": {
 		"parent": "Tarau",
 		"requirements": [

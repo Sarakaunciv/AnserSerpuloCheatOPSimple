@@ -1,0 +1,203 @@
+	{
+	//details,
+
+	"type": "ItemTurret",
+	"name": "ErekirTurUpScathe",//4444
+	"description": "Not over power just normal.",
+
+	//campaign,
+
+	"shownPlanets":["erekir"],
+	"requirements": ["silicon/4500","graphite/4000","tungsten/5000","oxide/1000","carbide/2000"],//4444
+	"category": "turret",
+	"research": "scathe",//4444
+	"researchCostMultiplier": 0.1,
+	
+	//specs,
+
+	"size": 5,//4444
+	"health": 12500,//4444
+	
+	"rotateSpeed": 10,
+	"reload": 600,//4444
+	"ammoPerShot": 150,//1111
+	"maxAmmo": 300,
+	"recoil": 5,
+	
+	"liquidCapacity": 600,
+	"coolantMultiplier": 1.5,//4444
+	"coolant": {
+		"type": ConsumeLiquid,
+		"liquid": water,
+		"amount": 2.5,//4444
+	},
+	"hasLiquids": true,
+	"hasItems": true,
+	
+	"canOverdrive": true,
+	"consumes": {},
+	
+	"range": 1500,//4444
+	"inaccuracy": 0,//4444
+	"shootSound": "shootScathe",//4444
+	"soundPitchMin": 0.9,
+	"soundPitchMax": 1.1,
+	"shootCone": 5,
+	"shootY": 0,
+	"targetGround": true,//4444
+	"targetAir": false,//4444
+	
+	"ammoTypes": {
+		"surge-alloy": {
+			"ammoMultiplier": 1,
+			"collidesGround": true,
+			"collidesAir": false,
+			
+			"keepVelocity": false,
+			"type": BasicBulletType,
+			"backColor": f3e979,
+			"frontColor": f3e979,
+			"mixColorFrom": f3e979,
+			"mixColorTo": f3e979,
+			
+			"trailColor": ffffff80,
+			"trailLength": 8,
+			"trailWidth": 8,
+			
+			"width": 48,
+			"height": 48,
+			"lifetime": 95,
+			"speed": 16,
+			"hitSound": none,
+			
+			"damage": 12000,
+			"splashDamageRadius": 64,
+			"splashDamage": 22000,
+			"pierce": false,
+			"pierceBuilding": false,
+			"pierceCap": -1,
+			"hittable": true,
+			"reflectable": true,
+			"absorbable": true,
+			
+			"rangeChange": 0,
+			"knockback": 0,
+			"impact": true,
+			"status": none,
+			"statusDuration": 600,
+			
+			"splashDamagePierce": true,
+			"buildingDamageMultiplier": 0.1,
+			"hitSize": 32,
+			
+			"fragBullets": 3,
+			"fragOnHit": false,
+			"fragRandomSpread": 80,
+			"fragSpread": 120,
+			"fragAngle": 0,
+			"fragVelocityMin": 1,
+			"fragOffsetMin": 0,
+			"fragOffsetMax": 0,
+			"fragBullet": {
+				"keepVelocity": false,
+				"type": ShrapnelBulletType,
+				"hitEffect": none,
+				"despawnEffect": none,
+				
+				"length": 64,
+				"width": 4,
+				"fromColor": f3e979,
+				"toColor": f3e979,
+				"hitLarge": true,
+				"serrations": 0,
+				
+				"damage": 600,
+				"buildingDamageMultiplier": 0.1,
+			}
+		},
+		"phase-fabric": {
+			"ammoMultiplier": 1,
+			"collidesGround": true,
+			"collidesAir": false,
+			
+			"keepVelocity": false,
+			"type": BasicBulletType,
+			"backColor": f4ba6e,
+			"frontColor": f4ba6e,
+			"mixColorFrom": f4ba6e,
+			"mixColorTo": f4ba6e,
+			
+			"trailColor": ffffff80,
+			"trailLength": 8,
+			"trailWidth": 8,
+			
+			"width": 48,
+			"height": 48,
+			"lifetime": 95,
+			"speed": 16,
+			"hitSound": none,
+			
+			"damage": 3200,
+			"splashDamageRadius": 160,
+			"splashDamage": 4800,
+			"pierce": false,
+			"pierceBuilding": false,
+			"pierceCap": -1,
+			"hittable": true,
+			"reflectable": true,
+			"absorbable": true,
+			
+			"rangeChange": 0,
+			"knockback": 0,
+			"impact": true,
+			"status": none,
+			"statusDuration": 600,
+			
+			"splashDamagePierce": true,
+			"buildingDamageMultiplier": 0.1,
+			"hitSize": 32,
+		},
+		"carbide": {
+			"ammoMultiplier": 1,
+			"collidesGround": true,
+			"collidesAir": false,
+			
+			"keepVelocity": false,
+			"type": BasicBulletType,
+			"backColor": 89769a,
+			"frontColor": 89769a,
+			"mixColorFrom": 89769a,
+			"mixColorTo": 89769a,
+			
+			"trailColor": ffffff80,
+			"trailLength": 8,
+			"trailWidth": 8,
+			
+			"width": 48,
+			"height": 48,
+			"lifetime": 95,
+			"speed": 16,
+			"hitSound": none,
+			
+			"damage": 8000,
+			"splashDamageRadius": 100,
+			"splashDamage": 18000,
+			"pierce": false,
+			"pierceBuilding": false,
+			"pierceCap": -1,
+			"hittable": true,
+			"reflectable": true,
+			"absorbable": true,
+			
+			"rangeChange": 0,
+			"knockback": 0,
+			"impact": true,
+			"status": none,
+			"statusDuration": 600,
+			
+			"splashDamagePierce": true,
+			"buildingDamageMultiplier": 0.1,
+			"hitSize": 32,
+		}
+	}
+}

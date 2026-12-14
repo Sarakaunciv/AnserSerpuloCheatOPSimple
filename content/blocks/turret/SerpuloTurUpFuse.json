@@ -1,0 +1,146 @@
+	{
+	//details,
+
+	"type": "ItemTurret",
+	"name": "SerpuloTurUpFuse",
+	"description": "Not over power just normal.",
+
+	//campaign,
+
+	"shownPlanets":["serpulo"],
+	"requirements": ["copper/2250","graphite/2250","thorium/1000"],//4444
+	"category": "turret",
+	"research": "fuse",//4444
+	"researchCostMultiplier": 0.1,
+	
+	//specs,
+
+	"size": 4,//4444
+	"health": 8000,//4444
+	
+	"rotateSpeed": 10,
+	"reload": 30,//4444
+	"ammoPerShot": 10,//1111
+	"maxAmmo": 100,
+	"recoil": 4,
+	
+	"liquidCapacity": 600,
+	"coolantMultiplier": 0.5,//4444
+	"coolant": {
+		"type": ConsumeLiquid,
+		"liquid": cryofluid,
+		"amount": 3//4444,
+	},
+	"hasLiquids": true,
+	"hasItems": true,
+	
+	"canOverdrive": true,
+	"consumes": {},
+	
+	"range": 100,//4444
+	"inaccuracy": 0,//4444
+	"shootSound": "shootFuse",//4444
+	"soundPitchMin": 0.9,
+	"soundPitchMax": 1.1,
+	"shootCone": 5,
+	"shootY": 0,
+	"targetGround": true,//4444
+	"targetAir": true,//4444
+	
+	"ammoTypes": {
+		"titanium": {
+			"ammoMultiplier": 4,
+			
+			//Dummy
+			"keepVelocity": false,
+			"type": BasicBulletType,
+			"lifetime": 1,
+			"speed": 360,
+			
+			"damage": 1,
+			"instantDisappear": true,
+			"collides": false,
+			"hittable": false,
+			"reflectable": false,
+			"absorbable": false,
+			
+			"hitEffect": none,
+			"despawnEffect": none,
+			
+			"fragBullets": 3,
+			"fragOnHit": false,
+			"fragRandomSpread": 0,
+			"fragSpread": 16,
+			"fragAngle": 0,
+			"fragVelocityMin": 1,
+			"fragOffsetMin": 0,
+			"fragOffsetMax": 0,
+			"fragBullet": {
+				"collidesGround": true,
+				"collidesAir": true,
+				
+				"keepVelocity": false,
+				"type": ShrapnelBulletType,
+				"hitEffect": none,
+				"despawnEffect": none,
+				
+				"length": 120,
+				"width": 12,
+				"fromColor": 8da1e3,
+				"toColor": 8da1e3,
+				"hitLarge": true,
+				"serrations": 3,
+				
+				"damage": 660,
+				"buildingDamageMultiplier": 0.1,
+			},
+		},
+		"thorium": {
+			"ammoMultiplier": 3,
+			
+			//Dummy
+			"keepVelocity": false,
+			"type": BasicBulletType,
+			"lifetime": 1,
+			"speed": 360,
+			
+			"damage": 1,
+			"instantDisappear": true,
+			"collides": false,
+			"hittable": false,
+			"reflectable": false,
+			"absorbable": false,
+			
+			"hitEffect": none,
+			"despawnEffect": none,
+			
+			"fragBullets": 5,
+			"fragOnHit": false,
+			"fragRandomSpread": 0,
+			"fragSpread": 12,
+			"fragAngle": 0,
+			"fragVelocityMin": 1,
+			"fragOffsetMin": 0,
+			"fragOffsetMax": 0,
+			"fragBullet": {
+				"collidesGround": true,
+				"collidesAir": true,
+				
+				"keepVelocity": false,
+				"type": ShrapnelBulletType,
+				"hitEffect": none,
+				"despawnEffect": none,
+				
+				"length": 120,
+				"width": 12,
+				"fromColor": f9a3c7,
+				"toColor": f9a3c7,
+				"hitLarge": true,
+				"serrations": 3,
+				
+				"damage": 1100,
+				"buildingDamageMultiplier": 0.1,
+			}
+		}
+	}
+}

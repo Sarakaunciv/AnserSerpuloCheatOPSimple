@@ -9,9 +9,10 @@
 	//campaign,
 
 	"shownPlanets":["erekir"],
-	"requirements": ["silicon/80","beryllium/25"],
+	"requirements": ["silicon/30","beryllium/20"],
 	"category": "power",
 	"research": "ErekirPowerNode",
+	"researchCostMultiplier": 0.1,
 	
 	//specs,
 

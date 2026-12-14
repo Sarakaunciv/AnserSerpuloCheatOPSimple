@@ -1,0 +1,178 @@
+	{
+	//details,
+
+	"type": "ItemTurret",
+	"name": "ErekirTurUpBreach",//4444
+	"description": "Not over power just normal.",
+
+	//campaign,
+
+	"shownPlanets":["erekir"],
+	"requirements": ["beryllium/1500","silicon/1500","graphite/1250"],//4444
+	"category": "turret",
+	"research": "breach",//4444
+	"researchCostMultiplier": 0.1,
+	
+	//specs,
+
+	"size": 4,//4444
+	"health": 8000,//4444
+	
+	"rotateSpeed": 10,
+	"reload": 40,//4444
+	"ammoPerShot": 10,//1111
+	"maxAmmo": 100,
+	"recoil": 4,
+	
+	"liquidCapacity": 600,
+	"coolantMultiplier": 1.5,//4444
+	"coolant": {
+		"type": ConsumeLiquid,
+		"liquid": water,
+		"amount": 2.5,//4444
+	},
+	"hasLiquids": true,
+	"hasItems": true,
+	
+	"canOverdrive": true,
+	"consumes": {},
+	
+	"range": 190,//4444
+	"inaccuracy": 0,//4444
+	"shootSound": "shootBreach",//4444
+	"soundPitchMin": 0.9,
+	"soundPitchMax": 1.1,
+	"shootCone": 5,
+	"shootY": 0,
+	"targetGround": true,//4444
+	"targetAir": true,//4444
+	
+	"ammoTypes": {
+		"beryllium": {
+			"ammoMultiplier": 1,
+			"collidesGround": true,
+			"collidesAir": true,
+			
+			"keepVelocity": false,
+			"type": BasicBulletType,
+			"backColor": 3a8f64,
+			"frontColor": 3a8f64,
+			"mixColorFrom": 3a8f64,
+			"mixColorTo": 3a8f64,
+			
+			"trailColor": ffffff80,
+			"trailLength": 3,
+			"trailWidth": 2,
+			
+			"width": 16,
+			"height": 16,
+			"lifetime": 15,
+			"speed": 16,
+			"hitSound": none,
+			
+			"damage": 200,
+			"splashDamageRadius": 48,
+			"splashDamage": 850,
+			"pierce": false,
+			"pierceBuilding": false,
+			"pierceCap": -1,
+			"hittable": true,
+			"reflectable": true,
+			"absorbable": true,
+			
+			"rangeChange": 0,
+			"knockback": 0,
+			"impact": true,
+			"status": none,
+			"statusDuration": 600,
+			
+			"splashDamagePierce": true,
+			"buildingDamageMultiplier": 0.1,
+			"hitSize": 32,
+		},
+		"tungsten": {
+			"ammoMultiplier": 2,
+			"collidesGround": true,
+			"collidesAir": true,
+			
+			"keepVelocity": false,
+			"type": BasicBulletType,
+			"backColor": 768a9a,
+			"frontColor": 768a9a,
+			"mixColorFrom": 768a9a,
+			"mixColorTo": 768a9a,
+			
+			"trailColor": ffffff80,
+			"trailLength": 3,
+			"trailWidth": 2,
+			
+			"width": 16,
+			"height": 16,
+			"lifetime": 15,
+			"speed": 16,
+			"hitSound": none,
+			
+			"damage": 800,
+			"splashDamageRadius": 64,
+			"splashDamage": 950,
+			"pierce": false,
+			"pierceBuilding": false,
+			"pierceCap": -1,
+			"hittable": true,
+			"reflectable": true,
+			"absorbable": true,
+			
+			"rangeChange": 0,
+			"knockback": 0,
+			"impact": true,
+			"status": none,
+			"statusDuration": 600,
+			
+			"splashDamagePierce": true,
+			"buildingDamageMultiplier": 0.1,
+			"hitSize": 32,
+		},
+		"carbide": {
+			"ammoMultiplier": 2,
+			"collidesGround": true,
+			"collidesAir": true,
+			
+			"keepVelocity": false,
+			"type": BasicBulletType,
+			"backColor": 89769a,
+			"frontColor": 89769a,
+			"mixColorFrom": 89769a,
+			"mixColorTo": 89769a,
+			
+			"trailColor": ffffff80,
+			"trailLength": 4,
+			"trailWidth": 2,
+			
+			"width": 16,
+			"height": 16,
+			"lifetime": 15,
+			"speed": 16,
+			"hitSound": none,
+			
+			"damage": 4500,
+			"splashDamageRadius": 96,
+			"splashDamage": 4500,
+			"pierce": false,
+			"pierceBuilding": false,
+			"pierceCap": -1,
+			"hittable": true,
+			"reflectable": true,
+			"absorbable": true,
+			
+			"rangeChange": 0,
+			"knockback": 0,
+			"impact": true,
+			"status": none,
+			"statusDuration": 600,
+			
+			"splashDamagePierce": true,
+			"buildingDamageMultiplier": 0.1,
+			"hitSize": 32,
+		}
+	}
+}

@@ -1,0 +1,67 @@
+	{
+	//details,
+
+	"type": "PowerTurret",
+	"name": "SerpuloTurUpArc",
+	"description": "Not over power just normal.",
+
+	//campaign,
+
+	"shownPlanets":["serpulo"],
+	"requirements": ["copper/500","lead/500"],
+	"category": "turret",
+	"research": "arc",
+	"researchCostMultiplier": 0.1,
+	
+	//specs,
+
+	"size": 2,//4444
+	"health": 2000,//4444
+	
+	"rotateSpeed": 10,
+	"reload": 35,
+	"recoil": 2,
+	
+	"liquidCapacity": 600,
+	"coolantMultiplier": 3,//4444
+	"coolant": {
+		"type": ConsumeLiquid,
+		"liquid": cryofluid,
+		"amount": 1//4444,
+	},
+	"hasLiquids": true,
+	"hasItems": true,
+	
+	"canOverdrive": true,
+	"consumes": {"power": 33},//4444
+	
+	"range": 90,//4444
+	"inaccuracy": 0,//4444
+	"shootSound": "shootArc",//4444
+	"soundPitchMin": 0.9,
+	"soundPitchMax": 1.1,
+	"shootCone": 5,//4444
+	"shootY": 0,
+	"targetGround": true,
+	"targetAir": false,
+	
+	"shootType": {
+		"collidesGround": true,
+		"collidesAir": false,
+		
+		"keepVelocity": false,
+		"type": ShrapnelBulletType,
+		"hitEffect": none,
+		"despawnEffect": none,
+		
+		"length": 120,
+		"width": 6,
+		"fromColor": 8da1e3,
+		"toColor": 8da1e3,
+		"hitLarge": true,
+		"serrations": 0,
+		
+		"damage": 120,
+		"buildingDamageMultiplier": 0.1,
+	}
+}

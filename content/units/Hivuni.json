@@ -1,11 +1,8 @@
 {
 	//details,
-
 	"name": "Hivuni",
 	"description": "High defense. Low damage. Inflict Sapped and Melting debuff. Tier 10 unit. 8.1 mil health.",
-
 	//stats,
-
 	"type": "flying",
 	
 	"template": "ErekirUnitType",
@@ -30,7 +27,6 @@
 	"strafePenalty": 1,
 	
 	//weapon,
-
 
 	"weapons": [
 		{
@@ -712,9 +708,7 @@
 			}
 		}
 	]
-
 	//campaign,
-
 	"research": {
 		"parent": "Heliana",
 		"requirements": [

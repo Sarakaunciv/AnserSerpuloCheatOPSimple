@@ -1,11 +1,8 @@
 {
 	//details,
-
 	"name": "Rizzen",
 	"description": "Very low defense. Very high damage. Very fast. Tier 6 unit.",
-
 	//stats,
-
 	"type": "tank",
 	"template": "ErekirUnitType",
 	"shownPlanets":["serpulo","erekir"],
@@ -21,11 +18,9 @@
 	"rotateSpeed": 4,
 	"accel": 0.1,
 	"drag": 0.1,
-
 	"fogRadius": 33,
 	
 	//weapon,
-
 	"weapons": [
 		{
 			"name": Rizzen-weapon,
@@ -268,9 +263,7 @@
 			}
 		}
 	]
-
 	//campaign,
-
 	"research": {
 		"parent": "Tenku",
 		"requirements": [

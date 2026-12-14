@@ -14,7 +14,7 @@
 	"research": {
 		"parent": "SilicanUnloader",
 		"requirements": [
-			"silicon/2500",
+			"silicon/250",
 		]
 	},
 	

@@ -1,0 +1,148 @@
+	{
+	//details,
+
+	"type": "ItemTurret",
+	"name": "ErekirTurUpSmite",//4444
+	"description": "Not over power just normal.",
+
+	//campaign,
+
+	"shownPlanets":["erekir"],
+	"requirements": ["oxide/2000","surge-alloy/4000","silicon/8000","carbide/5000","phase-fabric/3000"],//4444
+	"category": "turret",
+	"research": "smite",//4444
+	"researchCostMultiplier": 0.1,
+	
+	//specs,
+
+	"size": 6,//4444
+	"health": 18000,//4444
+	
+	"rotateSpeed": 10,
+	"reload": 100,//4444
+	"ammoPerShot": 20,//1111
+	"maxAmmo": 100,
+	"recoil": 6,
+	
+	"liquidCapacity": 600,
+	"coolantMultiplier": 1.5,//4444
+	"coolant": {
+		"type": ConsumeLiquid,
+		"liquid": water,
+		"amount": 2.5,//4444
+	},
+	"hasLiquids": true,
+	"hasItems": true,
+	
+	"canOverdrive": true,
+	"consumes": {},
+	
+	"range": 300,//4444
+	"inaccuracy": 0,//4444
+	"shootSound": "shootSmite",//4444
+	"soundPitchMin": 0.9,
+	"soundPitchMax": 1.1,
+	"shootCone": 5,
+	"shootY": 0,
+	"targetGround": true,//4444
+	"targetAir": true,//4444
+	
+	"ammoTypes": {
+		"surge-alloy": {
+			"ammoMultiplier": 1,
+			
+			//Dummy
+			"keepVelocity": false,
+			"type": BasicBulletType,
+			"lifetime": 1,
+			"speed": 360,
+			
+			"damage": 1,
+			"instantDisappear": true,
+			"collides": false,
+			"hittable": false,
+			"reflectable": false,
+			"absorbable": false,
+			
+			"hitEffect": none,
+			"despawnEffect": none,
+			
+			"fragBullets": 5,
+			"fragOnHit": false,
+			"fragRandomSpread": 0,
+			"fragSpread": 0,
+			"fragAngle": 90,
+			"fragVelocityMin": 1,
+			"fragOffsetMin": -16,
+			"fragOffsetMax": 16,
+			"fragBullet": {
+				"angleOffset": -90,
+				"collidesGround": true,
+				"collidesAir": true,
+				
+				"keepVelocity": false,
+				"type": BasicBulletType,
+				"backColor": ffd880,
+				"frontColor": ffd880,
+				"mixColorFrom": ffd880,
+				"mixColorTo": ffd880,
+				
+				"trailColor": ffd880ff,
+				"trailLength": 4,
+				"trailWidth": 6,
+				"trailRotation": true,
+				
+				"width": 24,
+				"height": 24,
+				"lifetime": 21,
+				"speed": 16,
+				"hitSound": none,
+				
+				"damage": 5000,
+				"splashDamageRadius": -1,
+				"splashDamage": 0,
+				"pierce": true,
+				"pierceBuilding": true,
+				"pierceCap": -1,
+				"hittable": true,
+				"reflectable": true,
+				"absorbable": true,
+				
+				"rangeChange": 0,
+				"knockback": 0,
+				"impact": true,
+				"status": none,
+				"statusDuration": 600,
+				
+				"splashDamagePierce": true,
+				"buildingDamageMultiplier": 0.1,
+				"hitSize": 48,
+				
+				"hitEffect": none,
+				"despawnEffect": none,
+				
+				"intervalBullets": 1,
+				"bulletInterval": 1,
+				"intervalRandomSpread": 0,
+				"intervalSpread": 0,
+				"intervalAngle": 0,
+				"intervalBullet": {
+					"randomAngleOffset": 180,
+					
+					"type": LightningBulletType,
+					"lightningColor": ffd880,
+					"lightningCone": 1,
+					"lightningLength": 9,
+					"lightningLengthRand": 0,
+					"damage": 550,
+					
+					"lightningType": {
+						"type": BulletType,
+						"hitEffect": none,
+						"despawnEffect": none,
+					},
+				}
+			}
+		}
+	}
+}
