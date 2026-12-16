@@ -17,10 +17,10 @@
 	"health": 400000,
 	"armor": 40,
 	"hitSize": 40,
-	"speed": 2,
+	"speed": 1.2,
 	"rotateSpeed": 1.5,
-	"accel": 0.05,
-	"drag": 0.1,
+	"accel": 0.4,
+	"drag": 0.2,
 	
 	"fogRadius": 50,
 	"immunities": ["spore-slowed","tarred","melting","freezing"],

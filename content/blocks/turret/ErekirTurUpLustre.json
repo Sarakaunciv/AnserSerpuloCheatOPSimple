@@ -28,7 +28,11 @@
 	"canOverdrive": false,
 	"consumes": {
 		"power": 33.33333333,
-		"liquid": {"liquid": "nitrogen","amount": 1}
+		"liquids": {
+			"liquids": [
+				"nitrogen/1",
+			]
+		},
 	},
 	
 	"range": 250,//4444

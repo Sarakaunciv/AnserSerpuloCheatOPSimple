@@ -34,7 +34,11 @@
 	"craftTime": 60,
 	"consumes": {
 		"power": 40,
-		"liquid": {"liquid": "ozone","amount": 1}
+		"liquids": {
+			"liquids": [
+				"ozone/1",
+			]
+		},
 	},
 	"outputItems": ["oxide/10"],
 }

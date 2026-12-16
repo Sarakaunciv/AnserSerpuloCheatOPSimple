@@ -4,7 +4,7 @@
 
 	"type": "StackConveyor",
 	"name": "AnserConveyor",
-	"description": "Cannot use unloader to unload.",
+	"description": "Cannot use unloader to unload. There is a bug that they still unload if there are nothing else to unload from.",
 
 	//campaign,
 

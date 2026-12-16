@@ -13,9 +13,9 @@
 	"health": 8100000,
 	"armor": 810,
 	"hitSize": 40,
-	"speed": 2.5,
+	"speed": 1.6,
 	"rotateSpeed": 4,
-	"accel": 0.1,
+	"accel": 0.4,
 	"drag": 0.2,
 	
 	"engineOffset": 40,

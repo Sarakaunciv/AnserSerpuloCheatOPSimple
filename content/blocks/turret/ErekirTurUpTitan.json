@@ -35,7 +35,13 @@
 	"hasItems": true,
 	
 	"canOverdrive": true,
-	"consumes": {"liquid": {"liquid": "hydrogen","amount": 8.33333333}},
+	"consumes": {
+		"liquids": {
+			"liquids": [
+				"hydrogen/0.83333333",
+			]
+		},
+	},
 	
 	"range": 390,//4444
 	"inaccuracy": 0,//4444

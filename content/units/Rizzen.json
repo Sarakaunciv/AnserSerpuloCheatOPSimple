@@ -16,8 +16,8 @@
 	"hitSize": 20,
 	"speed": 5,
 	"rotateSpeed": 4,
-	"accel": 0.1,
-	"drag": 0.1,
+	"accel": 0.4,
+	"drag": 0.2,
 	"fogRadius": 33,
 	
 	//weapon,

@@ -1,0 +1,29 @@
+
+{
+	//details,
+
+	"type": "ArmoredConduit",
+	"name": "AnserPipeConduit",
+	"description": "Very Fast.",
+
+	//campaign,
+
+	"shownPlanets":["serpulo","erekir"],
+	"requirements": ["silicon/1"],
+	"category": "liquid",
+	"research": "SilicanConveyor",
+	
+	//specs,
+
+	"size": 1,
+	"canOverdrive": false,
+	"health": 100,
+	
+	"liquidCapacity": 600000,
+	"liquidPressure": 1,
+	"junctionReplacement": "AnserPipeJunction",
+	"rotBridgeReplacement": "AnserPipeBridge",
+	
+	"leaks": true,
+	"floating": false,
+}

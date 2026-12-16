@@ -27,7 +27,7 @@
 	"hasItems": false,
 	
 	"conductivePower": true,
-	"liquidCapacity": 60,
+	"liquidCapacity": 600,
 	
 	"craftTime": 60,
 	"consumes": {"power": 5},

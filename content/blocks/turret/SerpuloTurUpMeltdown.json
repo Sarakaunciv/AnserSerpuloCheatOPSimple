@@ -27,7 +27,11 @@
 	"canOverdrive": false,
 	"consumes": {
 		"power": 170,
-		"liquid": {"liquid": "cryofluid","amount": 5}
+		"liquids": {
+			"liquids": [
+				"cryofluid/5",
+			]
+		},
 	},
 	
 	"range": 195,//4444

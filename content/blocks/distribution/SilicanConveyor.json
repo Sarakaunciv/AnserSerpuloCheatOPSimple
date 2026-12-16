@@ -4,7 +4,7 @@
 
 	"type": "StackConveyor",
 	"name": "SilicanConveyor",
-	"description": "Pair well with flow-gate. Cannot use unloader to unload.",
+	"description": "Pair well with flow-gate. Cannot use unloader to unload. There is a bug that they still unload if there are nothing else to unload from.",
 
 	//campaign,
 

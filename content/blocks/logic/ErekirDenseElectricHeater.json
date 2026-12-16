@@ -1,0 +1,27 @@
+{
+	//details,
+
+	"type": "HeatProducer",
+	"name": "ErekirDenseElectricHeater",
+	"description": "Not over power just normal.",
+
+	//campaign,
+
+	"shownPlanets":["erekir"],
+	"requirements": ["beryllium/600","tungsten/600","oxide/600"],
+	"category": "crafting",
+	"research": "ErekirLargeElectricHeater",
+	
+	//specs,
+
+	"size": 3,
+	"health": 4500,
+	
+	"hasPower": true,
+	"hasLiquids": false,
+	"hasItems": false,
+	
+	"consumes": {"power": 250},
+	"heatOutput": 450,
+	"warmupRate": 5,
+}

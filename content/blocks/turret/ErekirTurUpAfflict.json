@@ -55,7 +55,7 @@
 		"lifetime": 49,
 		"speed": 8,
 		
-		"damage": 4800,
+		"damage": 1800,
 		"splashDamageRadius": -1,
 		"splashDamage": 0,
 		"splashDamagePierce": true,
@@ -72,10 +72,10 @@
 		"hitColor": ff0000,
 		"hitSize": 32,
 		
-		"intervalBullets": 2,
+		"intervalBullets": 4,
 		"bulletInterval": 1,
 		"intervalRandomSpread": 0,
-		"intervalSpread": 180,
+		"intervalSpread": 90,
 		"intervalAngle": 0,
 		"intervalBullet": {
 			"keepVelocity": false,
@@ -90,7 +90,7 @@
 			"hitLarge": true,
 			"serrations": 0,
 			
-			"damage": 600,
+			"damage": 350,
 			"buildingDamageMultiplier": 0,
 			"collidesTiles": false,
 		}

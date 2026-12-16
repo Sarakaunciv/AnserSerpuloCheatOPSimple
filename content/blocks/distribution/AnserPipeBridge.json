@@ -1,0 +1,26 @@
+
+{
+	//details,
+
+	"type": "DirectionLiquidBridge",
+	"name": "AnserPipeBridge",
+	"description": "Very Fast.",
+
+	//campaign,
+
+	"shownPlanets":["serpulo","erekir"],
+	"requirements": ["silicon/4"],
+	"category": "liquid",
+	"research": "AnserPipeJunction",
+	
+	//specs,
+
+	"size": 1,
+	"canOverdrive": false,
+	"health": 100,
+	
+	"liquidCapacity": 600000,
+	"range": 40,
+	
+	"floating": false,
+}

@@ -1,0 +1,44 @@
+
+{
+	//details,
+
+	"type": "ConsumeGenerator",
+	"name": "ErekirChemiCombustLarge",
+	"description": "150 chemiCombust in 1. Not over power just normal.",
+
+	//campaign,
+
+	"shownPlanets":["erekir"],
+	"requirements": ["graphite/800","tungsten/400","oxide/800","silicon/600"],
+	"category": "power",
+	"research": "chemical-combustion-chamber",
+	
+	//specs,
+
+	"size": 4,
+	"health": 1600,
+	
+	"liquidCapacity": 6000,
+	"canOverdrive": false,
+	
+	"powerProduction": 1375,
+	"consumes": {
+		"liquids": {
+			"liquids": [
+				"ozone/5",
+				"arkycite/100",
+			]
+		},
+	},
+	
+	"drawer": {
+		"type": "DrawMulti",
+		"drawers": [
+			"DrawDefault",
+			{
+				"type": "DrawGlowRegion",
+				"color": c967b0,
+			},
+		]
+	},
+}

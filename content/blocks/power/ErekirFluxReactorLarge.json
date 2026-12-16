@@ -4,7 +4,7 @@
 
 	"type": "VariableReactor",
 	"name": "ErekirFluxReactorLarge",
-	"description": "100x power of Flux Reactor. Explosion will eradicate anything within range.",
+	"description": "100x power of Flux Reactor. But only 60x maintnance. Explosion will eradicate anything within range.",
 
 	//campaign,
 
@@ -26,16 +26,16 @@
 	"consumes": {
 		"liquids": {
 			"liquids": [
-				"cyanogen/5",
+				"cyanogen/9",
 			]
-		}
+		},
 	},
 	"powerProduction": 30000,
 	
 	"explosionRadius": 120,
-	"explosionDamage": 310000,
+	"explosionDamage": 600000,
 	
-	"maxHeat": 3000,
+	"maxHeat": 9000,
 	
 	"ambientSound": loopFlux,
 	"ambientSoundVolume": 1,

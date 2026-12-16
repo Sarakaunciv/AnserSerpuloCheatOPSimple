@@ -4,7 +4,7 @@
 
 	"type": "ImpactReactor",
 	"name": "SerpuloImpactReactorLarge",
-	"description": "158.5x power of Impact Reactor. Does not require startup power. Can not be overdrive. Explosion will eradicate anything within range.",
+	"description": "158.5x power of Impact Reactor. But only 100x maintnance. Does not require startup power. Can not be overdrive. Explosion will eradicate anything within range.",
 
 	//campaign,
 
@@ -19,27 +19,28 @@
 	"health": 32000,
 	"buildTime": 600,
 	
-	"itemCapacity": 100,
-	"itemCapacity": 100,
+	"itemCapacity": 400,
+	"liquidCapacity": 6000,
 	"canOverdrive": false,
 	
-	"consumes": {"power": 0,
+	"consumes": {
+		"power": 0,
 		"items": {
 			"items": [
-				"blast-compound/10",
+				"blast-compound/100",
 			]
 		},
 		"liquids": {
 			"liquids": [
-				"cryofluid/5",
+				"cryofluid/25",
 			]
 		}
 	},
-	"itemDuration": 70,
+	"itemDuration": 140,
 	"powerProduction": 16650,
 	
-	"warmupSpeed": 0.004,
+	"warmupSpeed": 0.01,
 	
 	"explosionRadius": 100,
-	"explosionDamage": 190000,
+	"explosionDamage": 400000,
 }

@@ -1,0 +1,36 @@
+{
+	//details,
+
+	"type": "HeatProducer",
+	"name": "ErekirDensePhaseHeater",
+	"description": "Not over power just normal.",
+
+	//campaign,
+
+	"shownPlanets":["erekir"],
+	"requirements": ["beryllium/600","oxide/600","carbide/600"],
+	"category": "crafting",
+	"research": "ErekirLargePhaseHeater",
+	
+	//specs,
+
+	"size": 3,
+	"health": 4500,
+	
+	"hasPower": false,
+	"hasLiquids": false,
+	"hasItems": true,
+	
+	"itemCapacity": 50,
+	
+	"craftTime": 32,
+	"consumes": {
+		"items": {
+			"items": [
+				"phase-fabric/10",
+			]
+		},
+	},
+	"heatOutput": 2400,
+	"warmupRate": 5,
+}

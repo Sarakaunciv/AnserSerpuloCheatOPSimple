@@ -11,10 +11,11 @@
 	"health": 9000,
 	"armor": 0,
 	"hitSize": 26,
-	"speed": 12,
-	"rotateSpeed": 12,
-	"accel": 0.1,
-	"drag": 0.1,
+	"speed": 8,
+	"rotateSpeed": 9,
+	"accel": 0.3,
+	"drag": 0.2,
+	"strafePenalty": 0.5,
 	
 	"engineOffset": 18,
 	"engineSize": 8,
@@ -36,7 +37,7 @@
 	
 	"pickupUnits": false,
 	"vulnerableWithPayloads": true,
-	"payloadCapacity": 1024,
+	"payloadCapacity": 4096,
 	
 	"coreUnitDock": true,
 	//weapon,

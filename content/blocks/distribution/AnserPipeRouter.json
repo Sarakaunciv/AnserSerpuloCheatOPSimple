@@ -1,0 +1,25 @@
+
+{
+	//details,
+
+	"type": "LiquidRouter",
+	"name": "AnserPipeRouter",
+	"description": "Very Fast.",
+
+	//campaign,
+
+	"shownPlanets":["serpulo","erekir"],
+	"requirements": ["silicon/4"],
+	"category": "liquid",
+	"research": "AnserPipeConduit",
+	
+	//specs,
+
+	"size": 1,
+	"canOverdrive": false,
+	"health": 100,
+	
+	"liquidCapacity": 1800000,
+	
+	"floating": false,
+}

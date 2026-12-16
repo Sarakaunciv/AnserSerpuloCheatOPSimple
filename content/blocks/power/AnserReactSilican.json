@@ -3,18 +3,18 @@
 	//details,
 
 	"type": "HeaterGenerator",
-	"name": "AnserReactThorium",
-	"description": "Explode in 5 sec. 1200 dmg. 30 tile radius. Instant build.",
+	"name": "AnserReactSilican",
+	"description": "Explode in 5 sec. 500 dmg. 40 tile radius. Instant build.",
 
 	//campaign,
 
 	"shownPlanets":["serpulo","erekir"],
-	"requirements": ["thorium/50"],
+	"requirements": ["silicon/50"],
 	"category": "power",
 	"research": {
-		"parent": "AnserReactSilican",
+		"parent": "AnserTurretSilican",
 		"requirements": [
-			"thorium/200000",
+			"silicon/20000",
 		]
 	},
 	
@@ -28,15 +28,12 @@
 	
 	"consumes": {},
 	
-	"explosionRadius": 30,
-	"explosionDamage": 1200,
-	"powerProduction": 0.2,
+	"explosionRadius": 40,
+	"explosionDamage": 500,
+	"powerProduction": 0.05,
 	
 	"explodeOnFull": true,
-	"outputLiquid": {
-		"liquid": water,
-		"amount": 1,
-	},
+	"outputLiquid": "water/1",
 	
 	"heatOutput": 2,
 	"warmupRate": 1,

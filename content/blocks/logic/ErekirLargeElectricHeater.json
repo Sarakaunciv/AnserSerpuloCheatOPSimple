@@ -23,4 +23,5 @@
 	
 	"consumes": {"power": 25},
 	"heatOutput": 45,
+	"warmupRate": 5,
 }

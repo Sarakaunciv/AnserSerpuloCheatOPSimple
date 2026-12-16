@@ -21,7 +21,16 @@
 	"hasLiquids": false,
 	"hasItems": true,
 	
-	"craftTime": 30,
-	"consumes": {"items": ["phase-fabric/1"]},
+	"itemCapacity": 5,
+	
+	"craftTime": 32,
+	"consumes": {
+		"items": {
+			"items": [
+				"phase-fabric/1",
+			]
+		},
+	},
 	"heatOutput": 240,
+	"warmupRate": 5,
 }

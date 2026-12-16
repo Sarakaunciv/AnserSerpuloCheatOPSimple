@@ -16,7 +16,7 @@
 
 	"size": 4,
 	"canOverdrive": false,
-	"health": 2500,
+	"health": 1600,
 	
 	"hasPower": false,
 	"hasLiquids": true,
@@ -24,8 +24,15 @@
 	
 	"liquidCapacity": 600,
 	
-	"consumes": {"liquid": {"liquid": "slag","amount": 10}},
+	"consumes": {
+		"liquids": {
+			"liquids": [
+				"slag/10",
+			]
+		},
+	},
 	"heatOutput": 120,
+	"warmupRate": 5,
 
 	"drawer": {
 		"type": "DrawMulti",

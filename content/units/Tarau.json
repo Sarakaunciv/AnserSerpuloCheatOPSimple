@@ -15,7 +15,7 @@
 	"hitSize": 20,
 	"speed": 3,
 	"rotateSpeed": 1,
-	"accel": 0.1,
+	"accel": 0.4,
 	"drag": 0.2,
 	
 	"engineOffset": 18,

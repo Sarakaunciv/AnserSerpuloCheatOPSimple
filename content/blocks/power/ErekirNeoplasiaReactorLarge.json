@@ -4,7 +4,7 @@
 
 	"type": "HeaterGenerator",
 	"name": "ErekirNeoplasiaReactorLarge",
-	"description": "100x power of Neoplasia Reactor. Explosion will eradicate anything within range.",
+	"description": "100x power of Neoplasia Reactor. But only 60x maintnance. Explosion will eradicate anything within range.",
 
 	//campaign,
 
@@ -19,34 +19,31 @@
 	"health": 40500,
 	"buildTime": 1200,
 	
-	"itemCapacity": 100,
-	"liquidCapacity": 600,
+	"itemCapacity": 300,
+	"liquidCapacity": 6000,
 	"canOverdrive": false,
 	
 	"consumes": {
 		"items": {
 			"items": [
-				"phase-fabric/10",
+				"phase-fabric/60",
 			]
 		},
 		"liquids": {
 			"liquids": [
-				"arkycite/10",
-				"water/5",
+				"arkycite/80",
+				"water/10",
 			]
-		}
+		},
 	},
-	"itemDuration": 60,
+	"itemDuration": 180,
 	"powerProduction": 14000,
 	
 	"explosionRadius": 110,
-	"explosionDamage": 260000,
+	"explosionDamage": 500000,
 	
 	"explodeOnFull": true,
-	"outputLiquid": {
-		"liquid": neoplasm,
-		"amount": 5,
-	},
+	"outputLiquid": "neoplasm/20"
 	"heatOutput": 6000,
 	"warmupRate": 5,
 	

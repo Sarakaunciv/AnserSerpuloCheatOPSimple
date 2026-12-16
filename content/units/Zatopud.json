@@ -32,9 +32,9 @@
 	"health": 600000,
 	"armor": 60,
 	"hitSize": 40,
-	"speed": 8,
+	"speed": 4,
 	"rotateSpeed": 2.5,
-	"accel": 0.1,
+	"accel": 0.4,
 	"drag": 0.2,
 	
 	"fogRadius": 48,

@@ -21,6 +21,6 @@
 	"hasLiquids": true,
 	"liquidCapacity": 6000,
 	
-	"pumpAmount": 2,
+	"pumpAmount": 2.15,
 	"consumes": {"power": 50},
 }

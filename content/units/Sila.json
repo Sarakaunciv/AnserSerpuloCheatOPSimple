@@ -12,16 +12,21 @@
 	"armor": 0,
 	"hitSize": 21,
 	"speed": 8,
-	"rotateSpeed": 12,
-	"accel": 0.1,
-	"drag": 0.1,
+	"rotateSpeed": 9,
+	"accel": 0.3,
+	"drag": 0.2,
+	"strafePenalty": 0.5,
 	
 	"engineOffset": 16,
 	"engineSize": 4,
+	"envDisabled": 0,
+	"fogRadius": 0,
+	
 	"physics": false,
 	"isEnemy": false,
 	"targetable": false,
 	"hittable": false,
+	
 	//stats [build]
 	"mineWalls": true,
 	"mineFloor": true,
@@ -31,7 +36,8 @@
 	"itemCapacity": 8000,
 	
 	"pickupUnits": true,
-	"payloadCapacity": 576,
+	"vulnerableWithPayloads": true,
+	"payloadCapacity": 1024,
 	
 	"coreUnitDock": true,
 	//weapon,

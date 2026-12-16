@@ -46,12 +46,14 @@
 	"shootY": 0,
 	"targetGround": true,//4444
 	"targetAir": false,//4444
+	"targetBlocks": false,
 	
 	"ammoTypes": {
 		"surge-alloy": {
 			"ammoMultiplier": 1,
 			"collidesGround": true,
 			"collidesAir": false,
+			"collidesTiles": false,
 			
 			"keepVelocity": false,
 			"type": BasicBulletType,
@@ -87,7 +89,7 @@
 			"statusDuration": 600,
 			
 			"splashDamagePierce": true,
-			"buildingDamageMultiplier": 0.1,
+			"buildingDamageMultiplier": 0,
 			"hitSize": 32,
 			
 			"fragBullets": 3,
@@ -104,21 +106,22 @@
 				"hitEffect": none,
 				"despawnEffect": none,
 				
-				"length": 64,
+				"length": 96,
 				"width": 4,
 				"fromColor": f3e979,
 				"toColor": f3e979,
 				"hitLarge": true,
 				"serrations": 0,
 				
-				"damage": 600,
-				"buildingDamageMultiplier": 0.1,
+				"damage": 4000,
+				"buildingDamageMultiplier": 0,
 			}
 		},
 		"phase-fabric": {
 			"ammoMultiplier": 1,
 			"collidesGround": true,
 			"collidesAir": false,
+			"collidesTiles": false,
 			
 			"keepVelocity": false,
 			"type": BasicBulletType,
@@ -154,13 +157,14 @@
 			"statusDuration": 600,
 			
 			"splashDamagePierce": true,
-			"buildingDamageMultiplier": 0.1,
+			"buildingDamageMultiplier": 0,
 			"hitSize": 32,
 		},
 		"carbide": {
 			"ammoMultiplier": 1,
 			"collidesGround": true,
 			"collidesAir": false,
+			"collidesTiles": false,
 			
 			"keepVelocity": false,
 			"type": BasicBulletType,
@@ -196,7 +200,7 @@
 			"statusDuration": 600,
 			
 			"splashDamagePierce": true,
-			"buildingDamageMultiplier": 0.1,
+			"buildingDamageMultiplier": 0,
 			"hitSize": 32,
 		}
 	}
